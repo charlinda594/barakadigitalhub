@@ -159,9 +159,9 @@ function Pilot(props) {
   .pilot-page .eval-name{ font-weight:700; font-size:15px; line-height:1.35; color:#f8fbff; }
   .pilot-page .eval-desc{ font-size:13px; color:var(--text-mid); }
 
-  .pilot-page .structure-table{ width:100%; border-collapse:separate; border-spacing:0; margin-top:28px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); border-radius:24px; overflow:hidden; }
+  .pilot-page .structure-table{ width:100%; table-layout: fixed; border-collapse:separate; border-spacing:0; margin-top:28px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); border-radius:24px; overflow:hidden; }
   .pilot-page .structure-table th,
-  .pilot-page .structure-table td{ padding:24px 22px; }
+  .pilot-page .structure-table td{ padding:24px 22px; word-break: break-word; overflow-wrap: anywhere; white-space: normal; }
   .pilot-page .structure-table th{ text-align:left; font-family:var(--mono); font-size:0.78rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--text-mid); border-bottom:1px solid rgba(255,255,255,0.08); }
   .pilot-page .structure-table tbody tr{ border-bottom:1px solid rgba(255,255,255,0.08); }
   .pilot-page .structure-table tbody tr:last-child{ border-bottom:none; }
