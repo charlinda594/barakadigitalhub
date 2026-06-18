@@ -1090,6 +1090,14 @@ const BarakaDigitalHub = () => {
         .flow-step { display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 999px; background: rgba(15,23,42,.05); border: 1px solid rgba(15,23,42,.08); color: #334155; font-size: 0.95rem; }
         .flow-step__number { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: #eff6ff; color: #0f172a; font-size: 0.82rem; font-weight: 700; }
         .hero-note { margin-top: 18px; max-width: 680px; color: #475569; font-size: 0.98rem; line-height: 1.75; margin-left: auto; margin-right: auto; }
+        .hero-visuals { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 28px 0 0; }
+        .hero-visual-card { background: rgba(15,23,42,.6); border: 1px solid rgba(59,130,246,.16); border-radius: 24px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 15px 40px rgba(0,0,0,.14); }
+        .hero-visual-badge { width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border-radius: 14px; background: rgba(59,130,246,.18); color: #7dd3fc; font-weight: 700; font-size: 0.9rem; }
+        .hero-visual-card strong { color: #f8fafc; font-size: 1rem; line-height: 1.35; }
+        .hero-visual-card span { color: #cbd5e1; font-size: 0.92rem; line-height: 1.6; }
+        .hero-visuals .hero-visual-card:nth-child(2) { background: rgba(8,24,40,.7); }
+        .hero-visuals .hero-visual-card:nth-child(3) { background: rgba(8,18,34,.75); }
+        .hero-note { margin-top: 18px; max-width: 680px; color: #475569; font-size: 0.98rem; line-height: 1.75; margin-left: auto; margin-right: auto; }
         .code-panel { position: relative; background: rgba(8,18,36,.92); border: 1px solid rgba(148,163,184,.22); color: #e2e8f0; border-radius: 28px; box-shadow: 0 28px 100px rgba(10,22,51,.30); overflow: hidden; backdrop-filter: blur(10px); font-family: 'Inter', Arial, sans-serif; }
         .code-panel::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px); background-size: 88px 88px; opacity: .12; pointer-events: none; }
         .code-panel-header { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; padding: 0 28px 0 28px; }
@@ -1114,11 +1122,11 @@ const BarakaDigitalHub = () => {
         .btn-primary:hover { transform:translateY(-2px);box-shadow:0 20px 42px rgba(15,55,100,.28);background:linear-gradient(135deg,#145d9e,#0d95b6); }
         .btn-secondary-alt { display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#0f4fad,#0b5fa9);color:white;padding:16px 30px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;border:none;transition:transform .22s,box-shadow .22s,background .22s;cursor:pointer;font-family:'Segoe UI', Arial, sans-serif;box-shadow:0 18px 36px rgba(15,75,155,.18); }
         .btn-secondary-alt:hover { background:linear-gradient(135deg,#0b5fa9,#0f4fad);transform:translateY(-2px);box-shadow:0 22px 44px rgba(15,75,155,.22); }
-        .scroll-indicator { display:inline-flex; flex-direction:column; align-items:center; gap:10px; margin-top:30px; color:#cbd5e1; font-size:0.95rem; letter-spacing:0.04em; text-transform: uppercase; font-weight:600; animation: indicator-wiggle 3.2s ease-in-out infinite; }
-        .scroll-indicator::before { content: ''; width: 1px; height: 24px; background: linear-gradient(180deg, rgba(125,207,255,0.95), rgba(125,207,255,0.12)); }
-        .indicator-arrow { display:inline-flex; align-items:center; justify-content:center; width:44px; height:44px; border-radius:50%; border:1px solid rgba(59,130,246,.35); color:#7dd3fc; font-size:1.15rem; background: rgba(15,23,42,.16); box-shadow: 0 0 0 0 rgba(125,207,255,.15); animation: arrow-pulse 1.8s ease-in-out infinite; }
-        .indicator-text { display:inline-flex; align-items:center; justify-content:center; position:relative; color:#e2e8f0; animation: text-glow 2.8s ease-in-out infinite; }
-        .indicator-text::after { content: ''; position:absolute; left:50%; bottom:-8px; transform:translateX(-50%); width:24px; height:2px; border-radius:999px; background: rgba(125,207,255,.8); opacity:.85; animation: line-fade 2.8s ease-in-out infinite; }
+        .scroll-indicator { display:inline-flex; flex-direction:column; align-items:center; gap:14px; margin-top:32px; color:#cbd5e1; font-size:1.14rem; letter-spacing:0.06em; text-transform: uppercase; font-weight:700; animation: indicator-wiggle 3.2s ease-in-out infinite; }
+        .scroll-indicator::before { content: ''; width: 1px; height: 28px; background: linear-gradient(180deg, rgba(125,207,255,0.95), rgba(125,207,255,0.12)); }
+        .indicator-arrow { display:inline-flex; align-items:center; justify-content:center; width:56px; height:56px; border-radius:50%; border:1px solid rgba(59,130,246,.45); color:#7dd3fc; font-size:1.3rem; background: rgba(15,23,42,.2); box-shadow: inset 0 0 0 1px rgba(125,207,255,.08), 0 12px 30px rgba(29,78,216,.18); animation: arrow-pulse 1.8s ease-in-out infinite; }
+        .indicator-text { display:inline-flex; align-items:center; justify-content:center; position:relative; color:#e2e8f0; animation: text-glow 2.8s ease-in-out infinite; text-shadow: 0 0 12px rgba(125,207,255,.15); }
+        .indicator-text::after { content: ''; position:absolute; left:50%; bottom:-10px; transform:translateX(-50%); width:30px; height:3px; border-radius:999px; background: rgba(125,207,255,.85); opacity:.95; animation: line-fade 2.8s ease-in-out infinite; }
         @keyframes arrow-pulse { 0%,100% { transform: translateY(0) scale(1); box-shadow: 0 0 0 0 rgba(125,207,255,0.22); } 50% { transform: translateY(8px) scale(1.03); box-shadow: 0 0 16px rgba(125,207,255,0.14); } }
         @keyframes indicator-wiggle { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
         @keyframes text-glow { 0%,100% { color:#e2e8f0; text-shadow: 0 0 0 rgba(125,207,255,0); } 50% { color:#f8fbff; text-shadow: 0 0 18px rgba(125,207,255,0.18); } }
@@ -1196,7 +1204,12 @@ const BarakaDigitalHub = () => {
           .hero-flow { justify-content: flex-start !important; }
           .hero-metrics { grid-template-columns: 1fr !important; }
           .hero-badge { justify-content: flex-start !important; }
-          .scroll-indicator { align-items: center !important; }
+          .hero-visuals { grid-template-columns: 1fr !important; }
+          .hero-visual-card { padding: 18px 18px !important; }
+          .hero-visual-badge { width: 32px !important; height: 32px !important; font-size: 0.82rem !important; }
+          .hero-visual-card strong { font-size: 0.98rem !important; }
+          .scroll-indicator { align-items: center !important; display: flex !important; justify-content: center !important; margin: 30px auto 0 !important; width: fit-content !important; font-size: 0.96rem !important; }
+          .indicator-arrow { width: 44px !important; height: 44px !important; font-size: 1.1rem !important; }
           .scroll-indicator::before { margin: 0; }
           .indicator-text { justify-content: center !important; }
 
@@ -1318,6 +1331,23 @@ const BarakaDigitalHub = () => {
                   <p className="hero-note">
                     Aligned to enterprise SLAs, secure controls, and data workflows for reliable model training delivery.
                   </p>
+                  <div className="hero-visuals">
+                    <div className="hero-visual-card">
+                      <div className="hero-visual-badge">01</div>
+                      <strong>Audit-ready workflows</strong>
+                      <span>Clear handoff and milestone visibility for every batch.</span>
+                    </div>
+                    <div className="hero-visual-card">
+                      <div className="hero-visual-badge">02</div>
+                      <strong>Data ops at scale</strong>
+                      <span>Built for teams that need repeatable quality across volume.</span>
+                    </div>
+                    <div className="hero-visual-card">
+                      <div className="hero-visual-badge">03</div>
+                      <strong>Secure delivery layers</strong>
+                      <span>Secure access controls, QA checks, and audit detail included.</span>
+                    </div>
+                  </div>
                   <div className="scroll-indicator">
                     <span className="indicator-arrow">↓</span>
                     <span className="indicator-text">Explore capabilities</span>
