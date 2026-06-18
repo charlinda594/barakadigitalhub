@@ -1114,6 +1114,15 @@ const BarakaDigitalHub = () => {
         .btn-primary:hover { transform:translateY(-2px);box-shadow:0 20px 42px rgba(15,55,100,.28);background:linear-gradient(135deg,#145d9e,#0d95b6); }
         .btn-secondary-alt { display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#0f4fad,#0b5fa9);color:white;padding:16px 30px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;border:none;transition:transform .22s,box-shadow .22s,background .22s;cursor:pointer;font-family:'Segoe UI', Arial, sans-serif;box-shadow:0 18px 36px rgba(15,75,155,.18); }
         .btn-secondary-alt:hover { background:linear-gradient(135deg,#0b5fa9,#0f4fad);transform:translateY(-2px);box-shadow:0 22px 44px rgba(15,75,155,.22); }
+        .scroll-indicator { display:inline-flex; flex-direction:column; align-items:center; gap:10px; margin-top:30px; color:#cbd5e1; font-size:0.95rem; letter-spacing:0.04em; text-transform: uppercase; font-weight:600; animation: indicator-wiggle 3.2s ease-in-out infinite; }
+        .scroll-indicator::before { content: ''; width: 1px; height: 24px; background: linear-gradient(180deg, rgba(125,207,255,0.95), rgba(125,207,255,0.12)); }
+        .indicator-arrow { display:inline-flex; align-items:center; justify-content:center; width:44px; height:44px; border-radius:50%; border:1px solid rgba(59,130,246,.35); color:#7dd3fc; font-size:1.15rem; background: rgba(15,23,42,.16); box-shadow: 0 0 0 0 rgba(125,207,255,.15); animation: arrow-pulse 1.8s ease-in-out infinite; }
+        .indicator-text { display:inline-flex; align-items:center; justify-content:center; position:relative; color:#e2e8f0; animation: text-glow 2.8s ease-in-out infinite; }
+        .indicator-text::after { content: ''; position:absolute; left:50%; bottom:-8px; transform:translateX(-50%); width:24px; height:2px; border-radius:999px; background: rgba(125,207,255,.8); opacity:.85; animation: line-fade 2.8s ease-in-out infinite; }
+        @keyframes arrow-pulse { 0%,100% { transform: translateY(0) scale(1); box-shadow: 0 0 0 0 rgba(125,207,255,0.22); } 50% { transform: translateY(8px) scale(1.03); box-shadow: 0 0 16px rgba(125,207,255,0.14); } }
+        @keyframes indicator-wiggle { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+        @keyframes text-glow { 0%,100% { color:#e2e8f0; text-shadow: 0 0 0 rgba(125,207,255,0); } 50% { color:#f8fbff; text-shadow: 0 0 18px rgba(125,207,255,0.18); } }
+        @keyframes line-fade { 0%,100% { opacity:.85; width:24px; } 50% { opacity:.2; width:32px; } }
         /* logo carousel */
         .logo-carousel { overflow: hidden; background: linear-gradient(180deg,#f8fbff 0%, #e9f1ff 50%, #edf7ff 100%); border-radius: 24px; padding: 32px 18px; margin-top: 28px; border: 1px solid rgba(15,23,42,.08); box-shadow: 0 24px 80px rgba(15,23,42,.08); }
         .logo-track { display:flex; gap:24px; align-items:center; width:max-content; animation: marquee-logos 28s linear infinite; }
@@ -1183,6 +1192,13 @@ const BarakaDigitalHub = () => {
           .logo-track { animation-duration: 14s !important; }
           .logo-item { min-width: 110px !important; padding: 12px 14px !important; min-height: 88px !important; }
           .logo-item img { max-height: 52px !important; max-width: 110px !important; }
+          .hero-grid { justify-items: stretch !important; }
+          .hero-flow { justify-content: flex-start !important; }
+          .hero-metrics { grid-template-columns: 1fr !important; }
+          .hero-badge { justify-content: flex-start !important; }
+          .scroll-indicator { align-items: center !important; }
+          .scroll-indicator::before { margin: 0; }
+          .indicator-text { justify-content: center !important; }
 
           /* Service card adjustments */
           .svc-card { padding: 14px 12px !important; box-shadow: none !important; }
@@ -1304,7 +1320,7 @@ const BarakaDigitalHub = () => {
                   </p>
                   <div className="scroll-indicator">
                     <span className="indicator-arrow">↓</span>
-                    <span>Explore capabilities</span>
+                    <span className="indicator-text">Explore capabilities</span>
                   </div>
                 </div>
               </div>
