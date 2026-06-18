@@ -887,7 +887,7 @@ const ContactPage = ({ goBack, isMobile }) => {
     <div style={{ minHeight: "100vh", paddingTop: 76, paddingBottom: 76, background: "transparent" }}>
       <PageHelmet title="Contact Us | Baraka Digital Hub" description="Get in touch with the Baraka Digital Hub team for AI training data, annotation services, or partnership enquiries." />
       <div style={{ maxWidth: 980, margin: "0 auto", padding: "0 24px" }}>
-        <button onClick={goBack} style={{ display: "flex", alignItems: "center", gap: 8, background: "none", border: "none", cursor: "pointer", color: "#0d2b4e", fontWeight: 700, fontSize: "0.95rem", marginBottom: 28, marginTop: 32, fontFamily: "inherit" }}>
+        <button onClick={goBack} style={{ display: "flex", alignItems: "center", gap: 8, background: "none", border: "none", cursor: "pointer", color: "#0d2b4e", fontWeight: 700, fontSize: "0.95rem", marginBottom: 28, fontFamily: "inherit" }}>
           <ChevronLeft size={18} /> Back to Home
         </button>
         <FadeIn>
@@ -1090,18 +1090,6 @@ const BarakaDigitalHub = () => {
         .flow-step { display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 999px; background: rgba(15,23,42,.05); border: 1px solid rgba(15,23,42,.08); color: #334155; font-size: 0.95rem; }
         .flow-step__number { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: #eff6ff; color: #0f172a; font-size: 0.82rem; font-weight: 700; }
         .hero-note { margin-top: 18px; max-width: 680px; color: #475569; font-size: 0.98rem; line-height: 1.75; margin-left: auto; margin-right: auto; }
-        .hero-visuals { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 28px 0 0; }
-        .hero-visual-card { background: rgba(15,23,42,.6); border: 1px solid rgba(59,130,246,.16); border-radius: 24px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 15px 40px rgba(0,0,0,.14); opacity: 0; animation: hero-rise 0.88s ease-out forwards; }
-        .hero-visual-badge { width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border-radius: 14px; background: rgba(59,130,246,.18); color: #7dd3fc; font-weight: 700; font-size: 0.9rem; }
-        .hero-visual-card strong { color: #f8fafc; font-size: 1rem; line-height: 1.35; }
-        .hero-visual-card span { color: #cbd5e1; font-size: 0.92rem; line-height: 1.6; }
-        .hero-visuals .hero-visual-card:nth-child(1) { animation-delay: 0.12s; }
-        .hero-visuals .hero-visual-card:nth-child(2) { background: rgba(8,24,40,.7); animation-delay: 0.2s; }
-        .hero-visuals .hero-visual-card:nth-child(3) { background: rgba(8,18,34,.75); animation-delay: 0.28s; }
-        .hero-note { margin-top: 18px; max-width: 680px; color: #475569; font-size: 0.98rem; line-height: 1.75; margin-left: auto; margin-right: auto; }
-        @keyframes hero-rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); }
-        .hero-note { margin-top: 18px; max-width: 680px; color: #475569; font-size: 0.98rem; line-height: 1.75; margin-left: auto; margin-right: auto; }
-        @keyframes hero-rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
         .code-panel { position: relative; background: rgba(8,18,36,.92); border: 1px solid rgba(148,163,184,.22); color: #e2e8f0; border-radius: 28px; box-shadow: 0 28px 100px rgba(10,22,51,.30); overflow: hidden; backdrop-filter: blur(10px); font-family: 'Inter', Arial, sans-serif; }
         .code-panel::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px); background-size: 88px 88px; opacity: .12; pointer-events: none; }
         .code-panel-header { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; padding: 0 28px 0 28px; }
@@ -1126,35 +1114,6 @@ const BarakaDigitalHub = () => {
         .btn-primary:hover { transform:translateY(-2px);box-shadow:0 20px 42px rgba(15,55,100,.28);background:linear-gradient(135deg,#145d9e,#0d95b6); }
         .btn-secondary-alt { display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#0f4fad,#0b5fa9);color:white;padding:16px 30px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;border:none;transition:transform .22s,box-shadow .22s,background .22s;cursor:pointer;font-family:'Segoe UI', Arial, sans-serif;box-shadow:0 18px 36px rgba(15,75,155,.18); }
         .btn-secondary-alt:hover { background:linear-gradient(135deg,#0b5fa9,#0f4fad);transform:translateY(-2px);box-shadow:0 22px 44px rgba(15,75,155,.22); }
-        .scroll-indicator { display:inline-flex; flex-direction:column; align-items:center; gap:14px; margin-top:32px; color:#cbd5e1; font-size:1.14rem; letter-spacing:0.06em; text-transform: uppercase; font-weight:700; animation: indicator-wiggle 3.2s ease-in-out infinite; }
-        .scroll-indicator .indicator-text { animation: tech-scan 2.8s ease-in-out infinite; }
-        .scroll-indicator::before { content: ''; width: 1px; height: 28px; background: linear-gradient(180deg, rgba(125,207,255,0.95), rgba(125,207,255,0.12)); }
-        .indicator-arrow { display:inline-flex; align-items:center; justify-content:center; width:56px; height:56px; border-radius:50%; border:1px solid rgba(59,130,246,.45); color:#7dd3fc; font-size:1.3rem; background: rgba(15,23,42,.2); box-shadow: inset 0 0 0 1px rgba(125,207,255,.08), 0 12px 30px rgba(29,78,216,.18); animation: arrow-pulse 1.8s ease-in-out infinite; }
-        .indicator-text { display:inline-flex; align-items:center; justify-content:center; position:relative; color:#e2e8f0; animation: text-glow 2.8s ease-in-out infinite; text-shadow: 0 0 12px rgba(125,207,255,.15); }
-        .indicator-text::after { content: ''; position:absolute; left:50%; bottom:-10px; transform:translateX(-50%); width:30px; height:3px; border-radius:999px; background: rgba(125,207,255,.85); opacity:.95; animation: line-fade 2.8s ease-in-out infinite; }
-        @keyframes arrow-pulse { 0%,100% { transform: translateY(0) scale(1); box-shadow: 0 0 0 0 rgba(125,207,255,0.22); } 50% { transform: translateY(8px) scale(1.03); box-shadow: 0 0 16px rgba(125,207,255,0.14); } }
-        @keyframes indicator-wiggle { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
-        @keyframes text-glow { 0%,100% { color:#e2e8f0; text-shadow: 0 0 0 rgba(125,207,255,0); } 50% { color:#f8fbff; text-shadow: 0 0 18px rgba(125,207,255,0.18); } }
-        @keyframes line-fade { 0%,100% { opacity:.85; width:24px; } 50% { opacity:.2; width:32px; } }
-        @keyframes hero-rise { 0% { opacity: 0; transform: translateY(24px); } 100% { opacity: 1; transform: translateY(0); } }
-        .hero-grid { opacity: 0; animation: hero-rise 0.88s ease-out forwards; }
-        .hero-visual-card { opacity: 0; animation: hero-rise 0.88s ease-out forwards; }
-        .hero-visual-card:nth-child(1) { animation-delay: 0.12s; }
-        .hero-visual-card:nth-child(2) { animation-delay: 0.2s; }
-        .hero-visual-card:nth-child(3) { animation-delay: 0.28s; }
-        @keyframes hero-rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
-        .hero-grid { position: relative; opacity: 0; animation: hero-rise 0.9s ease-out forwards; }
-        .hero-visual-card { animation: hero-rise 0.9s ease-out forwards; opacity: 0; }
-        .hero-visual-card:nth-child(1) { animation-delay: 0.12s; }
-        .hero-visual-card:nth-child(2) { animation-delay: 0.22s; }
-        .hero-visual-card:nth-child(3) { animation-delay: 0.32s; }
-        .indicator-text { display:inline-flex; align-items:center; justify-content:center; position:relative; color:#e2e8f0; animation: tech-scan 2.8s ease-in-out infinite; text-shadow: 0 0 12px rgba(125,207,255,.15); }
-        .indicator-text::after { content: ''; position:absolute; left:50%; bottom:-10px; transform:translateX(-50%); width:30px; height:3px; border-radius:999px; background: rgba(125,207,255,.85); opacity:.95; animation: line-fade 2.8s ease-in-out infinite; }
-        @keyframes arrow-pulse { 0%,100% { transform: translateY(0) scale(1); box-shadow: 0 0 0 0 rgba(125,207,255,0.22); } 50% { transform: translateY(8px) scale(1.03); box-shadow: 0 0 16px rgba(125,207,255,0.14); } }
-        @keyframes indicator-wiggle { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
-        @keyframes text-glow { 0%,100% { color:#e2e8f0; text-shadow: 0 0 0 rgba(125,207,255,0); } 50% { color:#f8fbff; text-shadow: 0 0 18px rgba(125,207,255,0.18); } }
-        @keyframes line-fade { 0%,100% { opacity:.85; width:24px; } 50% { opacity:.2; width:32px; } }
-        @keyframes tech-scan { 0%,100% { color:#cbd5e1; text-shadow: 0 0 0 rgba(125,207,255,0), inset 0 0 0 rgba(125,207,255,0); letter-spacing:0.06em; } 25% { color:#7dd3fc; text-shadow: 0 0 8px rgba(125,207,255,0.3), inset 0 0 4px rgba(125,207,255,0.1); } 50% { color:#f8fbff; text-shadow: 0 0 20px rgba(125,207,255,0.5), inset 0 0 8px rgba(125,207,255,0.2); letter-spacing:0.08em; } 75% { color:#7dd3fc; text-shadow: 0 0 12px rgba(125,207,255,0.4), inset 0 0 4px rgba(125,207,255,0.1); } }
         /* logo carousel */
         .logo-carousel { overflow: hidden; background: linear-gradient(180deg,#f8fbff 0%, #e9f1ff 50%, #edf7ff 100%); border-radius: 24px; padding: 32px 18px; margin-top: 28px; border: 1px solid rgba(15,23,42,.08); box-shadow: 0 24px 80px rgba(15,23,42,.08); }
         .logo-track { display:flex; gap:24px; align-items:center; width:max-content; animation: marquee-logos 28s linear infinite; }
@@ -1197,7 +1156,7 @@ const BarakaDigitalHub = () => {
         .highlight-pill { display: inline-flex; align-items: center; justify-content: center; width: fit-content; padding: 10px 16px; border-radius: 9999px; background: #2563eb; color: white; font-size: 0.88rem; font-weight: 700; }
         .about-grid, .impact-grid, .impact-highlight-grid { width: 100%; }
         .nav-link { color: inherit; font-weight:500;font-size:.88rem;text-decoration:none;cursor:pointer;transition:color .2s;background:none;border:none;font-family:inherit; }
-        .nav-link:hover { color: #60a5fa; }
+        .nav-link:hover { color: #1d4ed8; }
         @media(max-width:1024px) {
           .hero-grid { grid-template-columns:1fr !important; }
           .hero-right { display:block !important; }
@@ -1224,18 +1183,6 @@ const BarakaDigitalHub = () => {
           .logo-track { animation-duration: 14s !important; }
           .logo-item { min-width: 110px !important; padding: 12px 14px !important; min-height: 88px !important; }
           .logo-item img { max-height: 52px !important; max-width: 110px !important; }
-          .hero-grid { justify-items: stretch !important; }
-          .hero-flow { justify-content: flex-start !important; }
-          .hero-metrics { grid-template-columns: 1fr !important; }
-          .hero-badge { justify-content: flex-start !important; }
-          .hero-visuals { grid-template-columns: 1fr !important; }
-          .hero-visual-card { padding: 18px 18px !important; }
-          .hero-visual-badge { width: 32px !important; height: 32px !important; font-size: 0.82rem !important; }
-          .hero-visual-card strong { font-size: 0.98rem !important; }
-          .scroll-indicator { align-items: center !important; display: flex !important; justify-content: center !important; margin: 30px auto 0 !important; width: fit-content !important; font-size: 0.96rem !important; }
-          .indicator-arrow { width: 44px !important; height: 44px !important; font-size: 1.1rem !important; }
-          .scroll-indicator::before { margin: 0; }
-          .indicator-text { justify-content: center !important; }
 
           /* Service card adjustments */
           .svc-card { padding: 14px 12px !important; box-shadow: none !important; }
@@ -1247,14 +1194,12 @@ const BarakaDigitalHub = () => {
         @media(max-width:768px) {
           .hidden-mobile { display:none !important; }
           .mobile-menu-btn { display:flex !important; }
-          .mobile-menu-panel { backdrop-filter: blur(16px); background: rgba(255,255,255,.92); border-top: 1px solid rgba(0,0,0,.06); }
-          .mobile-menu-panel a { color: #475569; font-weight: 500; }
         }
         .mobile-menu-btn { display:none; }
-        .hidden-mobile { display: none !important; }
+        .hidden-mobile { display:flex; }
       `}</style>
 
-      <nav style={{ position: "fixed", top:0, left:0, right:0, zIndex: 100, transition:"all .3s", background: (scrolled||page!=="home") ? "rgba(15,23,42,.96)" : "transparent", backdropFilter: (scrolled||page!=="home") ? "blur(20px)" : "none", borderBottom: (scrolled||page!=="home") ? "1px solid rgba(255,255,255,.08)" : "none", padding: "0", color: "#f8fafc" }}>
+      <nav style={{ position: "fixed", top:0, left:0, right:0, zIndex: 100, transition:"all .3s", background: (scrolled||page!=="home") ? "rgba(255,255,255,.98)" : "transparent", backdropFilter: (scrolled||page!=="home") ? "blur(20px)" : "none", borderBottom: (scrolled||page!=="home") ? "1px solid rgba(0,0,0,.08)" : "none", padding: "0", color: "#0f172a" }}>
         <div className="page-container" style={{ display:"flex", alignItems:"center", justifyContent:"space-between", height: scrolled ? 84 : 88, padding: "14px 24px" }}>
           <a href="/" onClick={(e) => { e.preventDefault(); navigate("home"); }} style={{ display:"flex", alignItems:"center", gap:10, textDecoration:"none", color:"inherit", padding:0 }}>
             <img src="/favicon-512.png" alt="Baraka Digital Hub logo" style={{ height:56, width:"auto", objectFit:"contain" }} />
@@ -1264,7 +1209,7 @@ const BarakaDigitalHub = () => {
               <a key={l.page} href={l.page === "home" ? "/" : `/${l.page}`} onClick={(e) => { e.preventDefault(); navigate(l.page); }} className="nav-link" style={{ textDecoration: "none" }}>{l.label}</a>
             ))}
           </div>
-          <button onClick={() => setNav(!nav)} className="mobile-menu-btn" style={{ background:"none", border:"none", cursor:"pointer", color: "#f8fafc" }}>
+          <button onClick={() => setNav(!nav)} className="mobile-menu-btn" style={{ background:"none", border:"none", cursor:"pointer", color: "#0f172a" }}>
             {nav ? <X size={24} /> : <Menu size={24} />}
           </button>
         </div>
@@ -1311,7 +1256,7 @@ const BarakaDigitalHub = () => {
       {page === "home" && (
         <>
           <PageHelmet title="Enterprise AI Data Operations | Baraka Digital Hub" description="Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with secure workflows, transparent QA, and production-ready model training datasets." canonical="/" />
-          <section style={{ position:"relative", left:"50%", right:"50%", width:"100vw", maxWidth:"100vw", marginLeft:"-50vw", marginRight:"-50vw", paddingTop:88, paddingBottom:80, paddingLeft:0, paddingRight:0, overflow:"visible", background:"linear-gradient(135deg, #06101f 0%, #0c1628 28%, #101d35 58%, #081223 100%)" }}>
+          <section style={{ position:"relative", left:"50%", right:"50%", width:"100vw", maxWidth:"100vw", marginLeft:"-50vw", marginRight:"-50vw", paddingTop:72, paddingBottom:80, paddingLeft:0, paddingRight:0, overflow:"visible", background:"linear-gradient(135deg, #06101f 0%, #0c1628 28%, #101d35 58%, #081223 100%)" }}>
             <div className="dot-grid" style={{ position:"absolute", inset:0, opacity:.6, pointerEvents: "none" }} />
             <div className="hero-tech-grid" />
             <div className="hero-tech-overlay" />
@@ -1335,8 +1280,8 @@ const BarakaDigitalHub = () => {
                     Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with disciplined workflows, secure data handling, and transparent QA. We support global teams with repeatable delivery, audit-ready governance, and production-ready training datasets.
                   </p>
                   <div style={{ display:"flex", justifyContent: isMobile ? "flex-start" : "center", gap:16, flexWrap:"wrap", marginBottom:32 }}>
-                    <button type="button" onClick={() => navigate("pilot")} className="btn-primary" style={{ background: "linear-gradient(135deg, #1d7fd8, #0c9ac7)", boxShadow: "0 22px 52px rgba(20,60,120,.28)", color: "#ffffff", fontWeight: 700, fontSize: "1rem", padding: "16px 32px", border: "1px solid rgba(125,207,255,.2)", backdropFilter: "blur(12px)" }}>Start Pilot Program <ArrowRight size={18} /></button>
-                    <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ background: "rgba(8,100,180,.15)", boxShadow: "0 18px 44px rgba(20,60,120,.12)", color: "#7dd3fc", fontWeight: 700, fontSize: "1rem", padding: "16px 32px", border: "1.5px solid rgba(125,207,255,.32)", backdropFilter: "blur(12px)", transition: "all .3s ease" }}>Explore Services</button>
+                    <button type="button" onClick={() => navigate("pilot")} className="btn-primary" style={{ background: "linear-gradient(135deg, #0c5fa0, #0c78be)", boxShadow: "0 22px 52px rgba(10,44,82,.24)", color: "#ffffff" }}>Start Pilot Program <ArrowRight size={17} /></button>
+                    <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ background: "linear-gradient(135deg, #0f78da, #0b6ca8)", boxShadow: "0 18px 44px rgba(11,44,88,.18)", color: "#ffffff" }}>Explore Services</button>
                   </div>
                   <div className="hero-metrics">
                     {[{v:"100+", l:"Certified specialists"},{v:"100%", l:"QA coverage"},{v:"90%+", l:"Accuracy target"},{v:"40–70%", l:"Cost vs US/EU"}].map((s,i)=>(
@@ -1346,26 +1291,20 @@ const BarakaDigitalHub = () => {
                       </div>
                     ))}
                   </div>
-                  <p className="hero-note">
-                    Designed for secure, repeatable model-delivery workflows at enterprise scale.
-                  </p>
-                  <div className="hero-visuals">
-                    <div className="hero-visual-card" style={{ animationDelay: '0.1s' }}>
-                      <div className="hero-visual-badge">01</div>
-                      <strong>Audit-ready workflows</strong>
-                    </div>
-                    <div className="hero-visual-card" style={{ animationDelay: '0.18s' }}>
-                      <div className="hero-visual-badge">02</div>
-                      <strong>Data ops at scale</strong>
-                    </div>
-                    <div className="hero-visual-card" style={{ animationDelay: '0.26s' }}>
-                      <div className="hero-visual-badge">03</div>
-                      <strong>Secure delivery layers</strong>
-                    </div>
+                  <div className="hero-flow">
+                    {["Secure data intake", "QA, governance, and review", "Deliver model-ready output"].map((step, index) => (
+                      <div key={index} className="flow-step">
+                        <span className="flow-step__number">0{index + 1}</span>
+                        <span>{step}</span>
+                      </div>
+                    ))}
                   </div>
+                  <p className="hero-note">
+                    Aligned to enterprise SLAs, secure controls, and data workflows for reliable model training delivery.
+                  </p>
                   <div className="scroll-indicator">
                     <span className="indicator-arrow">↓</span>
-                    <span className="indicator-text">Explore capabilities</span>
+                    <span>Explore capabilities</span>
                   </div>
                 </div>
               </div>
@@ -1458,7 +1397,7 @@ const BarakaDigitalHub = () => {
             </div>
           </section>
 
-          <section style={{ padding: isMobile ? "56px 18px" : "88px 24px", background: "linear-gradient(180deg,#eef7ff 0%,#f8fcff 55%,#ffffff 100%)", position: "relative", overflow: "visible" }}>
+          <section style={{ padding: isMobile ? "56px 18px" : "88px 24px", background: "linear-gradient(180deg,#eef7ff 0%,#f8fcff 55%,#ffffff 100%)", position: "relative", overflow: "hidden" }}>
             <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 18% 20%, rgba(59,130,246,.14), transparent 18%), radial-gradient(circle at 82% 22%, rgba(15,157,104,.12), transparent 20%), repeating-linear-gradient(135deg, transparent 0, transparent 32px, rgba(14,165,233,.05) 32px, rgba(14,165,233,.05) 33px)", pointerEvents: "none" }} />
             <div style={{ position: "relative", maxWidth: 1100, margin: "0 auto", zIndex: 1 }}>
               <FadeIn>
