@@ -1397,13 +1397,13 @@ const BarakaDigitalHub = () => {
             </div>
           </section>
 
-          <section style={{ padding: isMobile ? "56px 18px" : "88px 24px", background: "linear-gradient(180deg,#eef7ff 0%,#f8fcff 55%,#ffffff 100%)", position: "relative", overflow: "hidden" }}>
-            <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 18% 20%, rgba(59,130,246,.14), transparent 18%), radial-gradient(circle at 82% 22%, rgba(15,157,104,.12), transparent 20%), repeating-linear-gradient(135deg, transparent 0, transparent 32px, rgba(14,165,233,.05) 32px, rgba(14,165,233,.05) 33px)", pointerEvents: "none" }} />
+          <section style={{ padding: isMobile ? "56px 18px" : "88px 24px", background: "linear-gradient(180deg,#06101d 0%,#081228 48%,#0c162d 100%)", position: "relative", overflow: "hidden" }}>
+            <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 18% 20%, rgba(59,130,246,.12), transparent 18%), radial-gradient(circle at 82% 22%, rgba(15,157,104,.10), transparent 20%), repeating-linear-gradient(135deg, transparent 0, transparent 32px, rgba(14,165,233,.04) 32px, rgba(14,165,233,.04) 33px)", pointerEvents: "none" }} />
             <div style={{ position: "relative", maxWidth: 1100, margin: "0 auto", zIndex: 1 }}>
               <FadeIn>
                 <div style={{ textAlign: "center", marginBottom: isMobile ? 32 : 52 }}>
-                  <h2 className="section-h2 font-display" style={{ fontSize: "2.6rem", fontWeight: 800, color: "#ffffff", letterSpacing: "-.03em", marginBottom: 12 }}>Trusted tools and delivery partners</h2>
-                  <p style={{ color: "#64748b", fontSize: "1rem", maxWidth: 520, margin: "0 auto", lineHeight: 1.75 }}>Baraka Digital Hub pairs disciplined tooling with secure processes so our Nairobi delivery teams can produce reliable, compliant data operations for global clients.</p>
+                  <h2 className="section-h2 font-display" style={{ fontSize: "2.6rem", fontWeight: 800, color: "#e6f7ff", letterSpacing: "-.03em", marginBottom: 12 }}>Trusted tools and delivery partners</h2>
+                  <p style={{ color: "#94a3b8", fontSize: "1rem", maxWidth: 520, margin: "0 auto", lineHeight: 1.75 }}>Baraka Digital Hub pairs disciplined tooling with secure processes so our Nairobi delivery teams can produce reliable, compliant data operations for global clients.</p>
                 </div>
               </FadeIn>
               <FadeIn delay={0.08}>
