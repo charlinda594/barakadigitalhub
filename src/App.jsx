@@ -1322,8 +1322,16 @@ const BarakaDigitalHub = () => {
                 <div style={{ width:"100%", maxWidth:760, textAlign: isMobile ? "left" : "center" }}>
                   <div className="hero-badge" style={{ marginBottom: 20, background:"rgba(8,14,25,.18)", border:"1px solid rgba(14,165,233,.18)", color:"#e2e8f0", boxShadow:"0 16px 40px rgba(5,12,22,.18)" }}>
                     <span className="ani-pulse" />
-                   p className="hero-note">
-                    Designed for secure, repeatable model-delivery workflows at enterprise scale
+                    <span>Empowering Futures through Technology</span>
+                  </div>
+                  <h1 className="hero-h1 font-display" style={{ fontSize: isMobile ? "3rem" : "4.4rem", fontWeight:900, lineHeight:1.04, letterSpacing:"-.03em", color:"#ffffff", marginBottom:14, textShadow:"0 10px 32px rgba(0,0,0,.28)" }}>
+                    Enterprise AI data operations
+                    <br />
+                    <span style={{ color:"#7dd3fc", fontWeight:900 }}>Built for secure, scalable model delivery</span>
+                  </h1>
+                  <p style={{ color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:1.9, marginBottom:34, fontFamily:"'Inter', Arial, sans-serif", maxWidth:660 }}>
+                    Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with disciplined workflows, secure data handling, and transparent QA. We support global teams with repeatable delivery, audit-ready governance, and production-ready training datasets.
+                  </p>
                   <div style={{ display:"flex", justifyContent: isMobile ? "flex-start" : "center", gap:16, flexWrap:"wrap", marginBottom:32 }}>
                     <button type="button" onClick={() => navigate("pilot")} className="btn-primary" style={{ background: "linear-gradient(135deg, #0c5fa0, #0c78be)", boxShadow: "0 22px 52px rgba(10,44,82,.24)", color: "#ffffff" }}>Start Pilot Program <ArrowRight size={17} /></button>
                     <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ background: "linear-gradient(135deg, #0f78da, #0b6ca8)", boxShadow: "0 18px 44px rgba(11,44,88,.18)", color: "#ffffff" }}>Explore Services</button>
@@ -1336,16 +1344,8 @@ const BarakaDigitalHub = () => {
                       </div>
                     ))}
                   </div>
-                  <div className="hero-flow">
-                    {["Secure data intake", "QA, governance, and review", "Deliver model-ready output"].map((step, index) => (
-                      <div key={index} className="flow-step">
-                        <span className="flow-step__number">0{index + 1}</span>
-                        <span>{step}</span>
-                      </div>
-                    ))}
-                  </div>
                   <p className="hero-note">
-                    Aligned to enterprise SLAs, secure controls, and data workflows for reliable model training delivery.
+                    Designed for secure, repeatable model-delivery workflows at enterprise scale.
                   </p>
                   <div className="hero-visuals">
                     <div className="hero-visual-card" style={{ animationDelay: '0.1s' }}>
