@@ -1274,31 +1274,31 @@ const BarakaDigitalHub = () => {
                     <span className="ani-pulse" />
                     <span>Empowering Futures through Technology</span>
                   </div>
-                  <h1 className="hero-h1 font-display" style={{ fontSize: isMobile ? "3rem" : "4.4rem", fontWeight:900, lineHeight:1.04, letterSpacing:"-.03em", color:"#ffffff", marginBottom:14, textShadow:"0 10px 32px rgba(0,0,0,.28)" }}>
+                  <h1 className="hero-h1 font-display" style={{ fontSize: isMobile ? "3rem" : "4.4rem", fontWeight:900, lineHeight:1.04, letterSpacing:"-.03em", background:"linear-gradient(135deg, #ffffff 0%, #e0f2fe 45%, #7dd3fc 100%)", WebkitBackgroundClip:"text", WebkitTextFillColor:"transparent", backgroundClip:"text", marginBottom:14 }}>
                     Enterprise AI data operations
                     <br />
-                    <span style={{ color:"#7dd3fc", fontWeight:900 }}>Built for secure, scalable model delivery</span>
+                    <span style={{ background:"linear-gradient(135deg, #7dd3fc 0%, #38bdf8 100%)", WebkitBackgroundClip:"text", WebkitTextFillColor:"transparent", backgroundClip:"text", fontWeight:900 }}>Built for secure, scalable model delivery</span>
                   </h1>
                   <p style={{ color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:1.9, marginBottom:34, fontFamily:"'Inter', Arial, sans-serif", maxWidth:660 }}>
                     Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with disciplined workflows, secure data handling, and transparent QA. We support global teams with repeatable delivery, audit-ready governance, and production-ready training datasets.
                   </p>
-                  <div style={{ display:"flex", justifyContent: isMobile ? "flex-start" : "center", gap:16, flexWrap:"wrap", marginBottom:32 }}>
-                    <button type="button" onClick={() => navigate("pilot")} className="btn-primary" style={{ background: "linear-gradient(135deg, #0c5fa0, #0c78be)", boxShadow: "0 22px 52px rgba(10,44,82,.24)", color: "#ffffff" }}>Start Pilot Program <ArrowRight size={17} /></button>
-                    <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ background: "linear-gradient(135deg, #0f78da, #0b6ca8)", boxShadow: "0 18px 44px rgba(11,44,88,.18)", color: "#ffffff" }}>Explore Services</button>
+                  <div style={{ display:"flex", justifyContent: isMobile ? "flex-start" : "center", gap:18, flexWrap:"wrap", marginBottom:36 }}>
+                    <button type="button" onClick={() => navigate("pilot")} className="btn-primary" style={{ background: "linear-gradient(135deg, #0c5fa0, #0c78be)", boxShadow: "0 24px 60px rgba(12,95,160,.3)", color: "#ffffff", border:"1px solid rgba(125,211,252,0.3)", backdropFilter:"blur(12px)", fontSize:"1rem", fontWeight:700, letterSpacing:"0.02em", padding:"14px 32px", borderRadius:12 }}>Start Pilot Program <ArrowRight size={18} style={{marginLeft:8}} /></button>
+                    <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ background: "linear-gradient(135deg, rgba(125,211,252,0.12) 0%, rgba(59,130,246,0.08) 100%)", boxShadow: "0 16px 40px rgba(11,44,88,.12)", color: "#7dd3fc", border:"1.5px solid rgba(125,211,252,0.4)", backdropFilter:"blur(12px)", fontSize:"1rem", fontWeight:700, letterSpacing:"0.02em", padding:"14px 32px", borderRadius:12 }}>Explore Services</button>
                   </div>
                   <div className="hero-metrics">
                     {[{v:"100+", l:"Certified specialists"},{v:"100%", l:"QA coverage"},{v:"90%+", l:"Accuracy target"},{v:"40–70%", l:"Cost vs US/EU"}].map((s,i)=>(
-                      <div key={i} className="metric-card" style={{ background:"rgba(15,23,42,.12)", border:"1px solid rgba(59,130,246,.16)" }}>
-                        <div className="metric-value">{s.v}</div>
-                        <div className="metric-label">{s.l}</div>
+                      <div key={i} className="metric-card" style={{ background:"linear-gradient(135deg, rgba(59,130,246,.08) 0%, rgba(125,211,252,.04) 100%)", border:"1px solid rgba(59,130,246,.24)", borderRadius:16, padding:"16px 18px", backdropFilter:"blur(8px)" }}>
+                        <div className="metric-value" style={{ fontSize:isMobile?"1.6rem":"1.8rem", fontWeight:900, background:"linear-gradient(135deg, #7dd3fc 0%, #38bdf8 100%)", WebkitBackgroundClip:"text", WebkitTextFillColor:"transparent", backgroundClip:"text" }}>{s.v}</div>
+                        <div className="metric-label" style={{ fontSize:isMobile?"0.8rem":"0.85rem", color:"#cbd5e1", marginTop:6, fontWeight:600 }}>{s.l}</div>
                       </div>
                     ))}
                   </div>
                   <div className="hero-flow">
                     {["Secure data intake", "QA, governance, and review", "Deliver model-ready output"].map((step, index) => (
-                      <div key={index} className="flow-step">
-                        <span className="flow-step__number">0{index + 1}</span>
-                        <span>{step}</span>
+                      <div key={index} className="flow-step" style={{ background:"linear-gradient(135deg, rgba(59,130,246,.08) 0%, rgba(125,211,252,.04) 100%)", border:"1px solid rgba(59,130,246,.2)", borderRadius:12, padding:"14px 20px", backdropFilter:"blur(8px)" }}>
+                        <span className="flow-step__number" style={{ background:"linear-gradient(135deg, #7dd3fc 0%, #38bdf8 100%)", WebkitBackgroundClip:"text", WebkitTextFillColor:"transparent", backgroundClip:"text", fontSize:"1.1rem" }}>0{index + 1}</span>
+                        <span style={{ color:"#cbd5e1", fontSize:"0.95rem", fontWeight:600 }}>{step}</span>
                       </div>
                     ))}
                   </div>
