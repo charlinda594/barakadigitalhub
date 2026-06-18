@@ -1217,7 +1217,7 @@ const BarakaDigitalHub = () => {
           </button>
         </div>
         {nav && (
-          <div className="mobile-menu-panel" style={{ padding:"12px 0" }}>
+          <div className="mobile-menu-panel" style={{ padding:"12px 0", background: "rgba(6,36,77,0.6)", backdropFilter: "blur(20px)", borderTop: "1px solid rgba(255,255,255,0.1)" }}>
             {navLinks.map(l => (
               <a key={l.page} href={l.page === "home" ? "/" : `/${l.page}`} onClick={(e) => { e.preventDefault(); navigate(l.page); setNav(false); }} style={{ display:"block", width:"100%", textAlign:"left", padding:"13px 24px", color: "#ffffff", fontWeight:500, background:"none", border:"none", cursor:"pointer", fontSize:"0.95rem", fontFamily:"inherit", textDecoration:"none" }}>{l.label}</a>
             ))}
