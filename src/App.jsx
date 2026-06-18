@@ -490,7 +490,7 @@ const ServicesPage = ({ goBack, navigate, isMobile }) => {
           <div style={{ marginTop: 48, background: "linear-gradient(135deg, rgba(29,78,216,0.96), rgba(6,95,170,0.94))", borderRadius: 24, padding: "40px 36px", textAlign: "center", boxShadow: "0 24px 64px rgba(0,0,0,0.28)" }}>
             <h3 className="font-display" style={{ fontSize: "1.4rem", fontWeight: 800, color: "white", marginBottom: 12 }}>Need a custom workflow?</h3>
             <p style={{ color: "rgba(255,255,255,0.88)", marginBottom: 24, fontSize: "1rem" }}>We tailor annotation pipelines to your exact tooling, formats, and quality thresholds.</p>
-            <button onClick={() => navigate("pilot")} style={{ background: "white", color: "#0f172a", border: "none", borderRadius: 12, padding: "14px 28px", fontWeight: 700, fontSize: "0.95rem", cursor: "pointer", fontFamily: "inherit" }}>
+            <button onClick={() => navigate("pilot")} style={{ background: "white", color: "#ffffff", border: "none", borderRadius: 12, padding: "14px 28px", fontWeight: 700, fontSize: "0.95rem", cursor: "pointer", fontFamily: "inherit" }}>
               Start a Pilot →
             </button>
           </div>
@@ -529,7 +529,7 @@ const CareersPage = ({ goBack, setPage, navigate, isMobile }) => {
         <FadeIn delay={0.1}>
           <div style={{ background: "white", borderRadius: 24, padding: "40px 32px", border: "1px solid #e2e8f0", boxShadow: "0 18px 48px rgba(15,23,42,0.06)", textAlign: "center" }}>
             <h2 className="section-h2" style={{ marginBottom: 18 }}>No open roles right now</h2>
-            <p style={{ color: "#475569", fontSize: "1rem", lineHeight: 1.8, maxWidth: 660, margin: "0 auto 24px" }}>
+            <p style={{ color: "#ffffff", fontSize: "1rem", lineHeight: 1.8, maxWidth: 660, margin: "0 auto 24px" }}>
               We are not actively hiring at the moment, but we still welcome inquiries from talented people who want to join our mission. If you'd like to connect, send us a note and we’ll let you know when the next opportunities become available.
             </p>
             <button onClick={() => navigate("contact")} style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 8, padding: "14px 24px", borderRadius: 12, background: "linear-gradient(135deg, rgba(29,78,216,0.96), rgba(6,95,170,0.94))", color: "white", fontWeight: 700, border: "none", cursor: "pointer" }}>
@@ -588,10 +588,10 @@ const PrivacyPage = ({ goBack, isMobile }) => {
                 </div>
                 <h2 className="section-h2" style={{ margin: 0, fontSize: "1.1rem" }}>ISO 27001</h2>
               </div>
-              <p style={{ color: "#475569", lineHeight: 1.75 }}>
+              <p style={{ color: "#ffffff", lineHeight: 1.75 }}>
                 Our information security practices are structured around ISO 27001 principles — the international standard for managing information security risks.
               </p>
-              <ul style={{ listStyle: "none", padding: 0, margin: "18px 0 0", display: "grid", gap: 10, color: "#475569" }}>
+              <ul style={{ listStyle: "none", padding: 0, margin: "18px 0 0", display: "grid", gap: 10, color: "#ffffff" }}>
                 {[
                   "All staff sign NDAs before accessing any client data",
                   "Locked workstations during all client work sessions",
@@ -615,10 +615,10 @@ const PrivacyPage = ({ goBack, isMobile }) => {
                 </div>
                 <h2 className="section-h2" style={{ margin: 0, fontSize: "1.1rem" }}>ISO 9001</h2>
               </div>
-              <p style={{ color: "#475569", lineHeight: 1.75 }}>
+              <p style={{ color: "#ffffff", lineHeight: 1.75 }}>
                 Our quality procedures follow ISO 9001 principles — ensuring consistent, measurable, and continuously improving service delivery.
               </p>
-              <ul style={{ listStyle: "none", padding: 0, margin: "18px 0 0", display: "grid", gap: 10, color: "#475569" }}>
+              <ul style={{ listStyle: "none", padding: 0, margin: "18px 0 0", display: "grid", gap: 10, color: "#ffffff" }}>
                 {[
                   "Documented procedures for every service type",
                   "Minimum 95% certification pass before any live project",
@@ -642,7 +642,7 @@ const PrivacyPage = ({ goBack, isMobile }) => {
             <div style={{ display: "grid", gap: 18, gridTemplateColumns: sectionGrid }}>
               <div>
                 <p style={{ fontSize: "0.82rem", fontWeight: 700, color: "#0d2b4e", marginBottom: 10 }}>Client-provided data</p>
-                <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: 10, color: "#475569" }}>
+                <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: 10, color: "#ffffff" }}>
                   {[
                     "Project files and task materials shared for annotation, transcription, or processing",
                     "Contact information for communication and invoicing",
@@ -657,7 +657,7 @@ const PrivacyPage = ({ goBack, isMobile }) => {
               </div>
               <div>
                 <p style={{ fontSize: "0.82rem", fontWeight: 700, color: "#0d2b4e", marginBottom: 10 }}>Website visitor data</p>
-                <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: 10, color: "#475569" }}>
+                <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: 10, color: "#ffffff" }}>
                   {[
                     "Name and email address submitted via contact or enquiry forms",
                     "General analytics data (page visits, device type) — no personal identifiers",
@@ -683,9 +683,9 @@ const PrivacyPage = ({ goBack, isMobile }) => {
               { label: "NDAs & agreements", title: "Duration + 5 years", text: "Contractual documents retained for legal compliance and audit purposes." }
             ].map((card, index) => (
               <div key={index} style={{ background: "#eff6ff", borderRadius: 20, padding: "22px 20px", border: "1px solid #dbeafe" }}>
-                <span style={{ display: "block", fontSize: "0.78rem", fontWeight: 700, color: "#475569", textTransform: "uppercase", letterSpacing: "0.06em", marginBottom: 8 }}>{card.label}</span>
+                <span style={{ display: "block", fontSize: "0.78rem", fontWeight: 700, color: "#ffffff", textTransform: "uppercase", letterSpacing: "0.06em", marginBottom: 8 }}>{card.label}</span>
                 <strong style={{ display: "block", fontSize: "1rem", color: "#0d2b4e", marginBottom: 10 }}>{card.title}</strong>
-                <p style={{ color: "#475569", lineHeight: 1.65, margin: 0 }}>{card.text}</p>
+                <p style={{ color: "#ffffff", lineHeight: 1.65, margin: 0 }}>{card.text}</p>
               </div>
             ))}
           </div>
@@ -695,7 +695,7 @@ const PrivacyPage = ({ goBack, isMobile }) => {
           <div style={{ background: "white", borderRadius: 24, border: "1px solid rgba(0,0,0,0.08)", padding: "26px 24px", marginBottom: 16 }}>
             <div style={{ display: "grid", gap: 18, marginBottom: 16 }}>
               <h2 className="section-h2" style={{ margin: 0, fontSize: "1.35rem", color: "#0d2b4e" }}>Your rights under our privacy framework</h2>
-              <p style={{ color: "#475569", lineHeight: 1.75, margin: 0 }}>
+              <p style={{ color: "#ffffff", lineHeight: 1.75, margin: 0 }}>
                 In alignment with GDPR principles and the Kenya Data Protection Act 2019, you have the following rights over any personal data we hold:
               </p>
             </div>
@@ -710,7 +710,7 @@ const PrivacyPage = ({ goBack, isMobile }) => {
               ].map((item, index) => (
                 <div key={index} style={{ background: "#f1f5f9", borderRadius: 18, padding: "18px 16px" }}>
                   <span style={{ display: "block", fontSize: "0.78rem", fontWeight: 700, color: "#0d7377", marginBottom: 6 }}>{item.title}</span>
-                  <p style={{ color: "#475569", lineHeight: 1.6, margin: 0 }}>{item.text}</p>
+                  <p style={{ color: "#ffffff", lineHeight: 1.6, margin: 0 }}>{item.text}</p>
                 </div>
               ))}
             </div>
@@ -724,7 +724,7 @@ const PrivacyPage = ({ goBack, isMobile }) => {
                 <div style={{ width: 42, height: 42, borderRadius: 14, background: "#e6f4f4", display: "grid", placeItems: "center", color: "#0d7377", fontSize: 18 }}>🏛️</div>
                 <h2 className="section-h2" style={{ margin: 0, fontSize: "1.25rem", color: "#0d2b4e" }}>Regulatory basis & frameworks</h2>
               </div>
-              <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: 14, color: "#475569" }}>
+              <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: 14, color: "#ffffff" }}>
                 {[
                   { title: "Kenya Data Protection Act 2019", text: "Our primary regulatory obligation. We are committed to registration with the Office of the Data Protection Commissioner (ODPC) as we formalise operations." },
                   { title: "GDPR Principles (EU)", text: "Applied voluntarily to all international client engagements — including lawfulness, data minimisation, purpose limitation, and accountability." },
@@ -733,7 +733,7 @@ const PrivacyPage = ({ goBack, isMobile }) => {
                 ].map((item, index) => (
                   <li key={index} style={{ display: "grid", gap: 6 }}>
                     <strong style={{ color: "#0d2b4e", fontSize: "1rem" }}>{item.title}</strong>
-                    <span style={{ color: "#475569", lineHeight: 1.7 }}>{item.text}</span>
+                    <span style={{ color: "#ffffff", lineHeight: 1.7 }}>{item.text}</span>
                   </li>
                 ))}
               </ul>
@@ -764,8 +764,8 @@ const ImpactPage = ({ goBack, isMobile }) => {
             <div style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "8px 18px", borderRadius: 100, background: "rgba(29,78,216,0.04)", border: "1px solid rgba(29,78,216,0.08)", marginBottom: 20 }}>
               <span style={{ fontSize: "0.75rem", fontWeight: 700, color: "#0f9d68", letterSpacing: "0.08em", textTransform: "uppercase", display: "inline-block", transform: "translateY(-3px)", textShadow: "0 8px 24px rgba(15,157,104,0.06)" }}>Social Impact</span>
             </div>
-            <h1 className="font-display" style={{ fontSize: "2.4rem", fontWeight: 900, color: "#0f172a", letterSpacing: "-0.03em", marginBottom: 18 }}>Baraka Digital Hub</h1>
-            <p style={{ color: "#475569", fontSize: "1.08rem", lineHeight: 1.85, maxWidth: 760, marginBottom: 20 }}><strong>From Charity to Dignity. From Dependency to Opportunity.</strong></p>
+            <h1 className="font-display" style={{ fontSize: "2.4rem", fontWeight: 900, color: "#ffffff", letterSpacing: "-0.03em", marginBottom: 18 }}>Baraka Digital Hub</h1>
+            <p style={{ color: "#ffffff", fontSize: "1.08rem", lineHeight: 1.85, maxWidth: 760, marginBottom: 20 }}><strong>From Charity to Dignity. From Dependency to Opportunity.</strong></p>
             <p style={{ color: "#64748b", fontSize: "0.97rem", lineHeight: 1.85, maxWidth: 760 }}>We convert commercial digital work into a consistent support system for youth and Baraka Children’s Home. Every project is designed to create measurable social impact, reliable revenue, and a pathway to lasting independence.</p>
           </div>
         </FadeIn>
@@ -779,7 +779,7 @@ const ImpactPage = ({ goBack, isMobile }) => {
             ].map((item, index) => (
               <div key={index} className="impact-card" style={{ padding: "26px 24px", border: "1px solid #e2e8f0", boxShadow: "0 12px 30px rgba(15,23,42,0.06)" }}>
                 <div style={{ color: "#1d4ed8", fontSize: "2rem", fontWeight: 800, fontFamily: "Syne, 'Inter', sans-serif", marginBottom: 10 }}>{item.value}</div>
-                <p style={{ color: "#475569", fontSize: "0.94rem", lineHeight: 1.7 }}>{item.label}</p>
+                <p style={{ color: "#ffffff", fontSize: "0.94rem", lineHeight: 1.7 }}>{item.label}</p>
               </div>
             ))}
           </div>
@@ -789,20 +789,20 @@ const ImpactPage = ({ goBack, isMobile }) => {
           <div style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "1fr 1fr", gap: 24, marginBottom: 40 }}>
             <div style={{ background: "white", borderRadius: 24, padding: "32px", border: "1px solid #e2e8f0", boxShadow: "0 18px 48px rgba(15,23,42,0.06)" }}>
               <h2 className="section-h2" style={{ marginBottom: 18 }}>Our Origin: Why We Exist</h2>
-              <p style={{ color: "#475569", fontSize: "1rem", lineHeight: 1.8, marginBottom: 16 }}>Baraka Digital Hub was born out of <strong>Baraka Children’s Home</strong>.</p>
+              <p style={{ color: "#ffffff", fontSize: "1rem", lineHeight: 1.8, marginBottom: 16 }}>Baraka Digital Hub was born out of <strong>Baraka Children’s Home</strong>.</p>
               <p style={{ color: "#64748b", fontSize: "0.97rem", lineHeight: 1.8, marginBottom: 16 }}>For nearly two decades, the Children’s Home has been a place of refuge, care, and hope for vulnerable children in Kayole, Nairobi. It provided what every child deserves: safety, food, education, and love.</p>
               <p style={{ color: "#64748b", fontSize: "0.97rem", lineHeight: 1.8 }}>But as those children grew, a difficult reality became clear. Many faced an uncertain transition into adulthood, where access to opportunity, employment, and sustainable livelihoods was limited.</p>
-              <p style={{ color: "#0f172a", fontWeight: 700, lineHeight: 1.8, marginTop: 18 }}><strong>Baraka Digital Hub was created to close that gap. It is the bridge between care and independence.</strong></p>
+              <p style={{ color: "#ffffff", fontWeight: 700, lineHeight: 1.8, marginTop: 18 }}><strong>Baraka Digital Hub was created to close that gap. It is the bridge between care and independence.</strong></p>
             </div>
             <div style={{ background: "#eff6ff", borderRadius: 24, padding: "32px", border: "1px solid #dbeafe" }}>
               <h2 className="section-h2" style={{ marginBottom: 18 }}>The Problem We Address</h2>
-              <p style={{ color: "#475569", fontSize: "0.97rem", lineHeight: 1.8, marginBottom: 16 }}>Traditional charity systems face structural limits that leave young people without a real pathway to economic independence.</p>
-              <ul style={{ color: "#475569", fontSize: "0.97rem", lineHeight: 1.8, paddingLeft: 20, marginBottom: 16 }}>
+              <p style={{ color: "#ffffff", fontSize: "0.97rem", lineHeight: 1.8, marginBottom: 16 }}>Traditional charity systems face structural limits that leave young people without a real pathway to economic independence.</p>
+              <ul style={{ color: "#ffffff", fontSize: "0.97rem", lineHeight: 1.8, paddingLeft: 20, marginBottom: 16 }}>
                 <li>Donations are unpredictable</li>
                 <li>Youth age out of care without market-ready skills</li>
                 <li>There is no clear pathway from protection to employment</li>
               </ul>
-              <p style={{ color: "#0f172a", fontWeight: 700, lineHeight: 1.8 }}><strong>Baraka Digital Hub exists to change this outcome.</strong></p>
+              <p style={{ color: "#ffffff", fontWeight: 700, lineHeight: 1.8 }}><strong>Baraka Digital Hub exists to change this outcome.</strong></p>
             </div>
           </div>
         </FadeIn>
@@ -814,12 +814,12 @@ const ImpactPage = ({ goBack, isMobile }) => {
               <div style={{ display: "grid", gap: 16 }}>
                 {[{ title: "Impact 1", text: "Youth gain access to real digital work, earning fair income and building professional experience." }, { title: "Impact 2", text: "Baraka Children’s Home receives consistent support for education, food, and care." }].map((item, index) => (
                   <div key={index} style={{ background: "#f8fafc", borderRadius: 20, padding: "22px", border: "1px solid #e2e8f0" }}>
-                    <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", marginBottom: 10 }}>{item.title}</h3>
-                    <p style={{ color: "#475569", lineHeight: 1.8 }}>{item.text}</p>
+                    <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#ffffff", marginBottom: 10 }}>{item.title}</h3>
+                    <p style={{ color: "#ffffff", lineHeight: 1.8 }}>{item.text}</p>
                   </div>
                 ))}
               </div>
-              <p style={{ color: "#0f172a", fontWeight: 700, lineHeight: 1.8, marginTop: 20 }}>Your invoice is also a school fees receipt.</p>
+              <p style={{ color: "#ffffff", fontWeight: 700, lineHeight: 1.8, marginTop: 20 }}>Your invoice is also a school fees receipt.</p>
             </div>
             <div style={{ background: "#f8fafc", borderRadius: 24, padding: "32px", border: "1px solid #e2e8f0" }}>
               <h2 className="section-h2" style={{ marginBottom: 18 }}>How Every Dollar Is Used</h2>
@@ -829,8 +829,8 @@ const ImpactPage = ({ goBack, isMobile }) => {
                 { title: "5–10%", text: "Supports Baraka Children’s Home including school fees, meals, and essential care." },
               ].map((item, index) => (
                 <div key={index} style={{ background: "white", borderRadius: 20, padding: "20px 22px", border: "1px solid #e2e8f0", marginBottom: index < 2 ? 16 : 0 }}>
-                  <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", marginBottom: 10 }}>{item.title}</h3>
-                  <p style={{ color: "#475569", lineHeight: 1.8 }}>{item.text}</p>
+                  <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#ffffff", marginBottom: 10 }}>{item.title}</h3>
+                  <p style={{ color: "#ffffff", lineHeight: 1.8 }}>{item.text}</p>
                 </div>
               ))}
             </div>
@@ -841,20 +841,20 @@ const ImpactPage = ({ goBack, isMobile }) => {
           <div style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "1fr 1fr", gap: 24, marginBottom: 40 }}>
             <div style={{ background: "white", borderRadius: 24, padding: "32px", border: "1px solid #e2e8f0", boxShadow: "0 18px 48px rgba(15,23,42,0.06)" }}>
               <h2 className="section-h2" style={{ marginBottom: 18 }}>Who We Serve</h2>
-              <p style={{ color: "#475569", fontSize: "0.97rem", lineHeight: 1.8, marginBottom: 16 }}>From the Children’s Home: young people who grew up in care and are now transitioning into independence through skills and digital work.</p>
-              <p style={{ color: "#475569", fontSize: "0.97rem", lineHeight: 1.8 }}>From the wider community: out-of-school youth, orphans, and young women from marginalized backgrounds.</p>
-              <p style={{ color: "#0f172a", fontWeight: 700, lineHeight: 1.8, marginTop: 18 }}>We do not define people by where they come from. We define them by what they are ready to build.</p>
+              <p style={{ color: "#ffffff", fontSize: "0.97rem", lineHeight: 1.8, marginBottom: 16 }}>From the Children’s Home: young people who grew up in care and are now transitioning into independence through skills and digital work.</p>
+              <p style={{ color: "#ffffff", fontSize: "0.97rem", lineHeight: 1.8 }}>From the wider community: out-of-school youth, orphans, and young women from marginalized backgrounds.</p>
+              <p style={{ color: "#ffffff", fontWeight: 700, lineHeight: 1.8, marginTop: 18 }}>We do not define people by where they come from. We define them by what they are ready to build.</p>
             </div>
             <div style={{ background: "#eff6ff", borderRadius: 24, padding: "32px", border: "1px solid #dbeafe" }}>
               <h2 className="section-h2" style={{ marginBottom: 18 }}>The Ripple Effect</h2>
-              <ul style={{ color: "#475569", fontSize: "0.97rem", lineHeight: 1.8, paddingLeft: 20, marginBottom: 16 }}>
+              <ul style={{ color: "#ffffff", fontSize: "0.97rem", lineHeight: 1.8, paddingLeft: 20, marginBottom: 16 }}>
                 <li>Client work generates income for youth.</li>
                 <li>Youth support their families and gain independence.</li>
                 <li>Operations sustain training and quality systems.</li>
                 <li>The Children’s Home receives continuous support for education and care.</li>
               </ul>
               <p style={{ color: "#64748b", lineHeight: 1.8, marginBottom: 18 }}>As young people grow, they return as mentors and trainers, strengthening the next generation.</p>
-              <p style={{ color: "#0f172a", fontWeight: 700, lineHeight: 1.8 }}>This is not charity. This is structured economic inclusion.</p>
+              <p style={{ color: "#ffffff", fontWeight: 700, lineHeight: 1.8 }}>This is not charity. This is structured economic inclusion.</p>
             </div>
           </div>
         </FadeIn>
@@ -895,7 +895,7 @@ const ContactPage = ({ goBack, isMobile }) => {
             <div style={{ display: "inline-flex", alignItems: "center", gap: 8, background: "rgba(29,78,216,0.08)", borderRadius: 999, padding: "6px 16px", marginBottom: 18 }}>
               <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "#1d4ed8", letterSpacing: "0.07em", textTransform: "uppercase" }}>Contact</span>
             </div>
-            <h1 className="font-display" style={{ fontSize: isMobile ? "2rem" : "2.8rem", fontWeight: 800, color: "#0f172a", letterSpacing: "-0.03em", marginBottom: 18 }}>Get in touch with Baraka Digital Hub</h1>
+            <h1 className="font-display" style={{ fontSize: isMobile ? "2rem" : "2.8rem", fontWeight: 800, color: "#ffffff", letterSpacing: "-0.03em", marginBottom: 18 }}>Get in touch with Baraka Digital Hub</h1>
             <p style={{ color: "#64748b", fontSize: "1.05rem", lineHeight: 1.75, maxWidth: 760, marginBottom: 24 }}>
               Use the form below to share a project inquiry, pilot request, or general partnership question. We’ll respond quickly with details on next steps.
             </p>
@@ -1156,7 +1156,7 @@ const BarakaDigitalHub = () => {
         .highlight-pill { display: inline-flex; align-items: center; justify-content: center; width: fit-content; padding: 10px 16px; border-radius: 9999px; background: #2563eb; color: white; font-size: 0.88rem; font-weight: 700; }
         .about-grid, .impact-grid, .impact-highlight-grid { width: 100%; }
         .nav-link { color: inherit; font-weight:500;font-size:.88rem;text-decoration:none;cursor:pointer;transition:color .2s;background:none;border:none;font-family:inherit; }
-        .nav-link:hover { color: #1d4ed8; }
+        .nav-link:hover { color: #dbeafe; }
         @media(max-width:1024px) {
           .hero-grid { grid-template-columns:1fr !important; }
           .hero-right { display:block !important; }
@@ -1199,24 +1199,24 @@ const BarakaDigitalHub = () => {
         .hidden-mobile { display:flex; }
       `}</style>
 
-      <nav style={{ position: "fixed", top:0, left:0, right:0, zIndex: 100, transition:"all .3s", background: (scrolled||page!=="home") ? "rgba(255,255,255,.98)" : "transparent", backdropFilter: (scrolled||page!=="home") ? "blur(20px)" : "none", borderBottom: (scrolled||page!=="home") ? "1px solid rgba(0,0,0,.08)" : "none", padding: "0", color: "#0f172a" }}>
+      <nav style={{ position: "fixed", top:0, left:0, right:0, zIndex: 100, transition:"all .3s", background: "rgba(6,36,77,0.98)", backdropFilter: (scrolled||page!=="home") ? "blur(20px)" : "none", borderBottom: (scrolled||page!=="home") ? "1px solid rgba(0,0,0,.08)" : "none", padding: "0", color: "#ffffff" }}>
         <div className="page-container" style={{ display:"flex", alignItems:"center", justifyContent:"space-between", height: scrolled ? 84 : 88, padding: "14px 24px" }}>
           <a href="/" onClick={(e) => { e.preventDefault(); navigate("home"); }} style={{ display:"flex", alignItems:"center", gap:10, textDecoration:"none", color:"inherit", padding:0 }}>
             <img src="/favicon-512.png" alt="Baraka Digital Hub logo" style={{ height:56, width:"auto", objectFit:"contain" }} />
           </a>
           <div className="hidden-mobile" style={{ display: isMobile ? "none" : "flex", gap:28, alignItems:"center" }}>
-            {navLinks.map(l => (
-              <a key={l.page} href={l.page === "home" ? "/" : `/${l.page}`} onClick={(e) => { e.preventDefault(); navigate(l.page); }} className="nav-link" style={{ textDecoration: "none" }}>{l.label}</a>
-            ))}
+              {navLinks.map(l => (
+                <a key={l.page} href={l.page === "home" ? "/" : `/${l.page}`} onClick={(e) => { e.preventDefault(); navigate(l.page); }} className="nav-link" style={{ textDecoration: "none", ...( !isMobile && page === l.page ? { color: '#7dd3fc', fontWeight: 700, paddingBottom: '6px', borderBottom: '2px solid #7dd3fc' } : {} ) }}>{l.label}</a>
+              ))}
           </div>
-          <button onClick={() => setNav(!nav)} className="mobile-menu-btn" style={{ background:"none", border:"none", cursor:"pointer", color: "#0f172a" }}>
+          <button onClick={() => setNav(!nav)} className="mobile-menu-btn" style={{ background:"none", border:"none", cursor:"pointer", color: "#ffffff" }}>
             {nav ? <X size={24} /> : <Menu size={24} />}
           </button>
         </div>
         {nav && (
           <div className="mobile-menu-panel" style={{ padding:"12px 0" }}>
             {navLinks.map(l => (
-              <a key={l.page} href={l.page === "home" ? "/" : `/${l.page}`} onClick={(e) => { e.preventDefault(); navigate(l.page); setNav(false); }} style={{ display:"block", width:"100%", textAlign:"left", padding:"13px 24px", color: "#475569", fontWeight:500, background:"none", border:"none", cursor:"pointer", fontSize:"0.95rem", fontFamily:"inherit", textDecoration:"none" }}>{l.label}</a>
+              <a key={l.page} href={l.page === "home" ? "/" : `/${l.page}`} onClick={(e) => { e.preventDefault(); navigate(l.page); setNav(false); }} style={{ display:"block", width:"100%", textAlign:"left", padding:"13px 24px", color: "#ffffff", fontWeight:500, background:"none", border:"none", cursor:"pointer", fontSize:"0.95rem", fontFamily:"inherit", textDecoration:"none" }}>{l.label}</a>
             ))}
           </div>
         )}
@@ -1402,7 +1402,7 @@ const BarakaDigitalHub = () => {
             <div style={{ position: "relative", maxWidth: 1100, margin: "0 auto", zIndex: 1 }}>
               <FadeIn>
                 <div style={{ textAlign: "center", marginBottom: isMobile ? 32 : 52 }}>
-                  <h2 className="section-h2 font-display" style={{ fontSize: "2.6rem", fontWeight: 800, color: "#0f172a", letterSpacing: "-.03em", marginBottom: 12 }}>Trusted tools and delivery partners</h2>
+                  <h2 className="section-h2 font-display" style={{ fontSize: "2.6rem", fontWeight: 800, color: "#ffffff", letterSpacing: "-.03em", marginBottom: 12 }}>Trusted tools and delivery partners</h2>
                   <p style={{ color: "#64748b", fontSize: "1rem", maxWidth: 520, margin: "0 auto", lineHeight: 1.75 }}>Baraka Digital Hub pairs disciplined tooling with secure processes so our Nairobi delivery teams can produce reliable, compliant data operations for global clients.</p>
                 </div>
               </FadeIn>
@@ -1479,9 +1479,9 @@ const BarakaDigitalHub = () => {
             <div style={{ maxWidth: 980, margin: "0 auto", position: "relative", zIndex: 1 }}>
               <FadeIn>
                 <div style={{ textAlign: "center", marginBottom: isMobile ? 28 : 44 }}>
-                  <div style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 8, background: "rgba(59,130,246,.12)", border: "1px solid rgba(59,130,246,.18)", borderRadius: 999, padding: "8px 18px", marginBottom: 18, color: "#0f172a", fontSize: ".75rem", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", fontFamily: "ui-monospace, 'Courier New', monospace" }}>Operations</div>
-                  <h2 className="section-h2 font-display" style={{ fontSize: isMobile ? "2.2rem" : "2.8rem", fontWeight: 900, color: "#0f172a", letterSpacing: "-.03em", marginBottom: 16 }}>Built for Reliable Scale</h2>
-                  <p style={{ color: "#475569", fontSize: isMobile ? ".98rem" : "1.05rem", maxWidth: 620, margin: "0 auto", lineHeight: 1.8 }}>Baraka delivers managed digital operations from Nairobi with secure workflows, certified teams, and human-led QA. We convert data, content, and process work into predictable, production-ready delivery backed by transparency and social impact.</p>
+                  <div style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 8, background: "rgba(59,130,246,.12)", border: "1px solid rgba(59,130,246,.18)", borderRadius: 999, padding: "8px 18px", marginBottom: 18, color: "#ffffff", fontSize: ".75rem", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", fontFamily: "ui-monospace, 'Courier New', monospace" }}>Operations</div>
+                  <h2 className="section-h2 font-display" style={{ fontSize: isMobile ? "2.2rem" : "2.8rem", fontWeight: 900, color: "#ffffff", letterSpacing: "-.03em", marginBottom: 16 }}>Built for Reliable Scale</h2>
+                  <p style={{ color: "#ffffff", fontSize: isMobile ? ".98rem" : "1.05rem", maxWidth: 620, margin: "0 auto", lineHeight: 1.8 }}>Baraka delivers managed digital operations from Nairobi with secure workflows, certified teams, and human-led QA. We convert data, content, and process work into predictable, production-ready delivery backed by transparency and social impact.</p>
                 </div>
               </FadeIn>
               <FadeIn delay={0.08}>
