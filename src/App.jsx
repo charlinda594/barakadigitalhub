@@ -1402,7 +1402,7 @@ const BarakaDigitalHub = () => {
             <div style={{ position: "relative", maxWidth: 1100, margin: "0 auto", zIndex: 1 }}>
               <FadeIn>
                 <div style={{ textAlign: "center", marginBottom: isMobile ? 32 : 52 }}>
-                  <h2 className="section-h2 font-display" style={{ fontSize: "2.6rem", fontWeight: 800, color: "#ffffff", letterSpacing: "-.03em", marginBottom: 12 }}>Trusted tools and delivery partners</h2>
+                  <h2 className="section-h2 font-display" style={{ fontSize: "2.6rem", fontWeight: 800, color: "#0f172a", letterSpacing: "-.03em", marginBottom: 12 }}>Trusted tools and delivery partners</h2>
                   <p style={{ color: "#64748b", fontSize: "1rem", maxWidth: 520, margin: "0 auto", lineHeight: 1.75 }}>Baraka Digital Hub pairs disciplined tooling with secure processes so our Nairobi delivery teams can produce reliable, compliant data operations for global clients.</p>
                 </div>
               </FadeIn>
@@ -1479,9 +1479,9 @@ const BarakaDigitalHub = () => {
             <div style={{ maxWidth: 980, margin: "0 auto", position: "relative", zIndex: 1 }}>
               <FadeIn>
                 <div style={{ textAlign: "center", marginBottom: isMobile ? 28 : 44 }}>
-                  <div style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 8, background: "rgba(59,130,246,.12)", border: "1px solid rgba(59,130,246,.18)", borderRadius: 999, padding: "8px 18px", marginBottom: 18, color: "#ffffff", fontSize: ".75rem", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", fontFamily: "ui-monospace, 'Courier New', monospace" }}>Operations</div>
-                  <h2 className="section-h2 font-display" style={{ fontSize: isMobile ? "2.2rem" : "2.8rem", fontWeight: 900, color: "#ffffff", letterSpacing: "-.03em", marginBottom: 16 }}>Built for Reliable Scale</h2>
-                  <p style={{ color: "#ffffff", fontSize: isMobile ? ".98rem" : "1.05rem", maxWidth: 620, margin: "0 auto", lineHeight: 1.8 }}>Baraka delivers managed digital operations from Nairobi with secure workflows, certified teams, and human-led QA. We convert data, content, and process work into predictable, production-ready delivery backed by transparency and social impact.</p>
+                  <div style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 8, background: "rgba(59,130,246,.12)", border: "1px solid rgba(59,130,246,.18)", borderRadius: 999, padding: "8px 18px", marginBottom: 18, color: "#0f172a", fontSize: ".75rem", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", fontFamily: "ui-monospace, 'Courier New', monospace" }}>Operations</div>
+                  <h2 className="section-h2 font-display" style={{ fontSize: isMobile ? "2.2rem" : "2.8rem", fontWeight: 900, color: "#0f172a", letterSpacing: "-.03em", marginBottom: 16 }}>Built for Reliable Scale</h2>
+                  <p style={{ color: "#1e293b", fontSize: isMobile ? ".98rem" : "1.05rem", maxWidth: 620, margin: "0 auto", lineHeight: 1.8 }}>Baraka delivers managed digital operations from Nairobi with secure workflows, certified teams, and human-led QA. We convert data, content, and process work into predictable, production-ready delivery backed by transparency and social impact.</p>
                 </div>
               </FadeIn>
               <FadeIn delay={0.08}>
