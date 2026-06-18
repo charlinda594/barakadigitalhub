@@ -191,11 +191,26 @@ function Pilot(props) {
     .pilot-page .eval-grid{ grid-template-columns:repeat(2,1fr); }
     .pilot-page .hero-metrics{ grid-template-columns: repeat(2,1fr); }
   }
+  @media (max-width:720px) {
+    .pilot-page .structure-table th,
+    .pilot-page .structure-table td { padding:18px 16px; }
+    .pilot-page .phase-title { font-size: 1rem; }
+    .pilot-page .phase-desc { font-size: 0.92rem; max-width: 100%; }
+  }
   @media (max-width:520px){
     .pilot-page .eval-grid{ grid-template-columns:1fr; }
     .pilot-page .hero-metrics{ grid-template-columns: 1fr; }
     .pilot-page .deliver-grid{ grid-template-columns:1fr; }
     .pilot-page .compare{ grid-template-columns:1fr; }
+    .pilot-page .structure-table { font-size: 0.95rem; }
+    .pilot-page .structure-table thead { display: none; }
+    .pilot-page .structure-table tr { display: grid; grid-template-columns: 1fr; gap: 10px; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .pilot-page .structure-table tbody tr:last-child { border-bottom: none; }
+    .pilot-page .structure-table td { display: block; padding: 14px 16px; }
+    .pilot-page .structure-table td.phase-index { font-size:0.95rem; margin-bottom: 8px; }
+    .pilot-page .phase-title { margin-bottom: 6px; }
+    .pilot-page .phase-desc { margin-bottom: 10px; }
+    .pilot-page .phase-tag { white-space: normal; }
   }
     /* Strong overrides to neutralize site-wide white panels on this page */
     .pilot-page, .pilot-page body { background: var(--navy-deep) !important; }
