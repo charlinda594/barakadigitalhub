@@ -1086,10 +1086,10 @@ const BarakaDigitalHub = () => {
         .metric-card { padding: 18px 20px; border-radius: 20px; background: rgba(59,130,246,.08); border: 1px solid rgba(59,130,246,.16); }
         .metric-value { font-size: 1.7rem; font-weight: 800; color: #0f172a; line-height: 1.1; }
         .metric-label { margin-top: 8px; font-size: 0.95rem; color: #475569; line-height: 1.6; }
-        .hero-flow { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 22px; }
+        .hero-flow { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 14px; }
         .flow-step { display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 999px; background: rgba(15,23,42,.05); border: 1px solid rgba(15,23,42,.08); color: #334155; font-size: 0.95rem; }
         .flow-step__number { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: #eff6ff; color: #0f172a; font-size: 0.82rem; font-weight: 700; }
-        .scroll-indicator { display: flex; flex-direction: column; align-items: center; gap: 16px; margin-top: 48px; cursor: pointer; }
+        .scroll-indicator { display: flex; flex-direction: column; align-items: center; gap: 16px; margin-top: 24px; cursor: pointer; }
         .indicator-arrow { display: inline-flex; align-items: center; justify-content: center; font-size: 2.2rem; font-weight: 700; color: #7dd3fc; animation: bounce-arrow 2s ease-in-out infinite; text-shadow: 0 0 20px rgba(125,211,252,0.4); }
         @keyframes bounce-arrow { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(12px) scale(1.1); opacity: 0.7; } }
         .scroll-indicator span:not(.indicator-arrow) { font-size: 1.05rem; font-weight: 600; color: #7dd3fc; letter-spacing: 0.04em; text-transform: uppercase; }
