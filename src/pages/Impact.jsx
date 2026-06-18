@@ -240,15 +240,15 @@ function Impact() {
             display: inline-flex;
             align-items: center;
             gap: 10px;
-            background: #ffffff;
-            color: #0f172a;
+            background: linear-gradient(135deg, #0f4fad, #118ab2);
+            color: white;
             border: none;
             border-radius: 16px;
             padding: 14px 26px;
             font-size: 0.98rem;
             font-weight: 700;
             text-decoration: none;
-            box-shadow: 0 18px 42px rgba(255,255,255,0.2);
+            box-shadow: 0 18px 42px rgba(15,55,100,0.2);
             transition: transform .22s, box-shadow .22s, background .22s;
             cursor: pointer;
             font-family: inherit;
@@ -256,8 +256,7 @@ function Impact() {
 
           .impact-page .button.primary:hover {
             transform: translateY(-2px);
-            box-shadow: 0 20px 42px rgba(255,255,255,0.28);
-            background: #f0f4f8;
+            box-shadow: 0 20px 42px rgba(15,55,100,0.28);
           }
 
           .impact-page .button.secondary {
@@ -569,6 +568,9 @@ function Impact() {
             justify-content: center;
             margin-bottom: 0;
           }
+
+          .impact-page .nav-link { color: #ffffff; }
+          .impact-page .nav-link:hover { color: #ffffff; }
 
           @media (max-width: 640px) {
             .stats-grid { grid-template-columns: 1fr; }
