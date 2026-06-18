@@ -1245,6 +1245,8 @@ const BarakaDigitalHub = () => {
         @media(max-width:768px) {
           .hidden-mobile { display:none !important; }
           .mobile-menu-btn { display:flex !important; }
+          .mobile-menu-panel { background: rgba(15,23,42,0.92); backdrop-filter: blur(18px); border-top: 1px solid rgba(15,23,42,.12); }
+          .mobile-menu-panel a { color: #475569; }
         }
         .mobile-menu-btn { display:none; }
         .hidden-mobile { display:flex; }
