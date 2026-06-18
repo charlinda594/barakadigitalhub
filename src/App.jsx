@@ -1195,7 +1195,7 @@ const BarakaDigitalHub = () => {
         .highlight-pill { display: inline-flex; align-items: center; justify-content: center; width: fit-content; padding: 10px 16px; border-radius: 9999px; background: #2563eb; color: white; font-size: 0.88rem; font-weight: 700; }
         .about-grid, .impact-grid, .impact-highlight-grid { width: 100%; }
         .nav-link { color: inherit; font-weight:500;font-size:.88rem;text-decoration:none;cursor:pointer;transition:color .2s;background:none;border:none;font-family:inherit; }
-        .nav-link:hover { color: #1d4ed8; }
+        .nav-link:hover { color: #60a5fa; }
         @media(max-width:1024px) {
           .hero-grid { grid-template-columns:1fr !important; }
           .hero-right { display:block !important; }
@@ -1249,10 +1249,10 @@ const BarakaDigitalHub = () => {
           .mobile-menu-panel a { color: #475569; font-weight: 500; }
         }
         .mobile-menu-btn { display:none; }
-        .hidden-mobile { display:flex; }
+        .hidden-mobile { display: none !important; }
       `}</style>
 
-      <nav style={{ position: "fixed", top:0, left:0, right:0, zIndex: 100, transition:"all .3s", background: (scrolled||page!=="home") ? "rgba(255,255,255,.98)" : "transparent", backdropFilter: (scrolled||page!=="home") ? "blur(20px)" : "none", borderBottom: (scrolled||page!=="home") ? "1px solid rgba(0,0,0,.08)" : "none", padding: "0", color: "#0f172a" }}>
+      <nav style={{ position: "fixed", top:0, left:0, right:0, zIndex: 100, transition:"all .3s", background: (scrolled||page!=="home") ? "rgba(15,23,42,.96)" : "transparent", backdropFilter: (scrolled||page!=="home") ? "blur(20px)" : "none", borderBottom: (scrolled||page!=="home") ? "1px solid rgba(255,255,255,.08)" : "none", padding: "0", color: "#f8fafc" }}>
         <div className="page-container" style={{ display:"flex", alignItems:"center", justifyContent:"space-between", height: scrolled ? 84 : 88, padding: "14px 24px" }}>
           <a href="/" onClick={(e) => { e.preventDefault(); navigate("home"); }} style={{ display:"flex", alignItems:"center", gap:10, textDecoration:"none", color:"inherit", padding:0 }}>
             <img src="/favicon-512.png" alt="Baraka Digital Hub logo" style={{ height:56, width:"auto", objectFit:"contain" }} />
@@ -1262,7 +1262,7 @@ const BarakaDigitalHub = () => {
               <a key={l.page} href={l.page === "home" ? "/" : `/${l.page}`} onClick={(e) => { e.preventDefault(); navigate(l.page); }} className="nav-link" style={{ textDecoration: "none" }}>{l.label}</a>
             ))}
           </div>
-          <button onClick={() => setNav(!nav)} className="mobile-menu-btn" style={{ background:"none", border:"none", cursor:"pointer", color: "#0f172a" }}>
+          <button onClick={() => setNav(!nav)} className="mobile-menu-btn" style={{ background:"none", border:"none", cursor:"pointer", color: "#f8fafc" }}>
             {nav ? <X size={24} /> : <Menu size={24} />}
           </button>
         </div>
