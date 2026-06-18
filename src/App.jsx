@@ -1127,6 +1127,7 @@ const BarakaDigitalHub = () => {
         .btn-secondary-alt { display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#0f4fad,#0b5fa9);color:white;padding:16px 30px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;border:none;transition:transform .22s,box-shadow .22s,background .22s;cursor:pointer;font-family:'Segoe UI', Arial, sans-serif;box-shadow:0 18px 36px rgba(15,75,155,.18); }
         .btn-secondary-alt:hover { background:linear-gradient(135deg,#0b5fa9,#0f4fad);transform:translateY(-2px);box-shadow:0 22px 44px rgba(15,75,155,.22); }
         .scroll-indicator { display:inline-flex; flex-direction:column; align-items:center; gap:14px; margin-top:32px; color:#cbd5e1; font-size:1.14rem; letter-spacing:0.06em; text-transform: uppercase; font-weight:700; animation: indicator-wiggle 3.2s ease-in-out infinite; }
+        .scroll-indicator .indicator-text { animation: tech-scan 2.8s ease-in-out infinite; }
         .scroll-indicator::before { content: ''; width: 1px; height: 28px; background: linear-gradient(180deg, rgba(125,207,255,0.95), rgba(125,207,255,0.12)); }
         .indicator-arrow { display:inline-flex; align-items:center; justify-content:center; width:56px; height:56px; border-radius:50%; border:1px solid rgba(59,130,246,.45); color:#7dd3fc; font-size:1.3rem; background: rgba(15,23,42,.2); box-shadow: inset 0 0 0 1px rgba(125,207,255,.08), 0 12px 30px rgba(29,78,216,.18); animation: arrow-pulse 1.8s ease-in-out infinite; }
         .indicator-text { display:inline-flex; align-items:center; justify-content:center; position:relative; color:#e2e8f0; animation: text-glow 2.8s ease-in-out infinite; text-shadow: 0 0 12px rgba(125,207,255,.15); }
@@ -1147,12 +1148,13 @@ const BarakaDigitalHub = () => {
         .hero-visual-card:nth-child(1) { animation-delay: 0.12s; }
         .hero-visual-card:nth-child(2) { animation-delay: 0.22s; }
         .hero-visual-card:nth-child(3) { animation-delay: 0.32s; }
-        .indicator-text { display:inline-flex; align-items:center; justify-content:center; position:relative; color:#e2e8f0; animation: text-glow 2.8s ease-in-out infinite; text-shadow: 0 0 12px rgba(125,207,255,.15); }
+        .indicator-text { display:inline-flex; align-items:center; justify-content:center; position:relative; color:#e2e8f0; animation: tech-scan 2.8s ease-in-out infinite; text-shadow: 0 0 12px rgba(125,207,255,.15); }
         .indicator-text::after { content: ''; position:absolute; left:50%; bottom:-10px; transform:translateX(-50%); width:30px; height:3px; border-radius:999px; background: rgba(125,207,255,.85); opacity:.95; animation: line-fade 2.8s ease-in-out infinite; }
         @keyframes arrow-pulse { 0%,100% { transform: translateY(0) scale(1); box-shadow: 0 0 0 0 rgba(125,207,255,0.22); } 50% { transform: translateY(8px) scale(1.03); box-shadow: 0 0 16px rgba(125,207,255,0.14); } }
         @keyframes indicator-wiggle { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
         @keyframes text-glow { 0%,100% { color:#e2e8f0; text-shadow: 0 0 0 rgba(125,207,255,0); } 50% { color:#f8fbff; text-shadow: 0 0 18px rgba(125,207,255,0.18); } }
         @keyframes line-fade { 0%,100% { opacity:.85; width:24px; } 50% { opacity:.2; width:32px; } }
+        @keyframes tech-scan { 0%,100% { color:#cbd5e1; text-shadow: 0 0 0 rgba(125,207,255,0), inset 0 0 0 rgba(125,207,255,0); letter-spacing:0.06em; } 25% { color:#7dd3fc; text-shadow: 0 0 8px rgba(125,207,255,0.3), inset 0 0 4px rgba(125,207,255,0.1); } 50% { color:#f8fbff; text-shadow: 0 0 20px rgba(125,207,255,0.5), inset 0 0 8px rgba(125,207,255,0.2); letter-spacing:0.08em; } 75% { color:#7dd3fc; text-shadow: 0 0 12px rgba(125,207,255,0.4), inset 0 0 4px rgba(125,207,255,0.1); } }
         /* logo carousel */
         .logo-carousel { overflow: hidden; background: linear-gradient(180deg,#f8fbff 0%, #e9f1ff 50%, #edf7ff 100%); border-radius: 24px; padding: 32px 18px; margin-top: 28px; border: 1px solid rgba(15,23,42,.08); box-shadow: 0 24px 80px rgba(15,23,42,.08); }
         .logo-track { display:flex; gap:24px; align-items:center; width:max-content; animation: marquee-logos 28s linear infinite; }
@@ -1333,8 +1335,8 @@ const BarakaDigitalHub = () => {
                     Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with disciplined workflows, secure data handling, and transparent QA. We support global teams with repeatable delivery, audit-ready governance, and production-ready training datasets.
                   </p>
                   <div style={{ display:"flex", justifyContent: isMobile ? "flex-start" : "center", gap:16, flexWrap:"wrap", marginBottom:32 }}>
-                    <button type="button" onClick={() => navigate("pilot")} className="btn-primary" style={{ background: "linear-gradient(135deg, #0c5fa0, #0c78be)", boxShadow: "0 22px 52px rgba(10,44,82,.24)", color: "#ffffff" }}>Start Pilot Program <ArrowRight size={17} /></button>
-                    <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ background: "linear-gradient(135deg, #0f78da, #0b6ca8)", boxShadow: "0 18px 44px rgba(11,44,88,.18)", color: "#ffffff" }}>Explore Services</button>
+                    <button type="button" onClick={() => navigate("pilot")} className="btn-primary" style={{ background: "linear-gradient(135deg, #1d7fd8, #0c9ac7)", boxShadow: "0 22px 52px rgba(20,60,120,.28)", color: "#ffffff", fontWeight: 700, fontSize: "1rem", padding: "16px 32px", border: "1px solid rgba(125,207,255,.2)", backdropFilter: "blur(12px)" }}>Start Pilot Program <ArrowRight size={18} /></button>
+                    <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ background: "rgba(8,100,180,.15)", boxShadow: "0 18px 44px rgba(20,60,120,.12)", color: "#7dd3fc", fontWeight: 700, fontSize: "1rem", padding: "16px 32px", border: "1.5px solid rgba(125,207,255,.32)", backdropFilter: "blur(12px)", transition: "all .3s ease" }}>Explore Services</button>
                   </div>
                   <div className="hero-metrics">
                     {[{v:"100+", l:"Certified specialists"},{v:"100%", l:"QA coverage"},{v:"90%+", l:"Accuracy target"},{v:"40–70%", l:"Cost vs US/EU"}].map((s,i)=>(
@@ -1351,17 +1353,14 @@ const BarakaDigitalHub = () => {
                     <div className="hero-visual-card" style={{ animationDelay: '0.1s' }}>
                       <div className="hero-visual-badge">01</div>
                       <strong>Audit-ready workflows</strong>
-                      <span>Clear handoff and milestone visibility for every batch.</span>
                     </div>
                     <div className="hero-visual-card" style={{ animationDelay: '0.18s' }}>
                       <div className="hero-visual-badge">02</div>
                       <strong>Data ops at scale</strong>
-                      <span>Built for teams that need repeatable quality across volume.</span>
                     </div>
                     <div className="hero-visual-card" style={{ animationDelay: '0.26s' }}>
                       <div className="hero-visual-badge">03</div>
                       <strong>Secure delivery layers</strong>
-                      <span>Secure access controls, QA checks, and audit detail included.</span>
                     </div>
                   </div>
                   <div className="scroll-indicator">
