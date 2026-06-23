@@ -21,13 +21,8 @@ function Operations() {
           :root{--navy:#07121F;--panel:#0D1E30;--card:#111F30;--line:#1C3248;--cyan:#2DD9C8;--cyand:#1A8C80;--cyang:rgba(45,217,200,.12);--amber:#FFD166;--hi:#ECF3FA;--mid:#A7DDF0;--dim:#98CFE5;--mono:'JetBrains Mono',monospace;--sans:'Space Grotesk',sans-serif;}
           *{margin:0;padding:0;box-sizing:border-box;}
           html{scroll-behavior:smooth;}
-          body.operations-page{background:linear-gradient(180deg, #061523 0%, #040d1f 100%);color:var(--hi);font-family:var(--sans);line-height:1.65;min-height:100vh;overflow-x:hidden;}
-          body.operations-page::before,
-          body.operations-page::after{
-            display:none !important;
-            background:none !important;
-            content:none !important;
-          }
+          body.operations-page{background:linear-gradient(180deg, #061523 0%, #040d1f 100%);color:var(--hi);font-family:var(--sans);line-height:1.65;min-height:100vh;overflow-x:hidden;position:relative;}
+          .operations-page .wrap{position:relative;z-index:1;}
           @keyframes operationsTechGlow{0%{transform:translateX(0);opacity:.32;}50%{transform:translateX(-12px);opacity:.38;}100%{transform:translateX(0);opacity:.32;}}
           .operations-page .hero { background: none !important; position: relative; overflow: hidden; }
           .operations-page .wrap{width:min(75%,1120px);max-width:1120px;margin:0 auto;padding:0 28px;position:relative;z-index:1;}
@@ -137,11 +132,11 @@ function Operations() {
       </Helmet>
 
       <div className="operations-page">
+        <div className="hero-tech-overlay" />
+        <div className="hero-tech-grid" />
+        <div className="hero-tech-glow" />
+        <div className="hero-tech-pulse" />
         <div className="hero">
-          <div className="hero-tech-overlay" />
-          <div className="hero-tech-grid" />
-          <div className="hero-tech-glow" />
-          <div className="hero-tech-pulse" />
           <div className="wrap">
             <div className="tag">operational_infrastructure // delivery_system</div>
             <h1>Built for <em>reliable scale</em>.</h1>
