@@ -5,6 +5,7 @@ function About({ navigate }) {
     <>
       <Helmet>
         <title>About Baraka Digital Hub</title>
+        <meta name="description" content="Learn about Baraka Digital Hub — a Nairobi-based team delivering enterprise AI data operations with disciplined workflows, transparent QA, and world-class annotation services." />
         <style>{`
           :root{
             --navy:#041b45;

@@ -452,7 +452,7 @@ const ServicesPage = ({ goBack, navigate, isMobile }) => {
       <div style={{ position: "absolute", top: "18%", right: "8%", width: 180, height: 180, borderRadius: "50%", background: "rgba(16,185,129,0.12)", filter: "blur(38px)", pointerEvents: "none" }} />
       <div style={{ position: "absolute", bottom: "6%", left: "10%", width: 240, height: 240, borderRadius: "50%", background: "rgba(59,130,246,0.12)", filter: "blur(50px)", pointerEvents: "none" }} />
       <div style={{ position: "absolute", top: "25%", left: "50%", width: 320, height: 320, borderRadius: "50%", background: "rgba(255,255,255,0.04)", filter: "blur(48px)", pointerEvents: "none", transform: "translateX(-50%)" }} />
-      <PageHelmet title="AI Data Annotation & Training Services | Baraka Digital Hub" description="Expert computer vision annotation, NLP, audio processing, LLM training and BPO services from our Nairobi-based team." robots="noindex,follow" canonical="/" />
+      <PageHelmet title="AI Data Annotation & Training Services | Baraka Digital Hub" description="Expert computer vision annotation, NLP, audio processing, LLM training and BPO services from our Nairobi-based team." />
       <div style={{ position: "relative", zIndex: 1, maxWidth: 1200, margin: "0 auto", padding: "48px 24px" }}>
         <button onClick={goBack} style={{ display: "flex", alignItems: "center", gap: 8, background: "none", border: "none", cursor: "pointer", color: "#7dd3fc", fontWeight: 600, fontSize: "0.9rem", marginBottom: 32, fontFamily: "inherit" }}>
           <ChevronLeft size={18} /> Back to Home
@@ -753,7 +753,7 @@ const ImpactPage = ({ goBack, isMobile }) => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   return (
     <div style={{ minHeight: "100vh", background: "linear-gradient(160deg,#f8fbff 0%,#eef9ff 50%,#f0fdf4 100%)", paddingTop: 48 }}>
-      <PageHelmet title="Social Impact | Baraka Digital Hub" description="How Baraka Digital Hub creates sustainable employment for Nairobi youth while delivering world-class AI data services." robots="noindex,follow" canonical="/" />
+      <PageHelmet title="Social Impact | Baraka Digital Hub" description="How Baraka Digital Hub creates sustainable employment for Nairobi youth while delivering world-class AI data services." />
       <div style={{ maxWidth: 980, margin: "0 auto", padding: "48px 24px" }}>
         <button onClick={goBack} style={{ display: "flex", alignItems: "center", gap: 8, background: "none", border: "none", cursor: "pointer", color: "#1d4ed8", fontWeight: 600, fontSize: "0.9rem", marginBottom: 32, fontFamily: "inherit" }}>
           <ChevronLeft size={18} /> Back to Home
@@ -911,28 +911,9 @@ const ContactPage = ({ goBack, isMobile }) => {
 
 
 const BarakaDigitalHub = () => {
-  const [page, setPage] = useState('home');
-  const [nav, setNav] = useState(false);
-  const [isMobile, setIsMobile] = useState(typeof window !== 'undefined' ? window.innerWidth <= 720 : false);
-  const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
-
-  // Ensure we scroll to top on route change so navigations start at the top of the page
-  useEffect(() => {
-    // Small timeout to allow route content to render before scrolling
-    const id = setTimeout(() => window.scrollTo({ top: 0, left: 0, behavior: 'instant' in Window.prototype ? 'instant' : 'auto' }), 0);
-    return () => clearTimeout(id);
-  }, [location.pathname]);
-
-  useEffect(()=>{
-    const onResize = () => setIsMobile(window.innerWidth <= 720);
-    window.addEventListener('resize', onResize);
-    onResize();
-    return () => window.removeEventListener('resize', onResize);
-  }, []);
-
-  const router = useNavigate();
-
+  
+  // Path-to-page mapping
   const pathMap = {
     '/': 'home',
     '/services': 'services',
@@ -950,10 +931,34 @@ const BarakaDigitalHub = () => {
     '/blogs': 'blogs'
   };
 
+  // Determine current page from pathname (works during SSR and client-side)
+  const currentPage = pathMap[location.pathname] || 'home';
+  
+  const [page, setPage] = useState(currentPage);
+  const [nav, setNav] = useState(false);
+  const [isMobile, setIsMobile] = useState(typeof window !== 'undefined' ? window.innerWidth <= 720 : false);
+  const [scrolled, setScrolled] = useState(false);
+
+  // Ensure we scroll to top on route change so navigations start at the top of the page
   useEffect(() => {
-    const p = pathMap[location.pathname] || 'home';
-    setPage(p);
+    // Small timeout to allow route content to render before scrolling
+    const id = setTimeout(() => window.scrollTo({ top: 0, left: 0, behavior: 'instant' in Window.prototype ? 'instant' : 'auto' }), 0);
+    return () => clearTimeout(id);
   }, [location.pathname]);
+
+  useEffect(()=>{
+    const onResize = () => setIsMobile(window.innerWidth <= 720);
+    window.addEventListener('resize', onResize);
+    onResize();
+    return () => window.removeEventListener('resize', onResize);
+  }, []);
+
+  const router = useNavigate();
+
+  useEffect(() => {
+    // Update page state when location changes (client-side navigation)
+    setPage(currentPage);
+  }, [currentPage, location.pathname]);
 
   // navigation helper: updates state and browser URL using React Router
   const navigate = (p, { replace = false } = {}) => {

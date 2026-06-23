@@ -57,18 +57,47 @@ async function prerender() {
         )
       );
 
-      const head = [
-        helmetContext.helmet?.title.toString(),
-        helmetContext.helmet?.meta.toString(),
-        helmetContext.helmet?.link.toString(),
-        helmetContext.helmet?.style.toString(),
-        helmetContext.helmet?.script.toString(),
-      ]
+      const { helmet } = helmetContext;
+      
+      // Build head tags from helmet context
+      const headTags = [];
+      
+      if (helmet?.title?.toComponent) {
+        headTags.push(helmet.title.toComponent());
+      }
+      if (helmet?.meta?.toComponent) {
+        headTags.push(helmet.meta.toComponent());
+      }
+      if (helmet?.link?.toComponent) {
+        headTags.push(helmet.link.toComponent());
+      }
+      if (helmet?.style?.toComponent) {
+        headTags.push(helmet.style.toComponent());
+      }
+      if (helmet?.script?.toComponent) {
+        headTags.push(helmet.script.toComponent());
+      }
+      
+      // Convert React components to HTML strings
+      const head = headTags
+        .map(comp => {
+          if (!comp) return '';
+          if (Array.isArray(comp)) {
+            return comp.map(c => renderToString(c)).join('\n');
+          }
+          return renderToString(comp);
+        })
         .filter(Boolean)
-        .join("\n");
+        .join('\n');
 
       const html = template
         .replace('<div id="root"></div>', `<div id="root">${appHtml}</div>`)
+        // Remove old title from template to avoid duplicates
+        .replace(/<title>.*?<\/title>/s, '')
+        // Remove old meta description to avoid duplicates
+        .replace(/<meta name="description" content="[^"]*"\s*\/?>/s, '')
+        // Remove old canonical link to avoid duplicates
+        .replace(/<link rel="canonical" href="[^"]*"\s*\/?>/s, '')
         .replace("</head>", `${head}\n</head>`);
 
       writeHtml(route, html);
