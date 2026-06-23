@@ -1117,6 +1117,14 @@ const BarakaDigitalHub = () => {
         .btn-primary:hover { transform:translateY(-2px);box-shadow:0 20px 42px rgba(15,55,100,.28);background:linear-gradient(135deg,#145d9e,#0d95b6); }
         .btn-secondary-alt { display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#0f4fad,#0b5fa9);color:white;padding:16px 30px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;border:none;transition:transform .22s,box-shadow .22s,background .22s;cursor:pointer;font-family:'Segoe UI', Arial, sans-serif;box-shadow:0 18px 36px rgba(15,75,155,.18); }
         .btn-secondary-alt:hover { background:linear-gradient(135deg,#0b5fa9,#0f4fad);transform:translateY(-2px);box-shadow:0 22px 44px rgba(15,75,155,.22); }
+        .hero-visual-panel { position:absolute; top:50%; right: 5%; transform:translateY(-50%); width: min(360px, 38vw); max-width:380px; padding: 26px; border-radius: 28px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16); box-shadow: 0 40px 120px rgba(0,0,0,0.18); backdrop-filter: blur(18px); display:block; z-index: 1; }
+        .hero-panel-card { display: grid; gap: 14px; }
+        .hero-panel-tag { display: inline-flex; align-items: center; justify-content:center; padding:8px 12px; border-radius:999px; font-size:.78rem; font-weight:700; color:#cffafe; background:rgba(6,182,212,.12); border:1px solid rgba(6,182,212,.22); text-transform: uppercase; letter-spacing:.14em; }
+        .hero-panel-title { font-size:1.4rem; font-weight:800; color:#f8fafc; line-height:1.15; }
+        .hero-panel-body { color:#cbd5e1; font-size:0.96rem; line-height:1.75; }
+        .hero-panel-badge { margin-top: 22px; display: inline-flex; align-items:center; justify-content:center; width:100%; padding:12px 14px; border-radius:20px; background: linear-gradient(135deg, rgba(56,189,248,.18), rgba(74,222,128,.16)); color:#ecfeff; font-weight:700; font-size:0.9rem; border:1px solid rgba(255,255,255,.12); }
+        .hero-visual-panel::before { content: ""; position:absolute; inset:-24px; background: radial-gradient(circle at 20% 20%, rgba(56,189,248,.18), transparent 28%), radial-gradient(circle at 80% 10%, rgba(52,211,153,.14), transparent 30%); opacity:.65; pointer-events:none; filter:blur(18px); }
+        .hero-visual-panel::after { content: ""; position:absolute; inset:0; background: linear-gradient(180deg, rgba(255,255,255,.08), transparent 60%); pointer-events:none; border-radius:28px; }
         /* logo carousel */
         .logo-carousel { overflow: hidden; background: linear-gradient(180deg,#f8fbff 0%, #e9f1ff 50%, #edf7ff 100%); border-radius: 24px; padding: 32px 18px; margin-top: 28px; border: 1px solid rgba(15,23,42,.08); box-shadow: 0 24px 80px rgba(15,23,42,.08); }
         .logo-track { display:flex; gap:24px; align-items:center; width:max-content; animation: marquee-logos 28s linear infinite; }
@@ -1177,6 +1185,7 @@ const BarakaDigitalHub = () => {
           .stats-band { grid-template-columns:1fr !important; }
           .hero-h1 { font-size:2.4rem !important; }
           .section-h2 { font-size:1.8rem !important; }
+          .hero-visual-panel { display:none !important; }
           .typing-effect { animation: typing 3.2s steps(30,end) 0.15s forwards; }
 
           /* Mobile marquee and logos: faster, smaller, visible */
@@ -1259,7 +1268,7 @@ const BarakaDigitalHub = () => {
       {page === "home" && (
         <>
           <PageHelmet title="Enterprise AI Data Operations | Baraka Digital Hub" description="Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with secure workflows, transparent QA, and production-ready model training datasets." canonical="/" />
-          <section style={{ position:"relative", left:"50%", right:"50%", width:"100vw", maxWidth:"100vw", marginLeft:"-50vw", marginRight:"-50vw", paddingTop:92, paddingBottom:96, paddingLeft:0, paddingRight:0, overflow:"visible", background:"linear-gradient(135deg, #06101f 0%, #0e1b34 33%, #101d34 67%, #091421 100%)" }}>
+          <section style={{ position:"relative", left:"50%", right:"50%", width:"100vw", maxWidth:"100vw", marginLeft:"-50vw", marginRight:"-50vw", paddingTop:92, paddingBottom:96, paddingLeft:0, paddingRight:0, overflow:"visible", background:"linear-gradient(135deg, #06101f 0%, #091a36 28%, #0e2a55 56%, #06101f 100%)" }}>
             <div className="dot-grid" style={{ position:"absolute", inset:0, opacity:.28, pointerEvents: "none" }} />
             <div className="hero-tech-grid" />
             <div className="hero-tech-overlay" style={{ opacity:.12 }} />
@@ -1267,6 +1276,14 @@ const BarakaDigitalHub = () => {
             <div style={{ position:"absolute", top:0, left:0, width: isMobile ? 260 : 440, height: isMobile ? 260 : 440, borderRadius:"50%", background:"radial-gradient(circle,rgba(59,130,246,.10) 0%,transparent 74%)", pointerEvents:"none", transform:"translate(-22%, -22%)" }} />
             <div style={{ position:"absolute", bottom: isMobile ? "-18%" : "-14%", left: isMobile ? "-28%" : "-14%", width: isMobile ? 380 : 620, height: isMobile ? 380 : 620, borderRadius:"50%", background:"radial-gradient(circle,rgba(15,157,104,.06) 0%,transparent 70%)", pointerEvents: "none" }} />
             <div style={{ position:"absolute", bottom:0, right:0, width: isMobile ? 260 : 460, height: isMobile ? 260 : 460, borderRadius:"50%", background:"radial-gradient(circle,rgba(16,185,129,.10) 0%,transparent 72%)", pointerEvents: "none", transform:"translate(22%, 22%)" }} />
+            <div className="hero-visual-panel" aria-hidden="true">
+              <div className="hero-panel-card">
+                <div className="hero-panel-tag">Production-ready</div>
+                <div className="hero-panel-title">Secure throughput</div>
+                <div className="hero-panel-body">Transparent workflows, QA review, and audit logs for every dataset.</div>
+              </div>
+              <div className="hero-panel-badge">Enterprise ready</div>
+            </div>
             <div className="page-container" style={{ position:"relative", zIndex:1, maxWidth:960, margin:"0 auto", padding:"0 24px" }}>
               <div className="hero-grid" style={{ display:"grid", gridTemplateColumns: "1fr", gap:80, alignItems:"center", justifyItems:"center" }}>
                 <div style={{ width:"100%", maxWidth:760, textAlign: isMobile ? "left" : "center" }}>
@@ -1277,19 +1294,19 @@ const BarakaDigitalHub = () => {
                   <h1 className="hero-h1 font-display" style={{ fontSize: isMobile ? "3rem" : "4.4rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", marginBottom:20 }}>
                     Enterprise AI data operations
                     <br />
-                    <span style={{ color:"#dbeafe", fontWeight:900 }}>Built for secure, scalable model delivery</span>
+                    <span style={{ background: "linear-gradient(90deg, #38bdf8, #06b6d4, #4ade80)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", display: "inline-block", fontWeight:900 }}>Built for secure, scalable model delivery</span>
                   </h1>
-                  <p style={{ color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2.16, marginBottom:44, fontFamily:"'Inter', Arial, sans-serif", maxWidth:660 }}>
+                  <p style={{ color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2.16, marginBottom:34, fontFamily:"'Inter', Arial, sans-serif", maxWidth:660 }}>
                     Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with disciplined workflows, secure data handling, and transparent QA. We support global teams with repeatable delivery, audit-ready governance, and production-ready training datasets.
                   </p>
-                  <div style={{ display:"flex", justifyContent: isMobile ? "flex-start" : "center", gap:18, flexWrap:"wrap", marginBottom:48 }}>
-                    <button type="button" onClick={() => navigate("pilot")} className="btn-primary" style={{ background: "#0d2654", boxShadow: "0 20px 48px rgba(0,0,0,.16)", color: "#ffffff", border:"1px solid rgba(255,255,255,.08)", fontSize:"1rem", fontWeight:700, letterSpacing:"0.02em", padding:"15px 34px", borderRadius:14 }}>Start Pilot Program <ArrowRight size={18} style={{marginLeft:8}} /></button>
-                    <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ background: "rgba(255,255,255,.06)", boxShadow: "0 16px 40px rgba(0,0,0,.12)", color: "#dbeafe", border:"1px solid rgba(125,211,252,.16)", fontSize:"1rem", fontWeight:700, letterSpacing:"0.02em", padding:"15px 34px", borderRadius:14 }}>Explore Services</button>
+                  <div style={{ display:"flex", justifyContent: isMobile ? "flex-start" : "center", gap:18, flexWrap:"wrap", marginBottom:34 }}>
+                    <button type="button" onClick={() => navigate("pilot")} className="btn-primary" style={{ padding:"16px 38px", fontSize:"1rem" }}>Start Pilot Program <ArrowRight size={18} style={{marginLeft:8}} /></button>
+                    <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ padding:"16px 38px", fontSize:"1rem" }}>Explore Services</button>
                   </div>
-                  <div className="hero-metrics" style={{ marginTop: 42, gap: 24 }}>
+                  <div className="hero-metrics" style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(4,minmax(150px,1fr))", gap:24, margin:"42px auto 0", justifyItems:"center", width:"100%", maxWidth:760 }}>
                     {[{v:"100+", l:"Certified specialists"},{v:"100%", l:"QA coverage"},{v:"90%+", l:"Accuracy target"},{v:"40–70%", l:"Cost vs US/EU"}].map((s,i)=>(
-                      <div key={i} className="metric-card" style={{ background:"rgba(255,255,255,.05)", border:"1px solid rgba(148,163,184,.16)", borderRadius:18, padding:"20px 22px", backdropFilter:"blur(10px)" }}>
-                        <div className="metric-value" style={{ fontSize:isMobile?"1.65rem":"1.85rem", fontWeight:900, color:"#e2e8f0", lineHeight:1.05 }}>{s.v}</div>
+                      <div key={i} className="metric-card" style={{ background:"rgba(255,255,255,.08)", border:"1px solid rgba(255,255,255,.12)", borderRadius:18, padding:"22px 24px", backdropFilter:"blur(18px)", boxShadow:"0 24px 72px rgba(0,0,0,.14)" }}>
+                        <div className="metric-value" style={{ fontSize:isMobile?"1.65rem":"1.85rem", fontWeight:900, color:"#eff6ff", lineHeight:1.05 }}>{s.v}</div>
                         <div className="metric-label" style={{ fontSize:isMobile?"0.9rem":"0.95rem", color:"#cbd5e1", marginTop:8, fontWeight:600 }}>{s.l}</div>
                       </div>
                     ))}
