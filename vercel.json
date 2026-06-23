@@ -2,17 +2,6 @@
   "version": 2,
   "buildCommand": "npm run build:seo",
   "outputDirectory": "dist",
-  "headers": [
-    {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex"
-        }
-      ]
-    }
-  ],
   "rewrites": [
     {
       "source": "/((?!.*\\.).*)",
