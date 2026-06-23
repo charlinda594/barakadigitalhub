@@ -1043,7 +1043,7 @@ const BarakaDigitalHub = () => {
         * { box-sizing: border-box; margin: 0; padding: 0; }
         .font-display { font-family: 'Georgia', 'Times New Roman', serif !important; }
         .hero-h1 { font-family: 'Georgia', 'Times New Roman', serif !important; font-size: clamp(3rem, 5vw, 4.2rem) !important; }
-        .page-container { width: 100% !important; max-width: none !important; margin: 0 !important; padding: 0 24px !important; }
+          .page-container { width: 100% !important; max-width: none !important; margin: 0 !important; padding: 0 24px !important; }
         .section-h2 { font-size: clamp(1.6rem, 2vw, 2rem) !important; color: #0f172a; font-weight: 700; letter-spacing: -0.02em; line-height: 1.16; }
         .section-copy { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif !important; }
         .hero-copy { font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important; }
@@ -1269,48 +1269,34 @@ const BarakaDigitalHub = () => {
       {page === "home" && (
         <>
           <PageHelmet title="Enterprise AI Data Operations | Baraka Digital Hub" description="Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with secure workflows, transparent QA, and production-ready model training datasets." canonical="/" />
-          <section style={{ position:"relative", left:"50%", right:"50%", width:"calc(100vw + 1px)", minWidth:"calc(100vw + 1px)", marginLeft:"-50vw", marginRight:"-50vw", paddingTop:92, paddingBottom:96, paddingLeft:0, paddingRight:0, overflowX:"hidden", overflowY:"visible", background:"radial-gradient(circle at 18% 20%, rgba(56,189,248,.26), transparent 22%), radial-gradient(circle at 88% 16%, rgba(16,185,129,.22), transparent 18%), linear-gradient(135deg, #0c1b32 0%, #112e56 24%, #0d2345 52%, #050b15 100%)", backgroundBlendMode:"screen", backgroundSize:"cover", backgroundRepeat:"no-repeat", backgroundPosition:"center center" }}>
-            <div className="dot-grid" style={{ position:"absolute", inset:0, opacity:.32, pointerEvents: "none" }} />
-            <div className="hero-tech-grid" />
-            <div className="hero-tech-overlay" style={{ opacity:.28 }} />
-            <div className="hero-tech-glow" />
-            <div style={{ position:"absolute", top:"-18%", right: isMobile ? "-30%" : "-15%", width: isMobile ? 380 : 700, height: isMobile ? 380 : 700, borderRadius:"50%", background:"radial-gradient(circle,rgba(29,78,216,.06) 0%,transparent 70%)", pointerEvents: "none" }} />
-            <div style={{ position:"absolute", top:0, left:0, width: isMobile ? 260 : 440, height: isMobile ? 260 : 440, borderRadius:"50%", background:"radial-gradient(circle,rgba(59,130,246,.10) 0%,transparent 74%)", pointerEvents:"none", transform:"translate(-22%, -22%)" }} />
-            <div style={{ position:"absolute", bottom: isMobile ? "-18%" : "-14%", left: isMobile ? "-28%" : "-14%", width: isMobile ? 380 : 620, height: isMobile ? 380 : 620, borderRadius:"50%", background:"radial-gradient(circle,rgba(15,157,104,.06) 0%,transparent 70%)", pointerEvents: "none" }} />
-            <div style={{ position:"absolute", bottom:0, right:0, width: isMobile ? 260 : 460, height: isMobile ? 260 : 460, borderRadius:"50%", background:"radial-gradient(circle,rgba(16,185,129,.10) 0%,transparent 72%)", pointerEvents: "none", transform:"translate(22%, 22%)" }} />
-            <div className="page-container" style={{ position:"relative", zIndex:1, maxWidth:960, margin:"0 auto", padding:"0 24px" }}>
-              <div className="hero-grid" style={{ display:"grid", gridTemplateColumns: "1fr", gap:80, alignItems:"center", justifyItems:"center" }}>
-                <div style={{ width:"100%", maxWidth:760, textAlign: isMobile ? "left" : "center" }}>
-                  <div className="hero-badge" style={{ marginBottom: 26, background:"rgba(255,255,255,.06)", border:"1px solid rgba(125,211,252,.16)", color:"#d8e3ff", boxShadow:"0 20px 50px rgba(0,0,0,.16)" }}>
-                    <span className="ani-pulse" />
-                    <span>Empowering Futures through Technology</span>
-                  </div>
-                  <h1 className="hero-h1 font-display" style={{ fontSize: isMobile ? "3rem" : "4.4rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", marginBottom:28 }}>
-                    Enterprise AI data operations
-                    <br />
-                    <span style={{ background: "linear-gradient(90deg, #38bdf8, #06b6d4, #4ade80)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", display: "inline-block", fontWeight:900 }}>Built for secure, scalable model delivery</span>
-                  </h1>
-                  <p style={{ color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2.16, marginBottom:56, fontFamily:"'Inter', Arial, sans-serif", maxWidth:660 }}>
-                    Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with disciplined workflows, secure data handling, and transparent QA. We support global teams with repeatable delivery, audit-ready governance, and production-ready training datasets.
-                  </p>
-                  <div style={{ display:"flex", justifyContent: isMobile ? "flex-start" : "center", gap:18, flexWrap:"wrap", marginBottom:48 }}>
-                    <button type="button" onClick={() => navigate("pilot")} className="btn-primary" style={{ padding:"16px 38px", fontSize:"1rem" }}>Start Pilot Program <ArrowRight size={18} style={{marginLeft:8}} /></button>
-                    <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ padding:"16px 38px", fontSize:"1rem" }}>Explore Services</button>
-                  </div>
-                  <div className="hero-metrics" style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(4,minmax(150px,1fr))", gap:24, margin:"42px auto 0", justifyItems:"center", width:"100%", maxWidth:760 }}>
-                    {[{v:"100+", l:"Certified specialists"},{v:"100%", l:"QA coverage"},{v:"90%+", l:"Accuracy target"},{v:"40–70%", l:"Cost vs US/EU"}].map((s,i)=>(
-                      <div key={i} className="metric-card" style={{ background:"rgba(255,255,255,.08)", border:"1px solid rgba(255,255,255,.12)", borderRadius:18, padding:"22px 24px", backdropFilter:"blur(18px)", boxShadow:"0 24px 72px rgba(0,0,0,.14)" }}>
-                        <div className="metric-value" style={{ fontSize:isMobile?"1.65rem":"1.85rem", fontWeight:900, color:"#eff6ff", lineHeight:1.05 }}>{s.v}</div>
-                        <div className="metric-label" style={{ fontSize:isMobile?"0.9rem":"0.95rem", color:"#cbd5e1", marginTop:8, fontWeight:600 }}>{s.l}</div>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="scroll-indicator" style={{ marginTop: 34, gap: 16 }}>
-                    <span className="indicator-arrow">↓</span>
-                    <span>Explore capabilities</span>
-                  </div>
+          <section style={{ position:"relative", padding:"92px 24px 96px", overflow:"hidden", background:"transparent", display: "flex", flexDirection: "column", alignItems: isMobile ? "flex-start" : "center", textAlign: isMobile ? "left" : "center" }}>
+            <div className="hero-badge" style={{ display: "inline-flex", alignItems: "center", gap: 10, marginBottom: 26, background:"rgba(255,255,255,.06)", border:"1px solid rgba(125,211,252,.16)", color:"#d8e3ff", boxShadow:"0 20px 50px rgba(0,0,0,.16)" }}>
+              <span className="ani-pulse" />
+              <span>Empowering Futures through Technology</span>
+            </div>
+            <h1 className="hero-h1 font-display" style={{ maxWidth:760, width:"100%", fontSize: isMobile ? "3rem" : "4.4rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", marginBottom:28 }}>
+              Enterprise AI data operations
+              <br />
+              <span style={{ background: "linear-gradient(90deg, #38bdf8, #06b6d4, #4ade80)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", display: "inline-block", fontWeight:900 }}>Built for secure, scalable model delivery</span>
+            </h1>
+            <p style={{ maxWidth:660, width:"100%", color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2.16, margin:"0 auto 56px", fontFamily:"'Inter', Arial, sans-serif" }}>
+              Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with disciplined workflows, secure data handling, and transparent QA. We support global teams with repeatable delivery, audit-ready governance, and production-ready training datasets.
+            </p>
+            <div style={{ display:"flex", justifyContent: isMobile ? "flex-start" : "center", gap:18, flexWrap:"wrap", marginBottom:48, width:"100%" }}>
+              <button type="button" onClick={() => navigate("pilot")} className="btn-primary" style={{ padding:"16px 38px", fontSize:"1rem" }}>Start Pilot Program <ArrowRight size={18} style={{marginLeft:8}} /></button>
+              <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ padding:"16px 38px", fontSize:"1rem" }}>Explore Services</button>
+            </div>
+            <div className="hero-metrics" style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(4,minmax(150px,1fr))", gap:24, margin:"42px auto 0", justifyItems:"center", width:"100%", maxWidth:760 }}>
+              {[{v:"100+", l:"Certified specialists"},{v:"100%", l:"QA coverage"},{v:"90%+", l:"Accuracy target"},{v:"40–70%", l:"Cost vs US/EU"}].map((s,i)=>(
+                <div key={i} className="metric-card" style={{ background:"rgba(255,255,255,.08)", border:"1px solid rgba(255,255,255,.12)", borderRadius:18, padding:"22px 24px", backdropFilter:"blur(18px)", boxShadow:"0 24px 72px rgba(0,0,0,.14)" }}>
+                  <div className="metric-value" style={{ fontSize:isMobile?"1.65rem":"1.85rem", fontWeight:900, color:"#eff6ff", lineHeight:1.05 }}>{s.v}</div>
+                  <div className="metric-label" style={{ fontSize:isMobile?"0.9rem":"0.95rem", color:"#cbd5e1", marginTop:8, fontWeight:600 }}>{s.l}</div>
                 </div>
-              </div>
+              ))}
+            </div>
+            <div className="scroll-indicator" style={{ marginTop: 34, gap: 16, display: "inline-flex", flexDirection: "column", alignItems: "center" }}>
+              <span className="indicator-arrow">↓</span>
+              <span>Explore capabilities</span>
             </div>
           </section>
 
