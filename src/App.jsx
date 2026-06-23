@@ -1075,13 +1075,13 @@ const BarakaDigitalHub = () => {
         .ani-floatb { animation: floatB 6s ease-in-out 1.5s infinite; }
         .ani-pulse { animation: pulse-slow 3s ease-in-out infinite; }
         
-        .hero-tech-overlay { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at top left, rgba(59,130,246,.24), transparent 20%), radial-gradient(circle at top right, rgba(16,185,129,.18), transparent 20%), radial-gradient(circle at bottom left, rgba(74,222,128,.15), transparent 28%); mix-blend-mode: screen; opacity: .9; }
-        .hero-tech-pulse { position: absolute; top: 18%; left: 50%; width: 420px; height: 420px; transform: translateX(-50%); border-radius: 50%; pointer-events: none; background: radial-gradient(circle, rgba(56,189,248,.28) 0%, rgba(16,185,129,.14) 25%, rgba(74,222,128,.08) 48%, transparent 70%); filter: blur(30px); animation: hero-pulse 8s ease-in-out infinite alternate; opacity: .95; }
-        .hero-tech-pulse::before { content: ""; position: absolute; inset: 25%; border-radius: 50%; background: radial-gradient(circle, rgba(56,189,248,.48) 0%, rgba(16,185,129,.24) 40%, transparent 65%); opacity: .75; }
-        @keyframes hero-pulse { 0% { transform: translateX(-50%) scale(0.96); opacity: .78; } 50% { transform: translateX(-50%) scale(1.05); opacity: 1; } 100% { transform: translateX(-50%) scale(0.98); opacity: .82; } }
-        .hero-tech-glow { position: absolute; inset: 0; background: radial-gradient(circle at 20% 16%, rgba(56,189,248,.24), transparent 18%), radial-gradient(circle at 78% 18%, rgba(16,185,129,.24), transparent 22%), radial-gradient(circle at 56% 78%, rgba(74,222,128,.18), transparent 20%), linear-gradient(135deg, rgba(14,165,233,.05), rgba(16,185,129,.05) 30%, transparent 60%); pointer-events: none; mix-blend-mode: screen; opacity: .6; }
-        .hero-tech-grid { position: absolute; inset: 0; background: repeating-linear-gradient(90deg, rgba(56,189,248,.05) 0, rgba(56,189,248,.05) 1px, transparent 1px, transparent 34px), repeating-linear-gradient(0deg, rgba(16,185,129,.04) 0, rgba(16,185,129,.04) 1px, transparent 1px, transparent 34px); background-size: 40px 40px, 40px 40px; opacity: .35; pointer-events: none; animation: hero-grid-move 18s linear infinite; }
-        .hero-tech-grid::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(circle at 15% 20%, rgba(59,130,246,.14) 0, transparent 24%), radial-gradient(circle at 82% 75%, rgba(16,185,129,.14) 0, transparent 28%); opacity: .65; pointer-events: none; }
+        .hero-tech-overlay { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 18% 18%, rgba(56,189,248,.28), transparent 24%), radial-gradient(circle at 86% 12%, rgba(16,185,129,.24), transparent 20%), radial-gradient(circle at 30% 78%, rgba(74,222,128,.16), transparent 28%); mix-blend-mode: screen; opacity: .92; filter: blur(1px); }
+        .hero-tech-pulse { position: absolute; top: 14%; left: 50%; width: 460px; height: 460px; transform: translateX(-50%); border-radius: 50%; pointer-events: none; background: radial-gradient(circle, rgba(56,189,248,.30) 0%, rgba(16,185,129,.16) 24%, rgba(74,222,128,.10) 45%, transparent 72%); filter: blur(34px); animation: hero-pulse 10s ease-in-out infinite alternate; opacity: .82; }
+        .hero-tech-pulse::before { content: ""; position: absolute; inset: 20%; border-radius: 50%; background: radial-gradient(circle, rgba(56,189,248,.48) 0%, rgba(16,185,129,.26) 40%, transparent 68%); opacity: .72; }
+        @keyframes hero-pulse { 0% { transform: translateX(-50%) scale(0.95); opacity: .74; } 50% { transform: translateX(-50%) scale(1.08); opacity: .92; } 100% { transform: translateX(-50%) scale(1.0); opacity: .78; } }
+        .hero-tech-glow { position: absolute; inset: 0; background: radial-gradient(circle at 22% 14%, rgba(56,189,248,.20), transparent 18%), radial-gradient(circle at 82% 14%, rgba(16,185,129,.20), transparent 20%), radial-gradient(circle at 58% 78%, rgba(74,222,128,.14), transparent 20%), linear-gradient(180deg, rgba(15,23,58,.10) 0%, transparent 40%); pointer-events: none; mix-blend-mode: screen; opacity: .68; }
+        .hero-tech-grid { position: absolute; inset: 0; background: repeating-linear-gradient(90deg, rgba(56,189,248,.04) 0, rgba(56,189,248,.04) 1px, transparent 1px, transparent 36px), repeating-linear-gradient(0deg, rgba(16,185,129,.03) 0, rgba(16,185,129,.03) 1px, transparent 1px, transparent 36px); background-size: 44px 44px, 44px 44px; opacity: .28; pointer-events: none; animation: hero-grid-move 18s linear infinite; }
+        .hero-tech-grid::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(circle at 15% 18%, rgba(59,130,246,.12) 0, transparent 22%), radial-gradient(circle at 82% 72%, rgba(16,185,129,.12) 0, transparent 26%); opacity: .58; pointer-events: none; }
         .hero-grid { position: relative; }
         .hero-grid::before { display: none; }
         .hero-badge { display: inline-flex; align-items: center; gap: 10px; background: rgba(15,23,42,.08); border: 1px solid rgba(15,23,42,.16); border-radius: 999px; padding: 12px 20px; color: #334155; font-size: 0.88rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; justify-content: center; }
@@ -1272,26 +1272,26 @@ const BarakaDigitalHub = () => {
       {page === "home" && (
         <>
           <PageHelmet title="Enterprise AI Data Operations | Baraka Digital Hub" description="Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with secure workflows, transparent QA, and production-ready model training datasets." canonical="/" />
-          <section style={{ position:"relative", padding:"92px 24px 96px", overflow:"hidden", background:"#061523", display: "flex", flexDirection: "column", alignItems: isMobile ? "flex-start" : "center", textAlign: isMobile ? "left" : "center" }}>
+          <section style={{ position:"relative", padding:"104px 24px 108px", overflow:"hidden", background:"linear-gradient(180deg, #061523 0%, #040f1d 100%)", boxShadow:"inset 0 0 120px rgba(16,185,129,0.12)", display: "flex", flexDirection: "column", alignItems: isMobile ? "flex-start" : "center", textAlign: isMobile ? "left" : "center" }}>
             <div className="hero-tech-overlay" />
             <div className="hero-tech-pulse" />
             <p style={{ display: "inline-flex", alignItems: "center", gap: 10, marginBottom: 26, color: "#7dd3fc", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", fontSize: isMobile ? "0.82rem" : "0.9rem", opacity: 0.95, background: "none", border: "none", boxShadow: "none" }}>
               <span className="ani-pulse" style={{ width: 10, height: 10, borderRadius: "50%", background: "#7dd3fc", boxShadow: "0 0 0 6px rgba(125,211,252,.08)" }} />
               <span>Empowering Futures through Technology</span>
             </p>
-            <h1 className="hero-h1 font-display" style={{ maxWidth:760, width:"100%", fontSize: isMobile ? "3rem" : "4.4rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", marginBottom:28 }}>
+            <h1 className="hero-h1 font-display" style={{ width:"100%", fontSize: isMobile ? "3rem" : "4.4rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", marginBottom:28 }}>
               Enterprise AI data operations
               <br />
               <span style={{ background: "linear-gradient(90deg, #38bdf8, #06b6d4, #4ade80)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", display: "inline-block", fontWeight:900 }}>Built for secure, scalable model delivery</span>
             </h1>
-            <p style={{ maxWidth:660, width:"100%", color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2.16, margin:"0 auto 56px", fontFamily:"'Inter', Arial, sans-serif" }}>
+            <p style={{ width:"100%", color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2.16, marginBottom:56, fontFamily:"'Inter', Arial, sans-serif" }}>
               Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with disciplined workflows, secure data handling, and transparent QA. We support global teams with repeatable delivery, audit-ready governance, and production-ready training datasets.
             </p>
             <div style={{ display:"flex", justifyContent: isMobile ? "flex-start" : "center", gap:18, flexWrap:"wrap", marginBottom:48, width:"100%" }}>
               <button type="button" onClick={() => navigate("pilot")} className="btn-primary" style={{ padding:"16px 38px", fontSize:"1rem" }}>Start Pilot Program <ArrowRight size={18} style={{marginLeft:8}} /></button>
               <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ padding:"16px 38px", fontSize:"1rem" }}>Explore Services</button>
             </div>
-            <div className="hero-metrics" style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(4,minmax(150px,1fr))", gap:24, margin:"42px auto 0", justifyItems:"center", width:"100%", maxWidth:760 }}>
+            <div className="hero-metrics" style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(4,minmax(150px,1fr))", gap:24, marginTop:42, justifyItems:"center", width:"100%" }}>
               {[{v:"100+", l:"Certified specialists"},{v:"100%", l:"QA coverage"},{v:"90%+", l:"Accuracy target"},{v:"40–70%", l:"Cost vs US/EU"}].map((s,i)=>(
                 <div key={i} className="metric-card" style={{ background:"rgba(255,255,255,.08)", border:"1px solid rgba(255,255,255,.12)", borderRadius:18, padding:"22px 24px", backdropFilter:"blur(18px)", boxShadow:"0 24px 72px rgba(0,0,0,.14)" }}>
                   <div className="metric-value" style={{ fontSize:isMobile?"1.65rem":"1.85rem", fontWeight:900, color:"#eff6ff", lineHeight:1.05 }}>{s.v}</div>
