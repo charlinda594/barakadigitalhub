@@ -21,27 +21,15 @@ function Operations() {
           :root{--navy:#07121F;--panel:#0D1E30;--card:#111F30;--line:#1C3248;--cyan:#2DD9C8;--cyand:#1A8C80;--cyang:rgba(45,217,200,.12);--amber:#FFD166;--hi:#ECF3FA;--mid:#A7DDF0;--dim:#98CFE5;--mono:'JetBrains Mono',monospace;--sans:'Space Grotesk',sans-serif;}
           *{margin:0;padding:0;box-sizing:border-box;}
           html{scroll-behavior:smooth;}
-          body.operations-page{background:linear-gradient(180deg, #020615 0%, #04101f 28%, #081a2f 62%, #0b213b 100%);color:var(--hi);font-family:var(--sans);line-height:1.65;min-height:100vh;overflow-x:hidden;}
-          body.operations-page::before{content:"";position:fixed;inset:0;background:linear-gradient(180deg, rgba(255,255,255,.04), transparent 26%, rgba(0,0,0,.18));opacity:1;pointer-events:none;z-index:0;}
-          body.operations-page::after{content:"";position:fixed;inset:0;background-image:radial-gradient(circle at 14% 18%, rgba(45,217,200,.10), transparent 16%), radial-gradient(circle at 82% 18%, rgba(96,165,250,.09), transparent 14%), radial-gradient(circle at 50% 82%, rgba(59,130,246,.08), transparent 14%), radial-gradient(circle at 24% 70%, rgba(59,130,246,.06), transparent 10%), repeating-linear-gradient(0deg, rgba(255,255,255,.04), rgba(255,255,255,.04) 1px, transparent 1px, transparent 36px), repeating-linear-gradient(90deg, rgba(255,255,255,.04), rgba(255,255,255,.04) 1px, transparent 1px, transparent 36px), linear-gradient(135deg, rgba(255,255,255,.02), transparent 25%, rgba(255,255,255,.02) 50%, transparent 75%);background-size:100% 100%,100% 100%,100% 100%,100% 100%,36px 36px,36px 36px,120px 120px;background-position:0 0,0 0,0 0,0 0,0 0,0 0,0 0;opacity:.34;pointer-events:none;z-index:0;mix-blend-mode:screen;animation:operationsTechGlow 18s ease-in-out infinite;}
-          @keyframes operationsTechGlow{0%{transform:translateX(0);opacity:.32;}50%{transform:translateX(-12px);opacity:.38;}100%{transform:translateX(0);opacity:.32;}}
-          .operations-page .hero::before,
-          .operations-page .hero::after,
-          .operations-page .hero .hero-tech-grid,
-          .operations-page .hero .dot-grid,
-          .operations-page .hero .code-panel::before,
-          .operations-page .hero .section-tech-bg::before,
-          .operations-page .hero .section-tech-bg::after,
-          .operations-page .hero .section-tech-bg,
-          .operations-page .hero .hero-grid,
-          .operations-page .hero .hero-tech-grid {
-            background: none !important;
-            background-image: none !important;
-            opacity: 0 !important;
-            display: none !important;
-            pointer-events: none !important;
+          body.operations-page{background:linear-gradient(180deg, #061523 0%, #040d1f 100%);color:var(--hi);font-family:var(--sans);line-height:1.65;min-height:100vh;overflow-x:hidden;}
+          body.operations-page::before,
+          body.operations-page::after{
+            display:none !important;
+            background:none !important;
+            content:none !important;
           }
-          .operations-page .hero { background: none !important; }
+          @keyframes operationsTechGlow{0%{transform:translateX(0);opacity:.32;}50%{transform:translateX(-12px);opacity:.38;}100%{transform:translateX(0);opacity:.32;}}
+          .operations-page .hero { background: none !important; position: relative; overflow: hidden; }
           .operations-page .wrap{width:min(75%,1120px);max-width:1120px;margin:0 auto;padding:0 28px;position:relative;z-index:1;}
           @media(max-width:960px){.operations-page .wrap{width:calc(100% - 56px);}}
           .div{border:none;border-top:1px solid var(--line);}
@@ -150,6 +138,10 @@ function Operations() {
 
       <div className="operations-page">
         <div className="hero">
+          <div className="hero-tech-overlay" />
+          <div className="hero-tech-grid" />
+          <div className="hero-tech-glow" />
+          <div className="hero-tech-pulse" />
           <div className="wrap">
             <div className="tag">operational_infrastructure // delivery_system</div>
             <h1>Built for <em>reliable scale</em>.</h1>
