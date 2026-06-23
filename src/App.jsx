@@ -1275,10 +1275,10 @@ const BarakaDigitalHub = () => {
           <section style={{ position:"relative", padding:"92px 24px 96px", overflow:"hidden", background:"#061523", display: "flex", flexDirection: "column", alignItems: isMobile ? "flex-start" : "center", textAlign: isMobile ? "left" : "center" }}>
             <div className="hero-tech-overlay" />
             <div className="hero-tech-pulse" />
-            <div className="hero-badge" style={{ display: "inline-flex", alignItems: "center", gap: 10, marginBottom: 26, background:"rgba(255,255,255,.08)", border:"1px solid rgba(125,211,252,.20)", color:"#d8e3ff", boxShadow:"0 20px 60px rgba(0,0,0,.16)" }}>
-              <span className="ani-pulse" />
+            <p style={{ display: "inline-flex", alignItems: "center", gap: 10, marginBottom: 26, color: "#7dd3fc", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", fontSize: isMobile ? "0.82rem" : "0.9rem", opacity: 0.95, background: "none", border: "none", boxShadow: "none" }}>
+              <span className="ani-pulse" style={{ width: 10, height: 10, borderRadius: "50%", background: "#7dd3fc", boxShadow: "0 0 0 6px rgba(125,211,252,.08)" }} />
               <span>Empowering Futures through Technology</span>
-            </div>
+            </p>
             <h1 className="hero-h1 font-display" style={{ maxWidth:760, width:"100%", fontSize: isMobile ? "3rem" : "4.4rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", marginBottom:28 }}>
               Enterprise AI data operations
               <br />
