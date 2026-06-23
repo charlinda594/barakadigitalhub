@@ -1268,22 +1268,14 @@ const BarakaDigitalHub = () => {
       {page === "home" && (
         <>
           <PageHelmet title="Enterprise AI Data Operations | Baraka Digital Hub" description="Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with secure workflows, transparent QA, and production-ready model training datasets." canonical="/" />
-          <section style={{ position:"relative", left:"50%", right:"50%", width:"100vw", maxWidth:"100vw", marginLeft:"-50vw", marginRight:"-50vw", paddingTop:92, paddingBottom:96, paddingLeft:0, paddingRight:0, overflow:"visible", background:"linear-gradient(135deg, #06101f 0%, #091a36 28%, #0e2a55 56%, #06101f 100%)" }}>
-            <div className="dot-grid" style={{ position:"absolute", inset:0, opacity:.28, pointerEvents: "none" }} />
+          <section style={{ position:"relative", left:"50%", right:"50%", width:"100vw", maxWidth:"100vw", marginLeft:"-50vw", marginRight:"-50vw", paddingTop:92, paddingBottom:96, paddingLeft:0, paddingRight:0, overflow:"visible", background:"radial-gradient(circle at 18% 20%, rgba(56,189,248,.22), transparent 22%), radial-gradient(circle at 88% 16%, rgba(16,185,129,.18), transparent 18%), linear-gradient(135deg, #06101f 0%, #091e3e 34%, #0f3160 64%, #050b15 100%)", backgroundBlendMode:"screen" }}>
+            <div className="dot-grid" style={{ position:"absolute", inset:0, opacity:.32, pointerEvents: "none" }} />
             <div className="hero-tech-grid" />
-            <div className="hero-tech-overlay" style={{ opacity:.12 }} />
+            <div className="hero-tech-overlay" style={{ opacity:.22 }} />
             <div style={{ position:"absolute", top:"-18%", right: isMobile ? "-30%" : "-15%", width: isMobile ? 380 : 700, height: isMobile ? 380 : 700, borderRadius:"50%", background:"radial-gradient(circle,rgba(29,78,216,.06) 0%,transparent 70%)", pointerEvents: "none" }} />
             <div style={{ position:"absolute", top:0, left:0, width: isMobile ? 260 : 440, height: isMobile ? 260 : 440, borderRadius:"50%", background:"radial-gradient(circle,rgba(59,130,246,.10) 0%,transparent 74%)", pointerEvents:"none", transform:"translate(-22%, -22%)" }} />
             <div style={{ position:"absolute", bottom: isMobile ? "-18%" : "-14%", left: isMobile ? "-28%" : "-14%", width: isMobile ? 380 : 620, height: isMobile ? 380 : 620, borderRadius:"50%", background:"radial-gradient(circle,rgba(15,157,104,.06) 0%,transparent 70%)", pointerEvents: "none" }} />
             <div style={{ position:"absolute", bottom:0, right:0, width: isMobile ? 260 : 460, height: isMobile ? 260 : 460, borderRadius:"50%", background:"radial-gradient(circle,rgba(16,185,129,.10) 0%,transparent 72%)", pointerEvents: "none", transform:"translate(22%, 22%)" }} />
-            <div className="hero-visual-panel" aria-hidden="true">
-              <div className="hero-panel-card">
-                <div className="hero-panel-tag">Production-ready</div>
-                <div className="hero-panel-title">Secure throughput</div>
-                <div className="hero-panel-body">Transparent workflows, QA review, and audit logs for every dataset.</div>
-              </div>
-              <div className="hero-panel-badge">Enterprise ready</div>
-            </div>
             <div className="page-container" style={{ position:"relative", zIndex:1, maxWidth:960, margin:"0 auto", padding:"0 24px" }}>
               <div className="hero-grid" style={{ display:"grid", gridTemplateColumns: "1fr", gap:80, alignItems:"center", justifyItems:"center" }}>
                 <div style={{ width:"100%", maxWidth:760, textAlign: isMobile ? "left" : "center" }}>
