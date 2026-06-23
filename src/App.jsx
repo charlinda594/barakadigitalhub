@@ -1075,9 +1075,10 @@ const BarakaDigitalHub = () => {
         .ani-floatb { animation: floatB 6s ease-in-out 1.5s infinite; }
         .ani-pulse { animation: pulse-slow 3s ease-in-out infinite; }
         
-        .hero-tech-overlay { position: absolute; inset: 0; background: radial-gradient(circle at top left, rgba(59,130,246,.12), transparent 22%), radial-gradient(circle at bottom right, rgba(16,185,129,.10), transparent 18%); pointer-events: none; }
-        .hero-tech-grid { position: absolute; inset: 0; background: radial-gradient(circle at 20% 12%, rgba(255,255,255,.08) 0, transparent 28%), repeating-linear-gradient(90deg, rgba(14,165,233,.06) 0, rgba(14,165,233,.06) 1px, transparent 1px, transparent 32px), repeating-linear-gradient(0deg, rgba(16,185,129,.05) 0, rgba(16,185,129,.05) 1px, transparent 1px, transparent 32px); background-size: 100% 100%, 32px 32px, 32px 32px; opacity: .45; pointer-events: none; animation: hero-grid-move 18s linear infinite; }
-        .hero-tech-grid::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(circle at 10% 15%, rgba(59,130,246,.12) 0, transparent 22%), radial-gradient(circle at 80% 75%, rgba(16,185,129,.10) 0, transparent 24%); opacity: .65; pointer-events: none; }
+        .hero-tech-overlay { position: absolute; inset: 0; background: radial-gradient(circle at top left, rgba(59,130,246,.18), transparent 18%), radial-gradient(circle at bottom right, rgba(16,185,129,.16), transparent 16%), linear-gradient(135deg, rgba(56,189,248,.08), rgba(16,185,129,.05)); pointer-events: none; mix-blend-mode: screen; }
+        .hero-tech-glow { position: absolute; inset: 0; background: radial-gradient(circle at 20% 16%, rgba(56,189,248,.34), transparent 18%), radial-gradient(circle at 78% 18%, rgba(16,185,129,.28), transparent 20%), radial-gradient(circle at 56% 78%, rgba(74,222,128,.26), transparent 16%), linear-gradient(135deg, rgba(14,165,233,.10), rgba(16,185,129,.08) 30%, transparent 60%); pointer-events: none; mix-blend-mode: screen; opacity: .92; animation: pulse-glow 8s ease-in-out infinite; }
+        .hero-tech-grid { position: absolute; inset: 0; background: radial-gradient(circle at 20% 12%, rgba(255,255,255,.10) 0, transparent 28%), repeating-linear-gradient(90deg, rgba(14,165,233,.08) 0, rgba(14,165,233,.08) 1px, transparent 1px, transparent 32px), repeating-linear-gradient(0deg, rgba(16,185,129,.06) 0, rgba(16,185,129,.06) 1px, transparent 1px, transparent 32px); background-size: 100% 100%, 32px 32px, 32px 32px; opacity: .48; pointer-events: none; animation: hero-grid-move 18s linear infinite; }
+        .hero-tech-grid::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(circle at 10% 15%, rgba(59,130,246,.16) 0, transparent 22%), radial-gradient(circle at 80% 75%, rgba(16,185,129,.14) 0, transparent 24%); opacity: .75; pointer-events: none; }
         .hero-grid { position: relative; }
         .hero-grid::before { display: none; }
         .hero-badge { display: inline-flex; align-items: center; gap: 10px; background: rgba(15,23,42,.08); border: 1px solid rgba(15,23,42,.16); border-radius: 999px; padding: 12px 20px; color: #334155; font-size: 0.88rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; justify-content: center; }
@@ -1272,6 +1273,7 @@ const BarakaDigitalHub = () => {
             <div className="dot-grid" style={{ position:"absolute", inset:0, opacity:.32, pointerEvents: "none" }} />
             <div className="hero-tech-grid" />
             <div className="hero-tech-overlay" style={{ opacity:.28 }} />
+            <div className="hero-tech-glow" />
             <div style={{ position:"absolute", top:"-18%", right: isMobile ? "-30%" : "-15%", width: isMobile ? 380 : 700, height: isMobile ? 380 : 700, borderRadius:"50%", background:"radial-gradient(circle,rgba(29,78,216,.06) 0%,transparent 70%)", pointerEvents: "none" }} />
             <div style={{ position:"absolute", top:0, left:0, width: isMobile ? 260 : 440, height: isMobile ? 260 : 440, borderRadius:"50%", background:"radial-gradient(circle,rgba(59,130,246,.10) 0%,transparent 74%)", pointerEvents:"none", transform:"translate(-22%, -22%)" }} />
             <div style={{ position:"absolute", bottom: isMobile ? "-18%" : "-14%", left: isMobile ? "-28%" : "-14%", width: isMobile ? 380 : 620, height: isMobile ? 380 : 620, borderRadius:"50%", background:"radial-gradient(circle,rgba(15,157,104,.06) 0%,transparent 70%)", pointerEvents: "none" }} />
@@ -1288,7 +1290,7 @@ const BarakaDigitalHub = () => {
                     <br />
                     <span style={{ background: "linear-gradient(90deg, #38bdf8, #06b6d4, #4ade80)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", display: "inline-block", fontWeight:900 }}>Built for secure, scalable model delivery</span>
                   </h1>
-                  <p style={{ color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2.16, marginBottom:44, fontFamily:"'Inter', Arial, sans-serif", maxWidth:660 }}>
+                  <p style={{ color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2.16, marginBottom:56, fontFamily:"'Inter', Arial, sans-serif", maxWidth:660 }}>
                     Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with disciplined workflows, secure data handling, and transparent QA. We support global teams with repeatable delivery, audit-ready governance, and production-ready training datasets.
                   </p>
                   <div style={{ display:"flex", justifyContent: isMobile ? "flex-start" : "center", gap:18, flexWrap:"wrap", marginBottom:48 }}>
