@@ -1272,26 +1272,28 @@ const BarakaDigitalHub = () => {
       {page === "home" && (
         <>
           <PageHelmet title="Enterprise AI Data Operations | Baraka Digital Hub" description="Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with secure workflows, transparent QA, and production-ready model training datasets." canonical="/" />
-          <section style={{ position:"relative", padding:"104px 24px 108px", overflow:"hidden", background:"linear-gradient(180deg, #061523 0%, #040f1d 100%)", boxShadow:"inset 0 0 120px rgba(16,185,129,0.12)", display: "flex", flexDirection: "column", alignItems: isMobile ? "flex-start" : "center", textAlign: isMobile ? "left" : "center" }}>
+          <section style={{ position:"relative", padding:isMobile ? "72px 20px 78px" : "88px 24px 92px", overflow:"hidden", background:"linear-gradient(180deg, #061523 0%, #040d1f 100%)", display: "flex", flexDirection: "column", alignItems: isMobile ? "flex-start" : "center", textAlign: isMobile ? "left" : "center" }}>
             <div className="hero-tech-overlay" />
+            <div className="hero-tech-grid" />
+            <div className="hero-tech-glow" />
             <div className="hero-tech-pulse" />
-            <p style={{ display: "inline-flex", alignItems: "center", gap: 10, marginBottom: 26, color: "#7dd3fc", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", fontSize: isMobile ? "0.82rem" : "0.9rem", opacity: 0.95, background: "none", border: "none", boxShadow: "none" }}>
+            <p style={{ display: "inline-flex", alignItems: "center", gap: 10, marginBottom: 22, color: "#7dd3fc", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", fontSize: isMobile ? "0.82rem" : "0.9rem", opacity: 0.95, background: "none", border: "none", boxShadow: "none" }}>
               <span className="ani-pulse" style={{ width: 10, height: 10, borderRadius: "50%", background: "#7dd3fc", boxShadow: "0 0 0 6px rgba(125,211,252,.08)" }} />
               <span>Empowering Futures through Technology</span>
             </p>
-            <h1 className="hero-h1 font-display" style={{ width:"100%", fontSize: isMobile ? "3rem" : "4.4rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", marginBottom:28 }}>
+            <h1 className="hero-h1 font-display" style={{ width:"100%", maxWidth: 760, fontSize: isMobile ? "3rem" : "4.2rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", margin:"0 auto 26px" }}>
               Enterprise AI data operations
               <br />
               <span style={{ background: "linear-gradient(90deg, #38bdf8, #06b6d4, #4ade80)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", display: "inline-block", fontWeight:900 }}>Built for secure, scalable model delivery</span>
             </h1>
-            <p style={{ width:"100%", color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2.16, marginBottom:64, fontFamily:"'Inter', Arial, sans-serif" }}>
+            <p style={{ width:"100%", maxWidth: 680, color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2, margin:"0 auto 42px", fontFamily:"'Inter', Arial, sans-serif" }}>
               Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with disciplined workflows, secure data handling, and transparent QA. We support global teams with repeatable delivery, audit-ready governance, and production-ready training datasets.
             </p>
-            <div style={{ display:"flex", justifyContent: isMobile ? "flex-start" : "center", gap:18, flexWrap:"wrap", marginBottom:64, width:"100%" }}>
+            <div style={{ display:"flex", justifyContent: isMobile ? "flex-start" : "center", gap:18, flexWrap:"wrap", marginBottom:48, width:"100%" }}>
               <button type="button" onClick={() => navigate("pilot")} className="btn-primary" style={{ padding:"16px 38px", fontSize:"1rem" }}>Start Pilot Program <ArrowRight size={18} style={{marginLeft:8}} /></button>
               <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ padding:"16px 38px", fontSize:"1rem" }}>Explore Services</button>
             </div>
-            <div className="hero-metrics" style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(4,minmax(150px,1fr))", gap:24, marginTop:42, justifyItems:"center", width:"100%" }}>
+            <div className="hero-metrics" style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(4,minmax(150px,1fr))", gap:24, marginTop:38, justifyItems:"center", width:"100%", maxWidth: 920, marginLeft: isMobile ? 0 : "auto", marginRight: isMobile ? 0 : "auto" }}>
               {[{v:"100+", l:"Certified specialists"},{v:"100%", l:"QA coverage"},{v:"90%+", l:"Accuracy target"},{v:"40–70%", l:"Cost vs US/EU"}].map((s,i)=>(
                 <div key={i} className="metric-card" style={{ background:"rgba(255,255,255,.08)", border:"1px solid rgba(255,255,255,.12)", borderRadius:18, padding:"22px 24px", backdropFilter:"blur(18px)", boxShadow:"0 24px 72px rgba(0,0,0,.14)" }}>
                   <div className="metric-value" style={{ fontSize:isMobile?"1.65rem":"1.85rem", fontWeight:900, color:"#eff6ff", lineHeight:1.05 }}>{s.v}</div>
