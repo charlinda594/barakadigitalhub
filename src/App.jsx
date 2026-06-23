@@ -1269,7 +1269,7 @@ const BarakaDigitalHub = () => {
       {page === "home" && (
         <>
           <PageHelmet title="Enterprise AI Data Operations | Baraka Digital Hub" description="Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with secure workflows, transparent QA, and production-ready model training datasets." canonical="/" />
-          <section style={{ position:"relative", width:"100%", minWidth:"100%", paddingTop:92, paddingBottom:96, paddingLeft:0, paddingRight:0, overflow:"visible", background:"radial-gradient(circle at 18% 20%, rgba(56,189,248,.22), transparent 22%), radial-gradient(circle at 88% 16%, rgba(16,185,129,.18), transparent 18%), linear-gradient(135deg, #06101f 0%, #091e3e 34%, #0f3160 64%, #050b15 100%)", backgroundBlendMode:"screen" }}>
+          <section style={{ position:"relative", width:"100%", maxWidth:"100%", minWidth:"100%", margin:0, paddingTop:92, paddingBottom:96, paddingLeft:0, paddingRight:0, overflowX:"hidden", overflowY:"visible", background:"radial-gradient(circle at 18% 20%, rgba(56,189,248,.26), transparent 22%), radial-gradient(circle at 88% 16%, rgba(16,185,129,.22), transparent 18%), linear-gradient(135deg, #0c1b32 0%, #112e56 24%, #0d2345 52%, #050b15 100%)", backgroundBlendMode:"screen", backgroundSize:"cover", backgroundRepeat:"no-repeat", backgroundPosition:"center center" }}>
             <div className="dot-grid" style={{ position:"absolute", inset:0, opacity:.32, pointerEvents: "none" }} />
             <div className="hero-tech-grid" />
             <div className="hero-tech-overlay" style={{ opacity:.28 }} />
