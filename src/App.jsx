@@ -1271,7 +1271,7 @@ const BarakaDigitalHub = () => {
           <section style={{ position:"relative", left:"50%", right:"50%", width:"100vw", maxWidth:"100vw", marginLeft:"-50vw", marginRight:"-50vw", paddingTop:92, paddingBottom:96, paddingLeft:0, paddingRight:0, overflow:"visible", background:"radial-gradient(circle at 18% 20%, rgba(56,189,248,.22), transparent 22%), radial-gradient(circle at 88% 16%, rgba(16,185,129,.18), transparent 18%), linear-gradient(135deg, #06101f 0%, #091e3e 34%, #0f3160 64%, #050b15 100%)", backgroundBlendMode:"screen" }}>
             <div className="dot-grid" style={{ position:"absolute", inset:0, opacity:.32, pointerEvents: "none" }} />
             <div className="hero-tech-grid" />
-            <div className="hero-tech-overlay" style={{ opacity:.22 }} />
+            <div className="hero-tech-overlay" style={{ opacity:.28 }} />
             <div style={{ position:"absolute", top:"-18%", right: isMobile ? "-30%" : "-15%", width: isMobile ? 380 : 700, height: isMobile ? 380 : 700, borderRadius:"50%", background:"radial-gradient(circle,rgba(29,78,216,.06) 0%,transparent 70%)", pointerEvents: "none" }} />
             <div style={{ position:"absolute", top:0, left:0, width: isMobile ? 260 : 440, height: isMobile ? 260 : 440, borderRadius:"50%", background:"radial-gradient(circle,rgba(59,130,246,.10) 0%,transparent 74%)", pointerEvents:"none", transform:"translate(-22%, -22%)" }} />
             <div style={{ position:"absolute", bottom: isMobile ? "-18%" : "-14%", left: isMobile ? "-28%" : "-14%", width: isMobile ? 380 : 620, height: isMobile ? 380 : 620, borderRadius:"50%", background:"radial-gradient(circle,rgba(15,157,104,.06) 0%,transparent 70%)", pointerEvents: "none" }} />
@@ -1283,15 +1283,15 @@ const BarakaDigitalHub = () => {
                     <span className="ani-pulse" />
                     <span>Empowering Futures through Technology</span>
                   </div>
-                  <h1 className="hero-h1 font-display" style={{ fontSize: isMobile ? "3rem" : "4.4rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", marginBottom:20 }}>
+                  <h1 className="hero-h1 font-display" style={{ fontSize: isMobile ? "3rem" : "4.4rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", marginBottom:28 }}>
                     Enterprise AI data operations
                     <br />
                     <span style={{ background: "linear-gradient(90deg, #38bdf8, #06b6d4, #4ade80)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", display: "inline-block", fontWeight:900 }}>Built for secure, scalable model delivery</span>
                   </h1>
-                  <p style={{ color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2.16, marginBottom:34, fontFamily:"'Inter', Arial, sans-serif", maxWidth:660 }}>
+                  <p style={{ color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2.16, marginBottom:44, fontFamily:"'Inter', Arial, sans-serif", maxWidth:660 }}>
                     Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with disciplined workflows, secure data handling, and transparent QA. We support global teams with repeatable delivery, audit-ready governance, and production-ready training datasets.
                   </p>
-                  <div style={{ display:"flex", justifyContent: isMobile ? "flex-start" : "center", gap:18, flexWrap:"wrap", marginBottom:34 }}>
+                  <div style={{ display:"flex", justifyContent: isMobile ? "flex-start" : "center", gap:18, flexWrap:"wrap", marginBottom:48 }}>
                     <button type="button" onClick={() => navigate("pilot")} className="btn-primary" style={{ padding:"16px 38px", fontSize:"1rem" }}>Start Pilot Program <ArrowRight size={18} style={{marginLeft:8}} /></button>
                     <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ padding:"16px 38px", fontSize:"1rem" }}>Explore Services</button>
                   </div>
