@@ -43,7 +43,12 @@ export default function BlogsPage({ goBack, isMobile }) {
   ];
 
   return (
-    <div style={{ minHeight: "100vh", background: "radial-gradient(circle at top, rgba(59,130,246,.18), transparent 28%), radial-gradient(circle at bottom right, rgba(16,185,129,.14), transparent 24%), linear-gradient(180deg, #020617 0%, #08172f 45%, #0b203f 100%)", color: "#e2e8f0", overflowX: "hidden", paddingTop: 110, paddingBottom: 60 }}>
+    <div style={{ position: "relative", minHeight: "100vh", background: "linear-gradient(180deg, #061523 0%, #040d1f 100%)", color: "#e2e8f0", overflowX: "hidden", overflow: "hidden" }}>
+      <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 18% 18%, rgba(56,189,248,.28), transparent 24%), radial-gradient(circle at 86% 12%, rgba(16,185,129,.24), transparent 20%), radial-gradient(circle at 30% 78%, rgba(74,222,128,.16), transparent 28%)\", mixBlendMode: "screen", opacity: 0.92, filter: "blur(1px)", pointerEvents: "none" }} />
+      <div style={{ position: "absolute", inset: 0, background: "repeating-linear-gradient(90deg, rgba(56,189,248,.04) 0, rgba(56,189,248,.04) 1px, transparent 1px, transparent 36px), repeating-linear-gradient(0deg, rgba(16,185,129,.03) 0, rgba(16,185,129,.03) 1px, transparent 1px, transparent 36px)\", backgroundSize: "44px 44px", opacity: 0.28, pointerEvents: "none", animation: "hero-grid-move 18s linear infinite" }} />
+      <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 22% 14%, rgba(56,189,248,.20), transparent 18%), radial-gradient(circle at 82% 14%, rgba(16,185,129,.20), transparent 20%), radial-gradient(circle at 58% 78%, rgba(74,222,128,.14), transparent 20%), linear-gradient(180deg, rgba(15,23,58,.10) 0%, transparent 40%)\", pointerEvents: "none", mixBlendMode: "screen", opacity: 0.68 }} />
+      <style>{`@keyframes hero-grid-move { from { background-position: 0 0; } to { background-position: 44px 44px; } }`}</style>
+      <div style={{ position: "relative", zIndex: 1, paddingTop: 110, paddingBottom: 60 }}
       <PageHelmet title="Blogs | Baraka Digital Hub" description="Read blog insights on AI annotation, future-ready workflows, and ethical impact-driven digital operations." />
       <div className="page-container" style={{ padding: "0 24px" }}>
         <div style={{ maxWidth: 980, margin: "0 auto", textAlign: "center", paddingBottom: 40 }}>
@@ -72,6 +77,7 @@ export default function BlogsPage({ goBack, isMobile }) {
             </div>
           ))}
         </div>
+      </div>
       </div>
     </div>
   );

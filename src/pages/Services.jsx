@@ -10,7 +10,12 @@ function Services() {
           content="Expert computer vision annotation, NLP, audio processing, LLM training and BPO services from our Nairobi-based team."
         />
       </Helmet>
-      <div style={{ background: "radial-gradient(circle at 20% 12%, rgba(59,130,246,.06), transparent 24%), radial-gradient(circle at 88% 18%, rgba(16,185,129,.05), transparent 20%), linear-gradient(180deg, #020b17 0%, #08142b 42%, #0c1d33 100%)", color: "#e2e8f0", minHeight: "100vh" }}>
+      <div style={{ position: "relative", background: "linear-gradient(180deg, #061523 0%, #040d1f 100%)", color: "#e2e8f0", minHeight: "100vh", overflow: "hidden" }}>
+        <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 18% 18%, rgba(56,189,248,.28), transparent 24%), radial-gradient(circle at 86% 12%, rgba(16,185,129,.24), transparent 20%), radial-gradient(circle at 30% 78%, rgba(74,222,128,.16), transparent 28%)", mixBlendMode: "screen", opacity: 0.92, filter: "blur(1px)", pointerEvents: "none" }} />
+        <div style={{ position: "absolute", inset: 0, background: "repeating-linear-gradient(90deg, rgba(56,189,248,.04) 0, rgba(56,189,248,.04) 1px, transparent 1px, transparent 36px), repeating-linear-gradient(0deg, rgba(16,185,129,.03) 0, rgba(16,185,129,.03) 1px, transparent 1px, transparent 36px)", backgroundSize: "44px 44px", opacity: 0.28, pointerEvents: "none", animation: "hero-grid-move 18s linear infinite" }} />
+        <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 22% 14%, rgba(56,189,248,.20), transparent 18%), radial-gradient(circle at 82% 14%, rgba(16,185,129,.20), transparent 20%), radial-gradient(circle at 58% 78%, rgba(74,222,128,.14), transparent 20%), linear-gradient(180deg, rgba(15,23,58,.10) 0%, transparent 40%)", pointerEvents: "none", mixBlendMode: "screen", opacity: 0.68 }} />
+        <style>{`@keyframes hero-grid-move { from { background-position: 0 0; } to { background-position: 44px 44px; } }`}</style>
+        <div style={{ position: "relative", zIndex: 1 }}>
       <section className="section-block service-hero section-intro section-tech-bg" style={{ background: "transparent" }}>
         <div className="text-block">
           <p className="highlight-pill">Our Services</p>
@@ -99,7 +104,7 @@ function Services() {
         </div>
       </section>
       </div>
-    </>
+      </div>
   );
 }
 
