@@ -1284,7 +1284,7 @@ const BarakaDigitalHub = () => {
             <div className="hero-tech-pulse" />
             <p style={{ display: "inline-flex", alignItems: "center", gap: 10, marginBottom: 56, color: "#7dd3fc", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", fontSize: isMobile ? "0.82rem" : "0.9rem", opacity: 0.95, background: "none", border: "none", boxShadow: "none" }}>
               <span className="ani-pulse" style={{ width: 10, height: 10, borderRadius: "50%", background: "#7dd3fc", boxShadow: "0 0 0 6px rgba(125,211,252,.08)" }} />
-              <span>Empowering Futures through Technology</span>
+              <span>Accelerating AI-Powered Futures with Intelligent Data</span>
             </p>
             <h1 className="hero-h1 font-display" style={{ width:"100%", maxWidth: 760, fontSize: isMobile ? "3rem" : "4.2rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", margin:"0 auto 44px" }}>
               Enterprise AI data operations
