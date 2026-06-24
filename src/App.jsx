@@ -1208,6 +1208,9 @@ const BarakaDigitalHub = () => {
           .logo-item { min-width: 110px !important; padding: 12px 14px !important; min-height: 88px !important; }
           .logo-item img { max-height: 52px !important; max-width: 110px !important; }
 
+          /* Prevent the typing tagline from being clipped on small screens: show full text and allow wrapping */
+          .hero-tagline .typing-effect { overflow: visible !important; white-space: normal !important; animation: none !important; width: auto !important; }
+
           /* Service card adjustments */
           .svc-card { padding: 14px 12px !important; box-shadow: none !important; }
           .svc-card h3 { font-size: 1rem !important; }
