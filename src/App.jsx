@@ -1286,10 +1286,10 @@ const BarakaDigitalHub = () => {
               <span className="ani-pulse" style={{ width: 10, height: 10, borderRadius: "50%", background: "#7dd3fc", boxShadow: "0 0 0 6px rgba(125,211,252,.08)" }} />
               <span style={{ display: "inline-flex", alignItems: "center", gap: 8, paddingLeft: 12, borderLeft: "1px solid rgba(125,211,252,0.32)" }}>Empowering Futures through Technology</span>
             </p>
-            <h1 className="hero-h1 font-display" style={{ width:"100%", maxWidth: 760, fontSize: isMobile ? "3rem" : "4.2rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", margin:"0 auto 44px" }}>
+            <h1 className="hero-h1 font-display" style={{ width:"100%", maxWidth: 760, fontSize: isMobile ? "3rem" : "4.2rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", margin:"0 auto 44px", textShadow: "0 18px 42px rgba(37,99,235,0.20), 0 0 35px rgba(56,189,248,0.18)" }}>
               Enterprise AI data operations
               <br />
-              <span style={{ background: "linear-gradient(90deg, #38bdf8, #06b6d4, #4ade80)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", display: "inline-block", fontWeight:900 }}>Built for secure, scalable model delivery</span>
+              <span style={{ background: "linear-gradient(90deg, #7dd3fc, #38bdf8, #06b6d4, #4ade80)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", display: "inline-block", fontWeight:900, textShadow: "0 0 24px rgba(56,189,248,0.55)", filter: "drop-shadow(0 0 18px rgba(56,189,248,0.28))" }}>Built for secure, scalable model delivery</span>
             </h1>
             <p style={{ width:"100%", maxWidth: 680, color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2, margin:"0 auto 56px", fontFamily:"'Inter', Arial, sans-serif" }}>
               Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with disciplined workflows, secure data handling, and transparent QA. We support global teams with repeatable delivery, audit-ready governance, and production-ready training datasets.
