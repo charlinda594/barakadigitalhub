@@ -1074,8 +1074,11 @@ const BarakaDigitalHub = () => {
         .marquee-pill:hover { }
         .marquee-pill:not(:last-child) { }
         @keyframes typing { from { width: 0; } to { width: 100%; } }
+        @keyframes blink { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
         /* typing-effect now animates to container width so it wraps on small screens */
-        .typing-effect { display: inline-block; overflow: hidden; white-space: normal; width: 0; animation: typing 2.6s steps(40,end) 0.15s forwards; }
+        .hero-tagline { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 56px; color: #7dd3fc; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; font-size: 0.95rem; opacity: 1; background: rgba(4, 27, 42, 0.85); border: 1px solid rgba(125,211,252,0.26); box-shadow: 0 12px 32px rgba(29,156,255,0.08); border-radius: 999px; padding: 14px 20px; font-family: 'JetBrains Mono', monospace; backdrop-filter: blur(12px); max-width: 320px; width: min(100%, 320px); overflow: hidden; }
+        .hero-tagline .typing-effect { display: inline-block; overflow: hidden; white-space: nowrap; width: 0; animation: typing 2.6s steps(40,end) 45s forwards; border-right: 2px solid rgba(125,211,252,0.8); padding-right: 6px; }
+        .hero-tagline .typing-effect::after { content: ''; display: inline-block; width: 2px; height: 1.05em; margin-left: 6px; background: rgba(125,211,252,0.9); animation: blink 0.9s step-end infinite 45s; }
         .ani-float { animation: float 5s ease-in-out infinite; }
         .ani-floatb { animation: floatB 6s ease-in-out 1.5s infinite; }
         .ani-pulse { animation: pulse-slow 3s ease-in-out infinite; }
@@ -1282,9 +1285,9 @@ const BarakaDigitalHub = () => {
             <div className="hero-tech-grid" />
             <div className="hero-tech-glow" />
             <div className="hero-tech-pulse" />
-            <p style={{ display: "inline-flex", alignItems: "center", gap: 12, marginBottom: 56, color: "#7dd3fc", fontWeight: 700, letterSpacing: "0.22em", textTransform: "uppercase", fontSize: isMobile ? "0.84rem" : "0.95rem", opacity: 1, background: "rgba(4, 27, 42, 0.85)", border: "1px solid rgba(125,211,252,0.26)", boxShadow: "0 12px 32px rgba(29,156,255,0.08)", borderRadius: 999, padding: "14px 22px", fontFamily: "'JetBrains Mono', monospace", backdropFilter: "blur(12px)" }}>
+            <p className="hero-tagline">
               <span className="ani-pulse" style={{ width: 10, height: 10, borderRadius: "50%", background: "#7dd3fc", boxShadow: "0 0 0 6px rgba(125,211,252,.08)" }} />
-              <span style={{ display: "inline-flex", alignItems: "center", gap: 8, paddingLeft: 12, borderLeft: "1px solid rgba(125,211,252,0.32)" }}>Empowering Futures through Technology</span>
+              <span className="typing-effect">Empowering Futures through Technology</span>
             </p>
             <h1 className="hero-h1 font-display" style={{ width:"100%", maxWidth: 760, fontSize: isMobile ? "3rem" : "4.2rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", margin:"0 auto 44px", textShadow: "0 18px 42px rgba(37,99,235,0.20), 0 0 35px rgba(56,189,248,0.18)" }}>
               Enterprise AI data operations
