@@ -1077,8 +1077,8 @@ const BarakaDigitalHub = () => {
         @keyframes blink { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
         /* typing-effect now animates to container width so it wraps on small screens */
         .hero-tagline { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 56px; color: #7dd3fc; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; font-size: 0.95rem; opacity: 1; background: rgba(4, 27, 42, 0.85); border: 1px solid rgba(125,211,252,0.26); box-shadow: 0 12px 32px rgba(29,156,255,0.08); border-radius: 999px; padding: 14px 20px; font-family: 'JetBrains Mono', monospace; backdrop-filter: blur(12px); max-width: 320px; width: min(100%, 320px); overflow: hidden; }
-        .hero-tagline .typing-effect { display: inline-block; overflow: hidden; white-space: nowrap; width: 0; animation: typing 2.6s steps(40,end) 45s forwards; border-right: 2px solid rgba(125,211,252,0.8); padding-right: 6px; }
-        .hero-tagline .typing-effect::after { content: ''; display: inline-block; width: 2px; height: 1.05em; margin-left: 6px; background: rgba(125,211,252,0.9); animation: blink 0.9s step-end infinite 45s; }
+        .hero-tagline .typing-effect { display: inline-block; overflow: hidden; white-space: nowrap; width: auto; padding-right: 6px; }
+        .hero-tagline .typing-effect::after { content: ''; display: none; }
         .ani-float { animation: float 5s ease-in-out infinite; }
         .ani-floatb { animation: floatB 6s ease-in-out 1.5s infinite; }
         .ani-pulse { animation: pulse-slow 3s ease-in-out infinite; }
