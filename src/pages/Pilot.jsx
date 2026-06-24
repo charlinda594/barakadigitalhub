@@ -237,7 +237,6 @@ function Pilot(props) {
             </div>
             <div className="hero-cta">
               <button type="button" className="btn btn-primary" onClick={() => navigate("contact")}>Start a pilot →</button>
-              <button type="button" className="btn btn-secondary" onClick={() => navigate("contact")}>Explore pilot scope</button>
               <button type="button" className="btn btn-secondary" onClick={() => navigate("contact")}>Contact Sales</button>
             </div>
             <div className="hero-metrics">
@@ -471,7 +470,6 @@ function Pilot(props) {
             </p>
             <div className="hero-cta">
               <button type="button" className="btn btn-primary" onClick={() => navigate("contact")}>Book a discovery call →</button>
-              <button type="button" className="btn btn-secondary" onClick={() => navigate("contact")}>Explore pilot scope</button>
               <button type="button" className="btn btn-secondary" onClick={() => navigate("contact")}>Visit Contact page</button>
             </div>
           </div>
