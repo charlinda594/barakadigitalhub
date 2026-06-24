@@ -1282,11 +1282,11 @@ const BarakaDigitalHub = () => {
             <div className="hero-tech-grid" />
             <div className="hero-tech-glow" />
             <div className="hero-tech-pulse" />
-            <p style={{ display: "inline-flex", alignItems: "center", gap: 10, marginBottom: 22, color: "#7dd3fc", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", fontSize: isMobile ? "0.82rem" : "0.9rem", opacity: 0.95, background: "none", border: "none", boxShadow: "none" }}>
+            <p style={{ display: "inline-flex", alignItems: "center", gap: 10, marginBottom: 34, color: "#7dd3fc", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", fontSize: isMobile ? "0.82rem" : "0.9rem", opacity: 0.95, background: "none", border: "none", boxShadow: "none" }}>
               <span className="ani-pulse" style={{ width: 10, height: 10, borderRadius: "50%", background: "#7dd3fc", boxShadow: "0 0 0 6px rgba(125,211,252,.08)" }} />
               <span>Empowering Futures through Technology</span>
             </p>
-            <h1 className="hero-h1 font-display" style={{ width:"100%", maxWidth: 760, fontSize: isMobile ? "3rem" : "4.2rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", margin:"0 auto 26px" }}>
+            <h1 className="hero-h1 font-display" style={{ width:"100%", maxWidth: 760, fontSize: isMobile ? "3rem" : "4.2rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", margin:"0 auto 36px" }}>
               Enterprise AI data operations
               <br />
               <span style={{ background: "linear-gradient(90deg, #38bdf8, #06b6d4, #4ade80)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", display: "inline-block", fontWeight:900 }}>Built for secure, scalable model delivery</span>
