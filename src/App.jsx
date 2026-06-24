@@ -1280,11 +1280,12 @@ const BarakaDigitalHub = () => {
       {page === "home" && (
         <>
           <PageHelmet title="Enterprise AI Data Operations | Baraka Digital Hub" description="Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with secure workflows, transparent QA, and production-ready model training datasets." canonical="/" />
-          <section style={{ position:"relative", padding:isMobile ? "72px 20px 78px" : "88px 24px 92px", overflow:"hidden", background:"linear-gradient(180deg, #061523 0%, #040d1f 100%)", display: "flex", flexDirection: "column", alignItems: isMobile ? "flex-start" : "center", textAlign: isMobile ? "left" : "center" }}>
+          <section style={{ position:"relative", padding:isMobile ? "72px 20px 78px" : "88px 0 92px", overflow:"hidden", background:"linear-gradient(180deg, #061523 0%, #040d1f 100%)", display: "flex", flexDirection: "column", alignItems: "center", textAlign: isMobile ? "left" : "center" }}>
             <div className="hero-tech-overlay" />
             <div className="hero-tech-grid" />
             <div className="hero-tech-glow" />
             <div className="hero-tech-pulse" />
+            <div style={{ width: "100%", maxWidth: "100%", padding: isMobile ? "0 20px" : "0 24px" }}>
             <p className="hero-tagline">
               <span className="ani-pulse" style={{ width: 10, height: 10, borderRadius: "50%", background: "#7dd3fc", boxShadow: "0 0 0 6px rgba(125,211,252,.08)" }} />
               <span className="typing-effect">Empowering Futures through Technology</span>
@@ -1312,6 +1313,7 @@ const BarakaDigitalHub = () => {
             <div className="scroll-indicator" style={{ marginTop: 34, gap: 16, display: "inline-flex", flexDirection: "column", alignItems: "center" }}>
               <span className="indicator-arrow">↓</span>
               <span>Explore capabilities</span>
+            </div>
             </div>
           </section>
 
@@ -1367,9 +1369,9 @@ const BarakaDigitalHub = () => {
           </div>
 
 
-          <section className="section-tech-bg" style={{ padding:"88px 24px", background: "linear-gradient(180deg,#071022 0%,#0b1830 60%)", position:"relative", overflow:"visible" }}>
+          <section className="section-tech-bg" style={{ padding:"88px 0", background: "linear-gradient(180deg,#071022 0%,#0b1830 60%)", position:"relative", overflow:"visible" }}>
             <div style={{ position: "absolute", inset:0, background: "radial-gradient(circle at 14% 22%, rgba(155,109,255,0.12) 0%, transparent 36%), radial-gradient(circle at 86% 18%, rgba(16,185,129,0.10) 0%, transparent 34%), radial-gradient(circle at 52% 54%, rgba(59,130,246,0.08) 0%, transparent 38%)", pointerEvents: "none" }} />
-            <div style={{ maxWidth:1280, margin:"0 auto", position: "relative", zIndex: 1 }}>
+            <div style={{ maxWidth:1280, margin:"0 auto", position: "relative", zIndex: 1, padding: "0 24px" }}>
               <FadeIn>
                 <div style={{ textAlign:"center", marginBottom:52 }}>
                   <h2 className="section-h2 font-display" style={{ fontSize:"2.6rem", fontWeight:800, color:"#e6f7ff", letterSpacing:"-.03em", marginBottom:12 }}>Precision AI Services</h2>
@@ -1401,9 +1403,9 @@ const BarakaDigitalHub = () => {
             </div>
           </section>
 
-          <section style={{ padding: isMobile ? "56px 18px" : "88px 24px", background: "linear-gradient(180deg,#eef7ff 0%,#f8fcff 55%,#ffffff 100%)", position: "relative", overflow: "hidden" }}>
+          <section style={{ padding: isMobile ? "56px 0" : "88px 0", background: "linear-gradient(180deg,#eef7ff 0%,#f8fcff 55%,#ffffff 100%)", position: "relative", overflow: "hidden" }}>
             <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 18% 20%, rgba(59,130,246,.14), transparent 18%), radial-gradient(circle at 82% 22%, rgba(15,157,104,.12), transparent 20%), repeating-linear-gradient(135deg, transparent 0, transparent 32px, rgba(14,165,233,.05) 32px, rgba(14,165,233,.05) 33px)", pointerEvents: "none" }} />
-            <div style={{ position: "relative", maxWidth: 1100, margin: "0 auto", zIndex: 1 }}>
+            <div style={{ position: "relative", maxWidth: 1100, margin: "0 auto", zIndex: 1, padding: isMobile ? "0 18px" : "0 24px" }}>
               <FadeIn>
                 <div style={{ textAlign: "center", marginBottom: isMobile ? 32 : 52 }}>
                   <h2 className="section-h2 font-display" style={{ fontSize: "2.6rem", fontWeight: 800, color: "#0f172a", letterSpacing: "-.03em", marginBottom: 12 }}>Trusted tools and delivery partners</h2>
@@ -1425,7 +1427,7 @@ const BarakaDigitalHub = () => {
             </div>
           </section>
 
-          <section style={{ padding: isMobile ? "56px 18px" : "88px 24px", position:"relative", overflow:"visible", background: "linear-gradient(135deg, #f0f7ff 0%, #e6f3ff 25%, #ecfdf5 50%, #e0f8f5 75%, #f0f4ff 100%)" }}>
+          <section style={{ padding: isMobile ? "56px 18px" : "88px 0", position:"relative", overflow:"visible", background: "linear-gradient(135deg, #f0f7ff 0%, #e6f3ff 25%, #ecfdf5 50%, #e0f8f5 75%, #f0f4ff 100%)" }}>
             <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 20% 20%, rgba(59,130,246,.16), transparent 26%), radial-gradient(circle at 80% 18%, rgba(16,185,129,.12), transparent 22%), repeating-linear-gradient(90deg, transparent 0, transparent 120px, rgba(59,130,246,.06) 120px, rgba(59,130,246,.06) 121px), repeating-linear-gradient(0deg, transparent 0, transparent 120px, rgba(16,185,129,.05) 120px, rgba(16,185,129,.05) 121px)", opacity: 0.32, pointerEvents: "none" }} />
             <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 18%, rgba(96,165,250,.06), transparent 24%), radial-gradient(circle at 52% 84%, rgba(16,185,129,.06), transparent 20%)", pointerEvents: "none" }} />
             <div style={{ position: "absolute", top: "12%", left: "10%", width: isMobile ? 200 : 280, height: isMobile ? 200 : 280, borderRadius: "50%", background: "rgba(96,165,250,.12)", filter: "blur(34px)", pointerEvents: "none" }} />
@@ -1480,7 +1482,7 @@ const BarakaDigitalHub = () => {
                 </svg>
               </div>
             </div>
-            <div style={{ maxWidth: 980, margin: "0 auto", position: "relative", zIndex: 1 }}>
+            <div style={{ maxWidth: 980, margin: "0 auto", position: "relative", zIndex: 1, padding: isMobile ? "0 18px" : "0 24px" }}>
               <FadeIn>
                 <div style={{ textAlign: "center", marginBottom: isMobile ? 28 : 44 }}>
                   <div style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 8, background: "rgba(59,130,246,.12)", border: "1px solid rgba(59,130,246,.18)", borderRadius: 999, padding: "8px 18px", marginBottom: 18, color: "#0f172a", fontSize: ".75rem", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", fontFamily: "ui-monospace, 'Courier New', monospace" }}>Operations</div>
@@ -1605,12 +1607,12 @@ const BarakaDigitalHub = () => {
             </div>
           </section>
 
-          <section className="impact-section" style={{ padding:"88px 24px", background:"linear-gradient(135deg,#f7fcff 0%,#e7fbf5 38%,#ffffff 100%)", borderRadius:32, border:"1px solid rgba(14,165,233,.18)", boxShadow:"0 36px 90px rgba(15,23,42,.12)", position:"relative", overflow:"hidden" }}>
+          <section className="impact-section" style={{ padding:"88px 0", background:"linear-gradient(135deg,#f7fcff 0%,#e7fbf5 38%,#ffffff 100%)", borderRadius:0, border:"none", boxShadow:"none", position:"relative", overflow:"hidden" }}>
             <div style={{ position:"absolute", inset:0, backgroundImage:"radial-gradient(circle at 12% 22%, rgba(245,158,11,.13) 0%, transparent 24%), radial-gradient(circle at 78% 18%, rgba(14,165,233,.14) 0%, transparent 22%), radial-gradient(circle at 50% 70%, rgba(16,185,129,.1) 0%, transparent 30%)", pointerEvents:"none" }} />
             <div style={{ position:"absolute", inset:0, backgroundImage:"linear-gradient(180deg, rgba(255,255,255,.88), rgba(255,255,255,.18))", pointerEvents:"none" }} />
             <div style={{ position:"absolute", top:20, right:-40, width:180, height:180, borderRadius:"50%", background:"rgba(245,158,11,.18)", filter:"blur(40px)", pointerEvents:"none" }} />
             <div style={{ position:"absolute", bottom:-30, left:-60, width:260, height:260, borderRadius:"50%", background:"rgba(16,185,129,.16)", filter:"blur(50px)", pointerEvents:"none" }} />
-            <div style={{ maxWidth:1000, margin:"0 auto", position:"relative", zIndex:1 }}>
+            <div style={{ maxWidth:1000, margin:"0 auto", position:"relative", zIndex:1, padding: "0 24px" }}>
               <FadeIn>
                 <div style={{ display:"grid", gridTemplateColumns: isMobile ? "1fr" : "1fr 1fr", gap:48, alignItems:"center" }}>
                   <div>
@@ -1639,9 +1641,9 @@ const BarakaDigitalHub = () => {
             </div>
           </section>
 
-          <section style={{ padding:"88px 24px", background:"linear-gradient(160deg,#eff6ff,#ecfdf5)", position:"relative", overflow:"visible" }}>
+          <section style={{ padding:"88px 0", background:"linear-gradient(160deg,#eff6ff,#ecfdf5)", position:"relative", overflow:"visible" }}>
             <div className="dot-grid" style={{ position:"absolute", inset:0, opacity:.5, pointerEvents: "none" }} />
-            <div style={{ maxWidth:680, margin:"0 auto", textAlign:"center", position:"relative", zIndex:1 }}>
+            <div style={{ maxWidth:680, margin:"0 auto", textAlign:"center", position:"relative", zIndex:1, padding: "0 24px" }}>
               <FadeIn>
                 <div style={{ display:"inline-flex", alignItems:"center", gap:8, background:"rgba(29,78,216,.08)", border:"1px solid rgba(29,78,216,.15)", borderRadius:100, padding:"6px 16px", marginBottom:22 }}>
                   <span className="ani-pulse" style={{ width:6, height:6, borderRadius:"50%", background:"#0f9d68", display:"inline-block" }} />
