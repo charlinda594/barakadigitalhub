@@ -884,10 +884,10 @@ const ContactPage = ({ goBack, isMobile }) => {
   }, []);
 
   return (
-    <div style={{ minHeight: "100vh", paddingTop: 76, paddingBottom: 76, background: "transparent" }}>
+    <div style={{ minHeight: "100vh", paddingTop: 120, paddingBottom: 76, background: "transparent" }}>
       <PageHelmet title="Contact Us | Baraka Digital Hub" description="Get in touch with the Baraka Digital Hub team for AI training data, annotation services, or partnership enquiries." />
       <div style={{ maxWidth: 980, margin: "0 auto", padding: "0 24px" }}>
-        <button onClick={goBack} style={{ display: "flex", alignItems: "center", gap: 8, background: "none", border: "none", cursor: "pointer", color: "#0d2b4e", fontWeight: 700, fontSize: "0.95rem", marginBottom: 28, fontFamily: "inherit" }}>
+        <button onClick={goBack} style={{ display: "flex", alignItems: "center", gap: 8, background: "none", border: "none", cursor: "pointer", color: "#0d2b4e", fontWeight: 700, fontSize: "0.95rem", marginBottom: 28, fontFamily: "inherit", scrollMarginTop: "120px" }}>
           <ChevronLeft size={18} /> Back to Home
         </button>
         <FadeIn>
