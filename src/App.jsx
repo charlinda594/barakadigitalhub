@@ -1282,9 +1282,9 @@ const BarakaDigitalHub = () => {
             <div className="hero-tech-grid" />
             <div className="hero-tech-glow" />
             <div className="hero-tech-pulse" />
-            <p style={{ display: "inline-flex", alignItems: "center", gap: 10, marginBottom: 56, color: "#7dd3fc", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", fontSize: isMobile ? "0.82rem" : "0.9rem", opacity: 0.95, background: "none", border: "none", boxShadow: "none" }}>
+            <p style={{ display: "inline-flex", alignItems: "center", gap: 12, marginBottom: 56, color: "#7dd3fc", fontWeight: 700, letterSpacing: "0.22em", textTransform: "uppercase", fontSize: isMobile ? "0.84rem" : "0.95rem", opacity: 1, background: "rgba(4, 27, 42, 0.85)", border: "1px solid rgba(125,211,252,0.26)", boxShadow: "0 12px 32px rgba(29,156,255,0.08)", borderRadius: 999, padding: "14px 22px", fontFamily: "'JetBrains Mono', monospace", backdropFilter: "blur(12px)" }}>
               <span className="ani-pulse" style={{ width: 10, height: 10, borderRadius: "50%", background: "#7dd3fc", boxShadow: "0 0 0 6px rgba(125,211,252,.08)" }} />
-              <span>Accelerating AI-Powered Futures with Intelligent Data</span>
+              <span style={{ display: "inline-flex", alignItems: "center", gap: 8, paddingLeft: 12, borderLeft: "1px solid rgba(125,211,252,0.32)" }}>Empowering Futures through Technology</span>
             </p>
             <h1 className="hero-h1 font-display" style={{ width:"100%", maxWidth: 760, fontSize: isMobile ? "3rem" : "4.2rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", margin:"0 auto 44px" }}>
               Enterprise AI data operations
