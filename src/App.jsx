@@ -1289,7 +1289,7 @@ const BarakaDigitalHub = () => {
             <h1 className="hero-h1 font-display" style={{ width:"100%", maxWidth: 760, fontSize: isMobile ? "3rem" : "4.2rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", margin:"0 auto 44px", textShadow: "0 18px 42px rgba(37,99,235,0.20), 0 0 35px rgba(56,189,248,0.18)" }}>
               Enterprise AI data operations
               <br />
-              <span style={{ background: "linear-gradient(90deg, #7dd3fc, #38bdf8, #06b6d4, #4ade80)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", display: "inline-block", fontWeight:900, textShadow: "0 0 24px rgba(56,189,248,0.55)", filter: "drop-shadow(0 0 18px rgba(56,189,248,0.28))" }}>Built for secure, scalable model delivery</span>
+              <span style={{ background: "linear-gradient(90deg, #7dd3fc, #38bdf8, #06b6d4, #4ade80)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", display: "inline-block", fontWeight:900, textShadow: "0 0 28px rgba(56,189,248,0.62)", filter: "drop-shadow(0 0 26px rgba(56,189,248,0.35)) blur(1px)" }}>Built for secure, scalable model delivery</span>
             </h1>
             <p style={{ width:"100%", maxWidth: 680, color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2, margin:"0 auto 56px", fontFamily:"'Inter', Arial, sans-serif" }}>
               Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with disciplined workflows, secure data handling, and transparent QA. We support global teams with repeatable delivery, audit-ready governance, and production-ready training datasets.
