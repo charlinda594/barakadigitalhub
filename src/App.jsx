@@ -1227,11 +1227,11 @@ const BarakaDigitalHub = () => {
             margin: 24px auto 0 !important;
             transform: none !important;
             width: fit-content;
-            padding: 10px 14px;
-            border-radius: 999px;
-            background: rgba(4, 22, 43, 0.72);
-            border: 1px solid rgba(125, 211, 252, 0.22);
-            box-shadow: 0 12px 28px rgba(2, 12, 27, 0.2);
+            padding: 0;
+            border-radius: 0;
+            background: transparent;
+            border: none;
+            box-shadow: none;
             animation: hero-scroll-appear 0.8s ease-out both;
           }
           .hero-scroll-indicator .indicator-arrow {
@@ -1239,8 +1239,9 @@ const BarakaDigitalHub = () => {
             animation: bounce-arrow-mobile 1.8s ease-in-out infinite;
           }
           .hero-scroll-indicator span:not(.indicator-arrow) {
-            font-size: 0.86rem;
+            font-size: 1rem;
             text-align: center;
+            font-weight: 700;
           }
 
           /* Service card adjustments */
