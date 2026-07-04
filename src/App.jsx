@@ -1200,6 +1200,7 @@ const BarakaDigitalHub = () => {
           .stat-grid { grid-template-columns:1fr !important; }
           .stats-band { grid-template-columns:1fr !important; }
           .hero-h1 { font-size:2.4rem !important; }
+          .hero-metrics { display: none !important; }
           .section-h2 { font-size:1.8rem !important; }
           .hero-visual-panel { display:none !important; }
           .typing-effect { animation: typing 3.2s steps(30,end) 0.15s forwards; }
