@@ -332,7 +332,7 @@ function Pilot(props) {
                   <td className="phase-index">01</td>
                   <td>
                     <div className="phase-title">Discovery &amp; Planning</div>
-                    <div className="phase-desc">Requirements reviewed and documented. Success criteria defined. Workflow mapped and quality benchmarks agreed in writing before any contractor is assigned.</div>
+                    <div className="phase-desc">Requirements reviewed and documented. Success criteria defined. Workflow mapped and quality benchmarks agreed in writing before any trained contractor is assigned.</div>
                   </td>
                   <td><span className="phase-tag">sign-off required</span></td>
                 </tr>
@@ -340,7 +340,7 @@ function Pilot(props) {
                   <td className="phase-index">02</td>
                   <td>
                     <div className="phase-title">Team Training &amp; Certification</div>
-                    <div className="phase-desc">The agreed contractor cohort is trained specifically on your documentation and guidelines. No one touches live work until certified against your quality bar.</div>
+                    <div className="phase-desc">The agreed trained contractor cohort is trained specifically on your documentation and guidelines. No one touches live work until certified against your quality bar.</div>
                   </td>
                   <td><span className="phase-tag">complexity-dependent</span></td>
                 </tr>
@@ -395,7 +395,7 @@ function Pilot(props) {
                 <div className="deliver-icon">∑</div>
                 <div className="deliver-text">
                   <h4>IAA Scores</h4>
-                  <p>Inter-Annotator Agreement — consistency metrics across the contractor cohort.</p>
+                  <p>Inter-Annotator Agreement — consistency metrics across the trained contractor cohort.</p>
                 </div>
               </div>
               <div className="deliver-item">
@@ -446,10 +446,10 @@ function Pilot(props) {
               <div className="pricing-text">
                 <h3>No fixed pilot fee — scoped to what you need</h3>
                 <p>
-                  Pilot pricing depends on task type, complexity, and required contractor count.
+                  Pilot pricing depends on task type, complexity, and required trained contractor count.
                   A scope and cost estimate are returned within 24 hours of the discovery call —
                   with no obligation to proceed. All production rates are all-inclusive: project
-                  management, independent QA, reporting, and contractor training.
+                  management, independent QA, reporting, and trained contractor training.
                 </p>
               </div>
               <div className="pricing-stamp">

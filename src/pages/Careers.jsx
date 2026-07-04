@@ -8,7 +8,7 @@ function Careers() {
         <title>Careers | Baraka Digital Hub</title>
         <meta
           name="description"
-          content="Join our growing team of AI data annotators and digital operations specialists in Nairobi, Kenya."
+          content="Join our growing team of AI data annotators and digital operations trained contractors in Nairobi, Kenya."
         />
       </Helmet>
       <div style={{ background: "radial-gradient(circle at 12% 12%, rgba(59,130,246,.06), transparent 24%), radial-gradient(circle at 88% 16%, rgba(16,185,129,.05), transparent 20%), linear-gradient(180deg, #020b17 0%, #08142b 42%, #0c1d33 100%)", color: "#e2e8f0", minHeight: "100vh" }}>

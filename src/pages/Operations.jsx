@@ -162,13 +162,13 @@ function Operations() {
                 <div className="p-label">trained contractors</div>
                 <div className="p-title">Trained, Certified Workforce</div>
                 <div className="p-desc">
-                  Contractors trained across CV, NLP, audio, transcription, and BPO. Each completes role-specific certification before live project access. Teams scale up or down to match client requirements.
+                  Trained contractors work across CV, NLP, audio, transcription, and BPO. Each completes role-specific certification before live project access. Teams scale up or down to match client requirements.
                 </div>
                 <ul className="p-list">
                   <li>Role-specific onboarding tracks per vertical</li>
                   <li>Certification required before live project access</li>
                   <li>Organized by modality: CV, NLP, audio, BPO</li>
-                  <li>Mentorship from senior specialists</li>
+                  <li>Mentorship from senior trained contractors</li>
                 </ul>
               </div>
 
@@ -180,8 +180,8 @@ function Operations() {
                   Unlike providers who spot-check 10–20%, BDH runs 100% first-pass QA on every project. The QA team is fully independent from production — no shared management, no conflict of interest.
                 </div>
                 <ul className="p-list">
-                  <li>Independent QA team, separate from contractors</li>
-                  <li>First-pass error rate tracked per contractor</li>
+                  <li>Independent QA team, separate from trained contractors</li>
+                  <li>First-pass error rate tracked per trained contractor</li>
                   <li>Client-visible daily quality reports</li>
                   <li>IAA scoring available on all projects</li>
                 </ul>
@@ -192,7 +192,7 @@ function Operations() {
                 <div className="p-label">hours/week capacity</div>
                 <div className="p-title">Structured Production Capacity</div>
                 <div className="p-desc">
-                  Volume scales with project needs via shift-based scheduling and contractor pool expansion. Capacity planning is handled by a dedicated ops team. Onboarding and delivery timelines are scoped per project.
+                  Volume scales with project needs via shift-based scheduling and trained contractor pool expansion. Capacity planning is handled by a dedicated ops team. Onboarding and delivery timelines are scoped per project.
                 </div>
                 <ul className="p-list">
                   <li>Flexible volume scaling via shift coverage</li>
@@ -207,7 +207,7 @@ function Operations() {
                 <div className="p-label">structured onboarding</div>
                 <div className="p-title">Structured Onboarding</div>
                 <div className="p-desc">
-                  Every new engagement begins with task certification, calibration exercises, and pilot delivery before full-scale launch. No contractor enters production without demonstrating understanding of the client's quality bar.
+                  Every new engagement begins with task certification, calibration exercises, and pilot delivery before full-scale launch. No trained contractor enters production without demonstrating understanding of the client's quality bar.
                 </div>
                 <ul className="p-list">
                   <li>Task-specific certification tests</li>
@@ -255,7 +255,7 @@ function Operations() {
             <div className="tb-label">infrastructure → delivery</div>
             <div className="tb-text">These six pillars run through every stage of the delivery process below.</div>
           </div>
-          <div className="tb-right">PM · Team Lead · Contractors · Independent QA</div>
+          <div className="tb-right">PM · Team Lead · Trained contractors · Independent QA</div>
         </div>
 
         <div className="sec">
@@ -278,7 +278,7 @@ function Operations() {
                 <div className="s-num-col"><div className="s-num">01</div></div>
                 <div className="s-body">
                   <div className="s-head"><h3>Discovery &amp; Planning</h3><div className="s-tag">sign-off required</div></div>
-                  <p className="s-desc">Client requirements reviewed and documented. Success criteria defined. Workflow mapped and quality benchmarks aligned. All documentation signed off before any contractor is assigned.</p>
+                  <p className="s-desc">Client requirements reviewed and documented. Success criteria defined. Workflow mapped and quality benchmarks aligned. All documentation signed off before any trained contractor is assigned.</p>
                   <div className="s-tasks">
                     <div className="s-col">
                       <div className="s-col-h">discovery activities</div>
@@ -307,7 +307,7 @@ function Operations() {
                 <div className="s-num-col"><div className="s-num">02</div></div>
                 <div className="s-body">
                   <div className="s-head"><h3>Team Training &amp; Certification</h3><div className="s-tag">complexity-dependent</div></div>
-                  <p className="s-desc">The agreed contractor cohort is selected and trained specifically on client requirements, guidelines, and documentation. No contractor touches live work until they have demonstrated understanding of the client's quality bar. Team Lead and QA Reviewers are briefed in parallel.</p>
+                  <p className="s-desc">The agreed trained contractor cohort is selected and trained specifically on client requirements, guidelines, and documentation. No trained contractor touches live work until they have demonstrated understanding of the client's quality bar. Team Lead and QA Reviewers are briefed in parallel.</p>
                   <div className="s-tasks">
                     <div className="s-col">
                       <div className="s-col-h">training activities</div>
@@ -322,11 +322,11 @@ function Operations() {
                       <div className="s-item"><div className="s-dot" /><span>Project-specific onboarding completed</span></div>
                       <div className="s-item"><div className="s-dot" /><span>Guideline drill results reviewed</span></div>
                       <div className="s-item"><div className="s-dot" /><span>Sample review with PM sign-off</span></div>
-                      <div className="s-item"><div className="s-dot" /><span>Accuracy standards confirmed per contractor</span></div>
+                      <div className="s-item"><div className="s-dot" /><span>Accuracy standards confirmed per trained contractor</span></div>
                       <div className="s-item"><div className="s-dot" /><span>Certification report issued</span></div>
                     </div>
                   </div>
-                  <div className="meaning"><div className="m-arr">→</div><div><div className="m-lbl">what this means</div><div className="m-txt">Training and certification happen before execution — not after. No contractor enters production without demonstrating they understand the client's quality bar, reducing errors and rework from day one.</div></div></div>
+                  <div className="meaning"><div className="m-arr">→</div><div><div className="m-lbl">what this means</div><div className="m-txt">Training and certification happen before execution — not after. No trained contractor enters production without demonstrating they understand the client's quality bar, reducing errors and rework from day one.</div></div></div>
                 </div>
               </div>
 
@@ -360,8 +360,8 @@ function Operations() {
                     <div className="qa-grid">
                       <div className="qa-cell"><div className="qa-l">coverage</div><div className="qa-v">100% of all output</div><div className="qa-d">No sampling. Every item reviewed before delivery.</div></div>
                       <div className="qa-cell"><div className="qa-l">error classification</div><div className="qa-v">Critical / Major / Minor</div><div className="qa-d">All errors classified, logged, and root-cause analysed.</div></div>
-                      <div className="qa-cell"><div className="qa-l">IAA tracking</div><div className="qa-v">Inter-Annotator Agreement</div><div className="qa-d">Consistency metrics tracked across the contractor cohort.</div></div>
-                      <div className="qa-cell"><div className="qa-l">correction cycle</div><div className="qa-v">Within 24 hours</div><div className="qa-d">Errors corrected, contractor feedback applied within 24 hours.</div></div>
+                      <div className="qa-cell"><div className="qa-l">IAA tracking</div><div className="qa-v">Inter-Annotator Agreement</div><div className="qa-d">Consistency metrics tracked across the trained contractor cohort.</div></div>
+                      <div className="qa-cell"><div className="qa-l">correction cycle</div><div className="qa-v">Within 24 hours</div><div className="qa-d">Errors corrected, trained contractor feedback applied within 24 hours.</div></div>
                     </div>
                   </div>
                   <div className="meaning"><div className="m-arr">→</div><div><div className="m-lbl">what this means</div><div className="m-txt">Proof the process with real work before scaling into full production. Issues that would surface weeks into a large engagement are identified and resolved during the pilot at low cost and low risk.</div></div></div>

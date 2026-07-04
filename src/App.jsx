@@ -463,7 +463,7 @@ const ServicesPage = ({ goBack, navigate, isMobile }) => {
               <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "#7dd3fc", letterSpacing: "0.07em", textTransform: "uppercase" }}>Full Service Catalog</span>
             </div>
             <h1 className="font-display" style={{ fontSize: "2.4rem", fontWeight: 800, background: "linear-gradient(135deg,#ffffff 0%, #d6f5ff 45%, #7dd3fc 100%)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", color: "transparent", letterSpacing: "-0.03em", marginBottom: 14 }}>Our AI Services in Detail</h1>
-            <p style={{ color: "#d4e3ff", fontSize: "1.05rem", maxWidth: 560, margin: "0 auto", lineHeight: 1.75 }}>Every service is backed by dedicated QA specialists, structured delivery pipelines, and a trained workforce ready to scale.</p>
+            <p style={{ color: "#d4e3ff", fontSize: "1.05rem", maxWidth: 560, margin: "0 auto", lineHeight: 1.75 }}>Every service is backed by dedicated QA trained contractors, structured delivery pipelines, and a trained workforce ready to scale.</p>
           </div>
         </FadeIn>
         <div style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(auto-fill, minmax(340px, 1fr))", gap: 20 }}>
@@ -509,7 +509,7 @@ const CareersPage = ({ goBack, setPage, navigate, isMobile }) => {
       <div style={{ position: "absolute", top: "18%", right: "8%", width: 180, height: 180, borderRadius: "50%", background: "rgba(16,185,129,0.12)", filter: "blur(38px)", pointerEvents: "none" }} />
       <div style={{ position: "absolute", bottom: "6%", left: "10%", width: 240, height: 240, borderRadius: "50%", background: "rgba(59,130,246,0.12)", filter: "blur(50px)", pointerEvents: "none" }} />
       <div style={{ position: "absolute", top: "25%", left: "50%", width: 320, height: 320, borderRadius: "50%", background: "rgba(255,255,255,0.04)", filter: "blur(48px)", pointerEvents: "none", transform: "translateX(-50%)" }} />
-      <PageHelmet title="Careers | Baraka Digital Hub" description="Join our growing team of AI data annotators and digital operations specialists in Nairobi, Kenya." />
+      <PageHelmet title="Careers | Baraka Digital Hub" description="Join our growing team of AI data annotators and digital operations trained contractors in Nairobi, Kenya." />
       <div style={{ maxWidth: 980, margin: "0 auto", padding: "48px 24px", position: "relative", zIndex: 1 }}>
         <button onClick={goBack} style={{ display: "flex", alignItems: "center", gap: 8, background: "none", border: "none", cursor: "pointer", color: "#7dd3fc", fontWeight: 600, fontSize: "0.9rem", marginBottom: 32, fontFamily: "inherit" }}>
           <ChevronLeft size={18} /> Back to Home
@@ -1336,7 +1336,7 @@ const BarakaDigitalHub = () => {
               <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ padding:"16px 38px", fontSize:"1rem" }}>Explore Services</button>
             </div>
             <div className="hero-metrics" style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(4,minmax(150px,1fr))", gap:24, marginTop:38, justifyItems:"center", width:"100%", maxWidth: 920, marginLeft: isMobile ? 0 : "auto", marginRight: isMobile ? 0 : "auto" }}>
-              {[{v:"100+", l:"Certified specialists"},{v:"100%", l:"QA coverage"},{v:"90%+", l:"Accuracy target"},{v:"40–70%", l:"Cost vs US/EU"}].map((s,i)=>(
+              {[{v:"Trained contractors", l:"Certified workforce"},{v:"100%", l:"QA coverage"},{v:"90%+", l:"Accuracy target"},{v:"40–70%", l:"Cost vs US/EU"}].map((s,i)=>(
                 <div key={i} className="metric-card" style={{ background:"rgba(255,255,255,.08)", border:"1px solid rgba(255,255,255,.12)", borderRadius:18, padding:"22px 24px", backdropFilter:"blur(18px)", boxShadow:"0 24px 72px rgba(0,0,0,.14)" }}>
                   <div className="metric-value" style={{ fontSize:isMobile?"1.65rem":"1.85rem", fontWeight:900, color:"#eff6ff", lineHeight:1.05 }}>{s.v}</div>
                   <div className="metric-label" style={{ fontSize:isMobile?"0.9rem":"0.95rem", color:"#cbd5e1", marginTop:8, fontWeight:600 }}>{s.l}</div>
@@ -1580,7 +1580,7 @@ const BarakaDigitalHub = () => {
                           { icon: "▶", label: "Task", value: "Bounding Box Annotation", color: "#06b6d4" },
                           { icon: "▶", label: "Dataset", value: "25,000 Images", color: "#22c55e" },
                           { icon: "▶", label: "SLA", value: "48 Hours*", color: "#22c55e" },
-                          { icon: "▶", label: "Workforce", value: "Trained Contractors", color: "#a855f7" },
+                          { icon: "▶", label: "Workforce", value: "Trained contractors", color: "#a855f7" },
                           { icon: "▶", label: "QA Capacity", value: "15 Validators", color: "#a855f7" },
                           { icon: "▶", label: "Throughput", value: "1,920+ GPU Hours", color: "#f59e0b" },
                           { icon: "▶", label: "Assurance", value: "100% Multi-Pass QA", color: "#f59e0b" },
