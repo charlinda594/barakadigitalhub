@@ -1315,23 +1315,23 @@ const BarakaDigitalHub = () => {
       {page === "home" && (
         <>
           <PageHelmet title="Enterprise AI Data Operations | Baraka Digital Hub" description="Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with secure workflows, transparent QA, and production-ready model training datasets." canonical="/" />
-          <section style={{ position:"relative", padding:isMobile ? "72px 20px 78px" : "88px 0 92px", overflow:"hidden", background:"linear-gradient(180deg, #061523 0%, #040d1f 100%)", display: "flex", flexDirection: "column", alignItems: "center", textAlign: isMobile ? "left" : "center" }}>
+          <section style={{ position:"relative", padding:isMobile ? "72px 20px 78px" : "88px 0 92px", overflow:"hidden", background:"linear-gradient(180deg, #061523 0%, #040d1f 100%)", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
             <div className="hero-tech-overlay" />
             <div className="hero-tech-grid" />
             <div className="hero-tech-glow" />
             <div className="hero-tech-pulse" />
-            <div style={{ width: "100%", maxWidth: "100%", padding: isMobile ? "0 20px" : "0 24px" }}>
-            <p className="hero-tagline">
+            <div style={{ width: "100%", maxWidth: isMobile ? "100%" : "760px", padding: isMobile ? "0 20px" : "0 24px", margin: "0 auto", display: "flex", flexDirection: "column", alignItems: "center" }}>
+            <p className="hero-tagline" style={{ marginTop: isMobile ? 14 : 0, marginBottom: isMobile ? 44 : 72 }}>
               <span className="typing-effect">Empowering Futures through Technology</span>
             </p>
-            <h1 className="hero-h1 font-display" style={{ width:"100%", maxWidth: 760, fontSize: isMobile ? "3rem" : "4.2rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", margin:"0 auto 32px", textShadow: "0 18px 42px rgba(37,99,235,0.20), 0 0 35px rgba(56,189,248,0.18)" }}>
+            <h1 className="hero-h1 font-display" style={{ width:"100%", maxWidth: 760, fontSize: isMobile ? "3rem" : "4.2rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", margin:"0 auto 32px", textShadow: "0 18px 42px rgba(37,99,235,0.20), 0 0 35px rgba(56,189,248,0.18)", textAlign:"center" }}>
               Enterprise AI data operations
               <span className="hero-subline" style={{ background: "linear-gradient(90deg, #7dd3fc, #38bdf8, #06b6d4, #4ade80)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", display: "inline-block", fontWeight:900, textShadow: "0 0 10px rgba(56,189,248,0.35)", filter: "none" }}>Built for secure, scalable model delivery</span>
             </h1>
-            <p style={{ width:"100%", maxWidth: 680, color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2, margin:"0 auto 56px", fontFamily:"'Inter', Arial, sans-serif" }}>
+            <p style={{ width:"100%", maxWidth: 680, color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2, margin:"0 auto 56px", fontFamily:"'Inter', Arial, sans-serif", textAlign:"center" }}>
               Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with disciplined workflows, secure data handling, and transparent QA. We support global teams with repeatable delivery, audit-ready governance, and production-ready training datasets.
             </p>
-            <div style={{ display:"flex", justifyContent: isMobile ? "flex-start" : "center", gap:18, flexWrap:"wrap", marginTop:22, marginBottom:48, width:"100%" }}>
+            <div style={{ display:"flex", justifyContent: "center", gap:18, flexWrap:"wrap", marginTop:22, marginBottom:48, width:"100%" }}>
               <button type="button" onClick={() => navigate("pilot")} className="btn-primary" style={{ padding:"16px 38px", fontSize:"1rem" }}>Start Pilot Program <ArrowRight size={18} style={{marginLeft:8}} /></button>
               <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ padding:"16px 38px", fontSize:"1rem" }}>Explore Services</button>
             </div>
