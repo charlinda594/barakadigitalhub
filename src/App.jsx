@@ -1077,7 +1077,8 @@ const BarakaDigitalHub = () => {
         @keyframes blink { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
         /* typing-effect now animates to container width so it wraps on small screens */
         /* Tighten the tagline width and reduce the gap; remove reliance on the pulsing dot */
-        .hero-tagline { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 56px; color: #7dd3fc; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; font-size: 0.95rem; opacity: 1; background: rgba(4, 27, 42, 0.85); border: 1px solid rgba(125,211,252,0.26); box-shadow: 0 12px 32px rgba(29,156,255,0.08); border-radius: 999px; padding: 8px 12px; font-family: 'JetBrains Mono', monospace; backdrop-filter: blur(12px); flex-wrap: wrap; }
+        .hero-tagline { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 72px; color: #7dd3fc; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; font-size: 0.95rem; opacity: 1; background: rgba(4, 27, 42, 0.85); border: 1px solid rgba(125,211,252,0.26); box-shadow: 0 12px 32px rgba(29,156,255,0.08); border-radius: 999px; padding: 8px 12px; font-family: 'JetBrains Mono', monospace; backdrop-filter: blur(12px); flex-wrap: wrap; }
+        .hero-subline { display: block; margin-top: 18px; }
         .hero-tagline .typing-effect { display: inline-block; overflow: hidden; white-space: nowrap; width: auto; padding-right: 6px; }
         .hero-tagline .typing-effect::after { content: ''; display: none; }
         .ani-float { animation: float 5s ease-in-out infinite; }
@@ -1316,10 +1317,9 @@ const BarakaDigitalHub = () => {
             <p className="hero-tagline">
               <span className="typing-effect">Empowering Futures through Technology</span>
             </p>
-            <h1 className="hero-h1 font-display" style={{ width:"100%", maxWidth: 760, fontSize: isMobile ? "3rem" : "4.2rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", margin:"0 auto 44px", textShadow: "0 18px 42px rgba(37,99,235,0.20), 0 0 35px rgba(56,189,248,0.18)" }}>
+            <h1 className="hero-h1 font-display" style={{ width:"100%", maxWidth: 760, fontSize: isMobile ? "3rem" : "4.2rem", fontWeight:900, lineHeight:1.08, letterSpacing:"-.02em", color:"#f8fbff", margin:"0 auto 32px", textShadow: "0 18px 42px rgba(37,99,235,0.20), 0 0 35px rgba(56,189,248,0.18)" }}>
               Enterprise AI data operations
-              <br />
-              <span style={{ background: "linear-gradient(90deg, #7dd3fc, #38bdf8, #06b6d4, #4ade80)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", display: "inline-block", fontWeight:900, textShadow: "0 0 10px rgba(56,189,248,0.35)", filter: "none" }}>Built for secure, scalable model delivery</span>
+              <span className="hero-subline" style={{ background: "linear-gradient(90deg, #7dd3fc, #38bdf8, #06b6d4, #4ade80)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", display: "inline-block", fontWeight:900, textShadow: "0 0 10px rgba(56,189,248,0.35)", filter: "none" }}>Built for secure, scalable model delivery</span>
             </h1>
             <p style={{ width:"100%", maxWidth: 680, color:"#d8e3ff", fontSize: isMobile ? "1rem" : "1.03rem", lineHeight:2, margin:"0 auto 56px", fontFamily:"'Inter', Arial, sans-serif" }}>
               Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with disciplined workflows, secure data handling, and transparent QA. We support global teams with repeatable delivery, audit-ready governance, and production-ready training datasets.
@@ -1336,9 +1336,11 @@ const BarakaDigitalHub = () => {
                 </div>
               ))}
             </div>
-            <div className="scroll-indicator hero-scroll-indicator" style={{ marginTop: 34, gap: 16, display: "inline-flex", flexDirection: "column", alignItems: "center", width: "fit-content", marginLeft: "auto", marginRight: "auto" }}>
-              <span className="indicator-arrow">↓</span>
-              <span>Explore capabilities</span>
+            <div style={{ width: "100%", display: "flex", justifyContent: "center", marginTop: 34 }}>
+              <div className="scroll-indicator hero-scroll-indicator" style={{ gap: 16, display: "inline-flex", flexDirection: "column", alignItems: "center", justifyContent: "center", width: "fit-content", textAlign: "center" }}>
+                <span className="indicator-arrow">↓</span>
+                <span>Explore capabilities</span>
+              </div>
             </div>
             </div>
           </section>
@@ -1571,7 +1573,7 @@ const BarakaDigitalHub = () => {
                           { icon: "▶", label: "Task", value: "Bounding Box Annotation", color: "#06b6d4" },
                           { icon: "▶", label: "Dataset", value: "25,000 Images", color: "#22c55e" },
                           { icon: "▶", label: "SLA", value: "48 Hours*", color: "#22c55e" },
-                          { icon: "▶", label: "Workforce", value: "100+ Trained Agents", color: "#a855f7" },
+                          { icon: "▶", label: "Workforce", value: "Trained Contractors", color: "#a855f7" },
                           { icon: "▶", label: "QA Capacity", value: "15 Validators", color: "#a855f7" },
                           { icon: "▶", label: "Throughput", value: "1,920+ GPU Hours", color: "#f59e0b" },
                           { icon: "▶", label: "Assurance", value: "100% Multi-Pass QA", color: "#f59e0b" },
