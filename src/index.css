@@ -1024,12 +1024,12 @@ body.impact-page .impact-card h4 {
 
 .scroll-top.visible {
   opacity: 1;
-  transform: translateY(0);
+  transform: translateX(-50%) translateY(0);
   pointer-events: auto;
 }
 
 .scroll-top:hover {
-  transform: translateY(-1px);
+  transform: translateX(-50%) translateY(-1px);
 }
 
 .card h4 {
