@@ -1313,7 +1313,7 @@ const BarakaDigitalHub = () => {
                 </div>
               ))}
             </div>
-            <div className="scroll-indicator" style={{ marginTop: 34, gap: 16, display: "inline-flex", flexDirection: "column", alignItems: "center" }}>
+            <div className="scroll-indicator" style={{ marginTop: 34, gap: 16, display: "inline-flex", flexDirection: "column", alignItems: "center", ...(isMobile ? { position: "absolute", left: "50%", transform: "translateX(-50%)", bottom: 18, marginTop: 0 } : {}) }}>
               <span className="indicator-arrow">↓</span>
               <span>Explore capabilities</span>
             </div>
