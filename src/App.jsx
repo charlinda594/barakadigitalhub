@@ -1105,6 +1105,8 @@ const BarakaDigitalHub = () => {
         .scroll-indicator { display: flex; flex-direction: column; align-items: center; gap: 14px; margin-top: 16px; cursor: pointer; }
         .indicator-arrow { display: inline-flex; align-items: center; justify-content: center; font-size: 2.2rem; font-weight: 700; color: #7dd3fc; animation: bounce-arrow 2s ease-in-out infinite; text-shadow: 0 0 20px rgba(125,211,252,0.4); }
         @keyframes bounce-arrow { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(12px) scale(1.1); opacity: 0.7; } }
+        @keyframes bounce-arrow-mobile { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(8px); opacity: 0.8; } }
+        @keyframes hero-scroll-appear { 0% { opacity: 0; transform: translateY(8px); } 100% { opacity: 1; transform: translateY(0); } }
         .scroll-indicator span:not(.indicator-arrow) { font-size: 1.05rem; font-weight: 600; color: #7dd3fc; letter-spacing: 0.04em; text-transform: uppercase; }
         .code-panel { position: relative; background: rgba(8,18,36,.92); border: 1px solid rgba(148,163,184,.22); color: #e2e8f0; border-radius: 28px; box-shadow: 0 28px 100px rgba(10,22,51,.30); overflow: hidden; backdrop-filter: blur(10px); font-family: 'Inter', Arial, sans-serif; }
         .code-panel::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px); background-size: 88px 88px; opacity: .12; pointer-events: none; }
@@ -1212,6 +1214,27 @@ const BarakaDigitalHub = () => {
           /* Prevent the typing tagline from being clipped on small screens: show full text and allow wrapping */
           .hero-tagline .typing-effect { overflow: visible !important; white-space: normal !important; animation: none !important; width: auto !important; }
 
+          .hero-scroll-indicator {
+            position: static !important;
+            margin: 24px auto 0 !important;
+            transform: none !important;
+            width: fit-content;
+            padding: 10px 14px;
+            border-radius: 999px;
+            background: rgba(4, 22, 43, 0.72);
+            border: 1px solid rgba(125, 211, 252, 0.22);
+            box-shadow: 0 12px 28px rgba(2, 12, 27, 0.2);
+            animation: hero-scroll-appear 0.8s ease-out both;
+          }
+          .hero-scroll-indicator .indicator-arrow {
+            font-size: 1.2rem;
+            animation: bounce-arrow-mobile 1.8s ease-in-out infinite;
+          }
+          .hero-scroll-indicator span:not(.indicator-arrow) {
+            font-size: 0.86rem;
+            text-align: center;
+          }
+
           /* Service card adjustments */
           .svc-card { padding: 14px 12px !important; box-shadow: none !important; }
           .svc-card h3 { font-size: 1rem !important; }
@@ -1313,7 +1336,7 @@ const BarakaDigitalHub = () => {
                 </div>
               ))}
             </div>
-            <div className="scroll-indicator" style={{ marginTop: 34, gap: 16, display: "inline-flex", flexDirection: "column", alignItems: "center", ...(isMobile ? { position: "absolute", left: "50%", transform: "translateX(-50%)", bottom: 18, marginTop: 0 } : {}) }}>
+            <div className="scroll-indicator hero-scroll-indicator" style={{ marginTop: 34, gap: 16, display: "inline-flex", flexDirection: "column", alignItems: "center", width: "fit-content", marginLeft: "auto", marginRight: "auto" }}>
               <span className="indicator-arrow">↓</span>
               <span>Explore capabilities</span>
             </div>
