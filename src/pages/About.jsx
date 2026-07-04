@@ -881,7 +881,7 @@ function About({ navigate }) {
             <span className="hero-badge">Global Delivery</span>
           </div>
           <div className="hero-metrics">
-            <div className="metric-card"><strong>Trained</strong><span>Trained contractors in digital operations, QA, and AI data workflows.</span></div>
+            <div className="metric-card"><strong>Certified</strong><span>Certified workforce supporting digital operations, QA, and AI data workflows.</span></div>
             <div className="metric-card"><strong>4x</strong><span>Faster onboarding through documented SOPs, structured systems, and quality oversight.</span></div>
             <div className="metric-card"><strong>24/7</strong><span>Delivery support designed for global clients that need reliable, consistent execution.</span></div>
           </div>

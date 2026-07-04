@@ -355,7 +355,7 @@ export default function InsightsPage({ goBack }) {
 
           <h2>Powered by Nairobi's Pre-Vetted, Elite AI Talent Pool</h2>
 
-          <p>Our delivery center is strategically located in Nairobi, Kenya — a premier global hub for machine learning and digital services. BDH operates as a managed, full-time delivery node staffed by highly skilled data professionals recruited from the top tier of local digital talent, drawing from pre-vetted annotators and trained contractors with years of experience training models for Fortune 50 enterprises and global technology giants.</p>
+          <p>Our delivery center is strategically located in Nairobi, Kenya — a premier global hub for machine learning and digital services. BDH operates as a managed, full-time delivery node staffed by highly skilled data professionals recruited from the top tier of local digital talent, drawing from pre-vetted annotators and certified specialists with years of experience training models for Fortune 50 enterprises and global technology giants.</p>
 
           <p>This pre-trained, technically fluent workforce allows BDH to skip lengthy ramp-up periods. Whether you need expert SFT, RLHF, or complex multi-agent evaluations, our teams are ready to deliver highly accurate outputs from day one.</p>
 
@@ -378,7 +378,7 @@ export default function InsightsPage({ goBack }) {
             </div>
             <div className="bias-card">
               <div className="bias-label">Internal Bias</div>
-              <p>Independent blind consensus labeling — where multiple trained contractors annotate the same asset without seeing peer outputs — systematically neutralizes subjective expectations.</p>
+              <p>Independent blind consensus labeling — where multiple certified specialists annotate the same asset without seeing peer outputs — systematically neutralizes subjective expectations.</p>
             </div>
           </div>
 

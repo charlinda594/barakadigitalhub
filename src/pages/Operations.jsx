@@ -159,16 +159,16 @@ function Operations() {
             <div className="pillars">
               <div className="pillar">
                 <div className="p-stat">Trained</div>
-                <div className="p-label">trained contractors</div>
-                <div className="p-title">Trained Workforce</div>
+                <div className="p-label">Certified workforce</div>
+                <div className="p-title">Certified Workforce</div>
                 <div className="p-desc">
-                  Trained contractors work across CV, NLP, audio, transcription, and BPO. Each completes role-specific certification before live project access. Teams scale up or down to match client requirements.
+                  Certified teams work across CV, NLP, audio, transcription, and BPO. Each completes role-specific certification before live project access. Teams scale up or down to match client requirements.
                 </div>
                 <ul className="p-list">
                   <li>Role-specific onboarding tracks per vertical</li>
                   <li>Certification required before live project access</li>
                   <li>Organized by modality: CV, NLP, audio, BPO</li>
-                  <li>Mentorship from senior trained contractors</li>
+                  <li>Mentorship from senior certified team leads</li>
                 </ul>
               </div>
 
@@ -180,8 +180,8 @@ function Operations() {
                   Unlike providers who spot-check 10–20%, BDH runs 100% first-pass QA on every project. The QA team is fully independent from production — no shared management, no conflict of interest.
                 </div>
                 <ul className="p-list">
-                  <li>Independent QA team, separate from trained contractors</li>
-                  <li>First-pass error rate tracked per trained contractor</li>
+                  <li>Independent QA team, separate from delivery teams</li>
+                  <li>First-pass error rate tracked per certified specialist</li>
                   <li>Client-visible daily quality reports</li>
                   <li>IAA scoring available on all projects</li>
                 </ul>
@@ -255,7 +255,7 @@ function Operations() {
             <div className="tb-label">infrastructure → delivery</div>
             <div className="tb-text">These six pillars run through every stage of the delivery process below.</div>
           </div>
-          <div className="tb-right">PM · Team Lead · Trained contractors · Independent QA</div>
+          <div className="tb-right">PM · Team Lead · Certified workforce · Independent QA</div>
         </div>
 
         <div className="sec">
