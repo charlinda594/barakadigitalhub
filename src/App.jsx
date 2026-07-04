@@ -1315,7 +1315,7 @@ const BarakaDigitalHub = () => {
       {page === "home" && (
         <>
           <PageHelmet title="Enterprise AI Data Operations | Baraka Digital Hub" description="Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with secure workflows, transparent QA, and production-ready model training datasets." canonical="/" />
-          <section style={{ position:"relative", padding:isMobile ? "72px 20px 78px" : "88px 0 92px", overflow:"hidden", background:"linear-gradient(180deg, #061523 0%, #040d1f 100%)", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
+          <section style={{ position:"relative", padding:isMobile ? "110px 20px 78px" : "88px 0 92px", overflow:"hidden", background:"linear-gradient(180deg, #061523 0%, #040d1f 100%)", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
             <div className="hero-tech-overlay" />
             <div className="hero-tech-grid" />
             <div className="hero-tech-glow" />
