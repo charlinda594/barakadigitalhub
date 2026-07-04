@@ -1214,6 +1214,12 @@ const BarakaDigitalHub = () => {
 
           /* Prevent the typing tagline from being clipped on small screens: show full text and allow wrapping */
           .hero-tagline .typing-effect { overflow: visible !important; white-space: normal !important; animation: none !important; width: auto !important; }
+          .hero-tagline {
+            font-size: 0.78rem !important;
+            letter-spacing: 0.14em !important;
+            margin-bottom: 42px !important;
+            padding: 7px 10px !important;
+          }
 
           .hero-scroll-indicator {
             position: static !important;
