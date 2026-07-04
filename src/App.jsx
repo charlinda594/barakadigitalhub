@@ -1235,7 +1235,7 @@ const BarakaDigitalHub = () => {
             animation: hero-scroll-appear 0.8s ease-out both;
           }
           .hero-scroll-indicator .indicator-arrow {
-            font-size: 1.2rem;
+            font-size: 1.6rem;
             animation: bounce-arrow-mobile 1.8s ease-in-out infinite;
           }
           .hero-scroll-indicator span:not(.indicator-arrow) {
