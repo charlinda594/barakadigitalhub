@@ -160,7 +160,7 @@ function Operations() {
               <div className="pillar">
                 <div className="p-stat">Trained</div>
                 <div className="p-label">trained contractors</div>
-                <div className="p-title">Trained, Certified Workforce</div>
+                <div className="p-title">Trained Workforce</div>
                 <div className="p-desc">
                   Trained contractors work across CV, NLP, audio, transcription, and BPO. Each completes role-specific certification before live project access. Teams scale up or down to match client requirements.
                 </div>
