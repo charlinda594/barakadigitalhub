@@ -1337,7 +1337,7 @@ const BarakaDigitalHub = () => {
               <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ padding:"16px 38px", fontSize:"1rem" }}>Explore Services</button>
             </div>
             <div className="hero-metrics" style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(4,minmax(150px,1fr))", gap:24, marginTop:38, justifyItems:"center", width:"100%", maxWidth: 920, marginLeft: isMobile ? 0 : "auto", marginRight: isMobile ? 0 : "auto" }}>
-              {[{v:"Certified", l:"Certified workforce"},{v:"100%", l:"QA coverage"},{v:"90%+", l:"Accuracy target"},{v:"40–70%", l:"Cost vs US/EU"}].map((s,i)=>(
+              {[{v:"Certified", l:"Workforce"},{v:"100%", l:"QA coverage"},{v:"90%+", l:"Accuracy target"},{v:"40–70%", l:"Cost vs US/EU"}].map((s,i)=>(
                 <div key={i} className="metric-card" style={{ background:"rgba(255,255,255,.08)", border:"1px solid rgba(255,255,255,.12)", borderRadius:18, padding:"22px 24px", backdropFilter:"blur(18px)", boxShadow:"0 24px 72px rgba(0,0,0,.14)", display:"flex", flexDirection:"column", justifyContent:"space-between", minHeight: isMobile ? 138 : 150 }}>
                   <div className="metric-value" style={{ fontSize:isMobile?"1.65rem":"1.85rem", fontWeight:900, color:"#eff6ff", lineHeight:1.05 }}>{s.v}</div>
                   <div className="metric-label" style={{ fontSize:isMobile?"0.9rem":"0.95rem", color:"#cbd5e1", marginTop:10, fontWeight:600, lineHeight:1.5 }}>{s.l}</div>
