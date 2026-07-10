@@ -10,7 +10,7 @@ function Privacy() {
           content="Baraka Digital Hub privacy policy — how we handle data, protect client information, and maintain compliance."
         />
       </Helmet>
-      <div style={{ background: "#ffffff", color: "#0f172a", minHeight: "100vh" }}>
+      <div className="privacy-page" style={{ background: "#ffffff", color: "#0f172a", minHeight: "100vh" }}>
       <section className="section-block contact-hero section-intro" style={{ color: "#0f172a", background: "transparent" }}>
         <div className="text-block">
           <p className="highlight-pill">Compliance & privacy</p>

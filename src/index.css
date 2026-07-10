@@ -926,6 +926,29 @@ body.impact-page .impact-card h4 {
   box-shadow: 0 8px 28px rgba(15,23,42,0.06) !important;
 }
 
+/* Scoped overrides for the Privacy page to override dark-site rules */
+.privacy-page {
+  background: #ffffff;
+  color: #0f172a;
+}
+
+.privacy-page .section-block[style*="transparent"] .section-copy,
+.privacy-page .section-block[style*="transparent"] p,
+.privacy-page .section-block[style*="transparent"] li,
+.privacy-page .section-block[style*="transparent"] h4,
+.privacy-page .section-block[style*="transparent"] h3,
+.privacy-page .section-block[style*="transparent"] a,
+.privacy-page .section-block[style*="transparent"] .button,
+.privacy-page .section-intro .section-copy {
+  color: #0f172a !important;
+  text-shadow: none !important;
+}
+
+.privacy-page .highlight-pill {
+  background: #e6eefc !important;
+  color: #0f172a !important;
+}
+
 .section-tech-bg {
   position: relative;
   overflow: hidden;
