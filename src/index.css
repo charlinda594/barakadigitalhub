@@ -825,6 +825,23 @@ body.impact-page .impact-card h4 {
   border-color: rgba(15,23,42,0.08) !important;
 }
 
+/* Ensure buttons sit above any translucent overlays and remain fully opaque */
+.section-intro .button,
+.section-block[style*="transparent"] .button,
+.section-block.accent .button {
+  position: relative !important;
+  z-index: 5 !important;
+  background-clip: padding-box !important;
+  -webkit-backface-visibility: hidden !important;
+}
+
+/* Prevent pseudo-element overlays from visually covering CTA text */
+.section-intro::before,
+.section-block[style*="transparent"]::before,
+.section-block.accent::before {
+  display: none !important;
+}
+
 .section-tech-bg {
   position: relative;
   overflow: hidden;
