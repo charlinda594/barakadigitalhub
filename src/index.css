@@ -878,6 +878,54 @@ body.impact-page .impact-card h4 {
   display: none !important;
 }
 
+/* Strongest fallback: any common white/light container must show dark text and dark links/buttons */
+.section-intro,
+.section-block,
+.section-block.accent,
+.about-panel,
+.card,
+.contact-card,
+.impact-cta {
+  color: #0f172a !important;
+}
+
+.section-intro *,
+.section-block *,
+.section-block.accent *,
+.about-panel *,
+.card *,
+.contact-card *,
+.impact-cta * {
+  color: #0f172a !important;
+  text-shadow: none !important;
+}
+
+.section-intro a,
+.section-block a,
+.about-panel a,
+.card a,
+.contact-card a,
+.impact-cta a,
+.section-intro .button,
+.section-block .button,
+.about-panel .button,
+.card .button,
+.contact-card .button,
+.impact-cta .button {
+  color: #0f172a !important;
+}
+
+.section-intro .button,
+.section-block .button,
+.about-panel .button,
+.card .button,
+.contact-card .button,
+.impact-cta .button {
+  background: #ffffff !important;
+  border: 1px solid rgba(15,23,42,0.08) !important;
+  box-shadow: 0 8px 28px rgba(15,23,42,0.06) !important;
+}
+
 .section-tech-bg {
   position: relative;
   overflow: hidden;
