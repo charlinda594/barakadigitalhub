@@ -14,8 +14,8 @@ function Privacy() {
       <section className="section-block contact-hero section-intro" style={{ background: "transparent" }}>
         <div className="text-block">
           <p className="highlight-pill">Compliance & privacy</p>
-          <h1 style={{ color: "#f8fafc" }}>Privacy and data protection</h1>
-          <p style={{ color: "rgba(226,232,240,.84)" }}>
+          <h1 style={{ color: "#0f172a" }}>Privacy and data protection</h1>
+          <p style={{ color: "#475569" }}>
             Baraka Digital Hub respects your privacy. We collect and process only the information required to deliver services, integrate into client systems, and maintain secure, auditable operations. We treat tooling as a deployment layer, not a dependency — working within client infrastructure when requested and maintaining strict controls over access, storage, and reporting.
           </p>
         </div>
@@ -81,10 +81,10 @@ function Privacy() {
         </div>
       </section>
 
-      <section className="section-block accent" style={{ background: "transparent" }}>
+      <section className="section-block accent">
         <div className="text-block">
-          <h3 className="section-title soft" style={{ color: "#f8fafc" }}>Questions?</h3>
-          <p className="section-copy" style={{ color: "rgba(226,232,240,.84)" }}>
+          <h3 className="section-title soft" style={{ color: "#0f172a" }}>Questions?</h3>
+          <p className="section-copy" style={{ color: "#475569" }}>
             Use the contact page to ask for a detailed privacy statement or data handling overview for your project.
           </p>
         </div>
