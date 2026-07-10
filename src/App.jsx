@@ -1006,17 +1006,6 @@ const BarakaDigitalHub = () => {
       ],
     },
     {
-      icon: <Headphones size={20} />,
-      title: "BPO & Back-Office Services",
-      color: "#d97706",
-      desc: "Structured enterprise support for data entry, research, virtual assistance, and customer support.",
-      items: [
-        "Data Entry & Processing – high-volume entry, document extraction, form completion, CRM updates",
-        "Research & Virtual Assistance – web research, lead generation, competitive analysis, administrative support",
-        "Customer & Email Support – ticket triage, query handling, escalation management, response drafting",
-      ],
-    },
-    {
       icon: <Camera size={20} />,
       title: "Live CCTV Monitoring",
       color: "#0f766e",
@@ -1026,6 +1015,17 @@ const BarakaDigitalHub = () => {
         "Activity review, motion-based alert triage, and incident documentation",
         "Immediate escalation workflows for suspicious events and security breaches",
         "Remote reporting and audit-ready monitoring summaries",
+      ],
+    },
+    {
+      icon: <Headphones size={20} />,
+      title: "BPO & Back-Office Services",
+      color: "#d97706",
+      desc: "Structured enterprise support for data entry, research, virtual assistance, and customer support.",
+      items: [
+        "Data Entry & Processing – high-volume entry, document extraction, form completion, CRM updates",
+        "Research & Virtual Assistance – web research, lead generation, competitive analysis, administrative support",
+        "Customer & Email Support – ticket triage, query handling, escalation management, response drafting",
       ],
     },
   ];
@@ -1429,7 +1429,7 @@ const BarakaDigitalHub = () => {
                 </div>
               </FadeIn>
               <div className="svc-grid" style={{ display:"grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(3,1fr)", gap:16 }}>
-                {services.map((s,i)=>(
+                {services.slice(0,3).map((s,i)=>(
                   <FadeIn key={i} delay={i*.06}>
                     <div className="svc-card" style={{ background:"rgba(6,18,44,.88)", border:"1px solid rgba(56,189,248,.22)", borderRadius:24, padding:"24px 22px", transition:"box-shadow .3s,transform .3s", cursor:"pointer", height:"100%", boxShadow:"0 24px 72px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.03)" }} onClick={() => navigate("services")}>
                       <div style={{ width:44, height:44, borderRadius:12, background:s.color, display:"flex", alignItems:"center", justifyContent:"center", color:"white", marginBottom:16 }}>{s.icon}</div>
