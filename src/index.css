@@ -842,6 +842,42 @@ body.impact-page .impact-card h4 {
   display: none !important;
 }
 
+/* Strong override: ensure any button inside a light/white card or section is clearly visible */
+.section-block .button,
+.section-intro .button,
+.about-panel .button,
+.card .button,
+.contact-card .button,
+.impact-cta .button {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid rgba(15,23,42,0.08) !important;
+  box-shadow: 0 10px 30px rgba(15,23,42,0.06) !important;
+  position: relative !important;
+  z-index: 9999 !important;
+}
+
+/* Remove overlays and pseudo-elements that may sit above buttons */
+.section-block::before,
+.section-block::after,
+.section-intro::before,
+.section-intro::after,
+.about-panel::before,
+.about-panel::after,
+.card::before,
+.card::after,
+.contact-card::before,
+.contact-card::after {
+  display: none !important;
+  opacity: 0 !important;
+}
+
+/* Also ensure button pseudo-elements can't cover text */
+.button::before,
+.button::after {
+  display: none !important;
+}
+
 .section-tech-bg {
   position: relative;
   overflow: hidden;
