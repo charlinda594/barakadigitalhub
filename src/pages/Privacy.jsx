@@ -35,15 +35,15 @@ function Privacy() {
             <li>Access is logged and monitored; Project Managers and independent QA teams have separate controls to ensure objective review.</li>
           </ul>
 
-          <h4 style={{ marginTop: 18 }}>Security measures</h4>
-          <ul className="section-copy">
+          <h4 style={{ marginTop: 18, color: "#f8fafc" }}>Security measures</h4>
+          <ul className="section-copy" style={{ color: "rgba(226,232,240,.84)" }}>
             <li>Encrypted storage and transport for sensitive data where required.</li>
             <li>Role-based access control, partitioned workspaces, and minimum-privilege provisioning.</li>
             <li>Operational SOPs for data handling, incident response, and secure disposal.</li>
           </ul>
 
-          <h4 style={{ marginTop: 18 }}>Data security & confidentiality</h4>
-          <ul className="section-copy">
+          <h4 style={{ marginTop: 18, color: "#f8fafc" }}>Data security & confidentiality</h4>
+          <ul className="section-copy" style={{ color: "rgba(226,232,240,.84)" }}>
             <li>We sign NDAs and project-specific confidentiality agreements before any work begins.</li>
             <li>Access is granted only through RBAC controls and is audited continuously across workflows.</li>
             <li>Our processes are GDPR-aware: we limit processing, document lawful basis, and honor data subject rights where applicable.</li>
@@ -51,31 +51,31 @@ function Privacy() {
             <li>Data deletion is handled through secure, agreed procedures, with final verification when client data is purged.</li>
           </ul>
 
-          <h4 style={{ marginTop: 18 }}>Onboarding & environment setup</h4>
-          <p className="section-copy">
+          <h4 style={{ marginTop: 18, color: "#f8fafc" }}>Onboarding & environment setup</h4>
+          <p className="section-copy" style={{ color: "rgba(226,232,240,.84)" }}>
             Our platform onboarding follows a four-step process to align security, workflows, and quality expectations before production:
           </p>
-          <ol className="section-copy">
+          <ol className="section-copy" style={{ color: "rgba(226,232,240,.84)" }}>
             <li><strong>Workflow Mapping:</strong> Schema definition, guideline documentation, and QA rules.</li>
             <li><strong>Environment Setup:</strong> Access provisioning, security alignment, and SOP configuration.</li>
             <li><strong>Pilot Execution:</strong> Live validation of accuracy and throughput with full QA reporting.</li>
             <li><strong>Production Scaling:</strong> Continuous monitoring, reporting, and scaling as volumes grow.</li>
           </ol>
 
-          <h4 style={{ marginTop: 18 }}>Quality, reporting & transparency</h4>
-          <p className="section-copy">
+          <h4 style={{ marginTop: 18, color: "#f8fafc" }}>Quality, reporting & transparency</h4>
+          <p className="section-copy" style={{ color: "rgba(226,232,240,.84)" }}>
             We apply independent QA to outputs and provide daily progress reports, error logs, IAA/accuracy scores, and direct access to your Project Manager. QA is structurally separated from production and can review 100% of outputs depending on project requirements.
           </p>
 
-          <h4 style={{ marginTop: 18 }}>Retention, deletion & legal requests</h4>
-          <ul className="section-copy">
+          <h4 style={{ marginTop: 18, color: "#f8fafc" }}>Retention, deletion & legal requests</h4>
+          <ul className="section-copy" style={{ color: "rgba(226,232,240,.84)" }}>
             <li>Data retention periods are defined per engagement and documented in the project agreement.</li>
             <li>On request we will securely delete client data according to agreed procedures, subject to contractual and regulatory obligations.</li>
             <li>We respond to lawful access requests and will notify clients when we receive legal process affecting their data, unless prohibited by law.</li>
           </ul>
 
-          <h4 style={{ marginTop: 18 }}>Questions and data agreements</h4>
-          <p className="section-copy">
+          <h4 style={{ marginTop: 18, color: "#f8fafc" }}>Questions and data agreements</h4>
+          <p className="section-copy" style={{ color: "rgba(226,232,240,.84)" }}>
             For detailed privacy statements, Data Processing Agreements (DPA), or project-specific security arrangements, contact: <a href="mailto:projects@barakadigitalhub.com" style={{ color: '#1d4ed8', textDecoration: 'none' }}>projects@barakadigitalhub.com</a>.
           </p>
         </div>
