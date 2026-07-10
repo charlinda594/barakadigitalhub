@@ -806,6 +806,25 @@ body.impact-page .impact-card h4 {
   line-height: 1.75;
 }
 
+/* Ensure CTA/button text is readable on white or light backgrounds (privacy page) */
+.section-intro .button,
+.section-block.accent .button,
+.about-panel .button,
+.card .button,
+.contact-card .button {
+  color: #0f172a !important;
+}
+
+.section-intro .button.secondary,
+.section-block.accent .button.secondary,
+.about-panel .button.secondary,
+.card .button.secondary,
+.contact-card .button.secondary {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border-color: rgba(15,23,42,0.08) !important;
+}
+
 .section-tech-bg {
   position: relative;
   overflow: hidden;
