@@ -11,6 +11,7 @@ function Services() {
           name="description"
           content="Expert computer vision annotation, NLP, audio processing, LLM training and BPO services from our Nairobi-based team."
         />
+        <meta name="robots" content="index,follow" />
       </Helmet>
       <div style={{ position: "relative", background: "linear-gradient(180deg, #061523 0%, #040d1f 100%)", color: "#e2e8f0", minHeight: "100vh", overflow: "hidden" }}>
         <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 18% 18%, rgba(56,189,248,.28), transparent 24%), radial-gradient(circle at 86% 12%, rgba(16,185,129,.24), transparent 20%), radial-gradient(circle at 30% 78%, rgba(74,222,128,.16), transparent 28%)", mixBlendMode: "screen", opacity: 0.92, filter: "blur(1px)", pointerEvents: "none" }} />
