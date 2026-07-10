@@ -26,6 +26,7 @@ const Users = ({size=18}) => (<svg xmlns="http://www.w3.org/2000/svg" width={siz
 const Clock = ({size=18}) => (<svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>);
 const Zap = ({size=18}) => (<svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>);
 const Shield = ({size=18}) => (<svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>);
+const Camera = ({size=18}) => (<svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14.5 4h-5A2.5 2.5 0 0 0 7 6.5v1.2"/><path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h8A2.5 2.5 0 0 1 17 8.5v7A2.5 2.5 0 0 1 14.5 18h-7A2.5 2.5 0 0 1 5 15.5v-7Z"/><path d="m17 10 3-2v8l-3-2"/><circle cx="11" cy="12" r="2.5"/></svg>);
 const TrendingUp = ({size=18}) => (<svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>);
 const ArrowUpRight = ({size=16}) => (<svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>);
 
@@ -443,6 +444,7 @@ const ServicesPage = ({ goBack, navigate, isMobile }) => {
     { icon: <Cpu size={28} />, title: "LLM Training & RLHF", color: "#059669", accent: "#ecfdf5", items: ["Human preference ranking (RLHF)", "Instruction following evaluation", "Response quality assessment", "Factuality & hallucination review", "Red-teaming & safety evaluation", "Multilingual prompt refinement"] },
     { icon: <CheckCircle2 size={28} />, title: "Transcription & QA", color: "#dc2626", accent: "#fef2f2", items: ["Medical & legal transcription", "Multi-pass QA review pipelines", "Timestamping & speaker tagging", "Proofreading & copy editing", "Subtitle & caption generation", "Verbatim vs. edited style options"] },
     { icon: <Headphones size={28} />, title: "BPO & Virtual Assistance", color: "#d97706", accent: "#fffbeb", items: ["Back-office data processing", "Web research & data extraction", "Email & customer support handling", "Lead generation & list building", "CRM data entry & enrichment", "Document review & indexing"] },
+    { icon: <Camera size={28} />, title: "Live CCTV Monitoring", color: "#0f766e", accent: "#ecfeff", items: ["24/7 live video monitoring", "Incident review and alert triage", "Alarm escalation and case logging", "Remote reporting for security teams", "Response coordination and audit support"] },
   ];
   useEffect(() => { window.scrollTo(0, 0); }, []);
   return (
@@ -1012,6 +1014,18 @@ const BarakaDigitalHub = () => {
         "Data Entry & Processing – high-volume entry, document extraction, form completion, CRM updates",
         "Research & Virtual Assistance – web research, lead generation, competitive analysis, administrative support",
         "Customer & Email Support – ticket triage, query handling, escalation management, response drafting",
+      ],
+    },
+    {
+      icon: <Camera size={20} />,
+      title: "Live CCTV Monitoring",
+      color: "#0f766e",
+      desc: "Real-time surveillance monitoring with rapid alert escalation, incident logging, and response coordination.",
+      items: [
+        "24/7 live CCTV monitoring for sites, facilities, and critical spaces",
+        "Activity review, motion-based alert triage, and incident documentation",
+        "Immediate escalation workflows for suspicious events and security breaches",
+        "Remote reporting and audit-ready monitoring summaries",
       ],
     },
   ];

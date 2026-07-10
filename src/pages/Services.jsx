@@ -80,6 +80,23 @@ function Services() {
               Dedicated project management and independent QA keep every workflow transparent and reliable.
             </p>
           </article>
+
+          <article className="service-card accent-cyan" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 28, color: "#e2e8f0", padding: "32px 28px" }}>
+            <span className="feature-icon">📹</span>
+            <h3 style={{ color: "#f8fafc" }}>Live CCTV Monitoring</h3>
+            <p className="service-highlight" style={{ color: "#2dd4bf" }}>Real-time surveillance oversight with rapid escalation and response support</p>
+            <p style={{ color: "rgba(226,232,240,.85)" }}>
+              Our monitoring workflows support sites, facilities, and high-value assets with disciplined review and reporting:
+            </p>
+            <ul className="service-list" style={{ color: "rgba(226,232,240,.85)" }}>
+              <li><strong>24/7 Live Monitoring:</strong> continuous surveillance oversight for commercial, residential, and operational spaces</li>
+              <li><strong>Incident Triage:</strong> motion-based review, event tagging, and audit-friendly incident logs</li>
+              <li><strong>Escalation & Reporting:</strong> rapid communication to security teams with structured status updates</li>
+            </ul>
+            <p className="service-note" style={{ color: "rgba(226,232,240,.85)" }}>
+              Designed for organizations that need dependable oversight without sacrificing responsiveness or accountability.
+            </p>
+          </article>
         </div>
       </section>
 
