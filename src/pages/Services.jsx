@@ -98,6 +98,42 @@ function Services() {
               Designed for organizations that need dependable oversight without sacrificing responsiveness or accountability.
             </p>
           </article>
+
+          <article className="service-card accent-sunset" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 28, color: "#e2e8f0", padding: "32px 28px" }}>
+            <span className="feature-icon">🏥</span>
+            <h3 style={{ color: "#f8fafc" }}>Healthcare & Medical Claims Processing</h3>
+            <p className="service-highlight" style={{ color: "#fb7185" }}>Secure clinical data workflows, claims intake and adjudication</p>
+            <p style={{ color: "rgba(226,232,240,.85)" }}>
+              We provide PHI-aware processing pipelines and expert review for healthcare datasets and claims operations:
+            </p>
+            <ul className="service-list" style={{ color: "rgba(226,232,240,.85)" }}>
+              <li><strong>Clinical data annotation:</strong> ICD coding, structured extraction, clinical entity tagging</li>
+              <li><strong>Claims intake & adjudication:</strong> validation, eligibility checks, exception routing and resolution</li>
+              <li><strong>PHI-safe handling:</strong> role-based access, encryption, and audit trails for healthcare compliance</li>
+              <li><strong>Regulatory-ready reporting:</strong> secure retention and audit logs for payer and provider requirements</li>
+            </ul>
+            <p className="service-note" style={{ color: "rgba(226,232,240,.85)" }}>
+              Tailored workflows that balance clinical accuracy, security, and operational efficiency.
+            </p>
+          </article>
+
+          <article className="service-card accent-purple" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 28, color: "#e2e8f0", padding: "32px 28px" }}>
+            <span className="feature-icon">🧾</span>
+            <h3 style={{ color: "#f8fafc" }}>Finance — KYC & Invoice Verification</h3>
+            <p className="service-highlight" style={{ color: "#e879f9" }}>Identity verification, document validation and invoice reconciliation</p>
+            <p style={{ color: "rgba(226,232,240,.85)" }}>
+              End-to-end financial document workflows for compliance and accuracy in payments and onboarding:
+            </p>
+            <ul className="service-list" style={{ color: "rgba(226,232,240,.85)" }}>
+              <li><strong>KYC & identity checks:</strong> ID parsing, document verification, PEP and sanctions screening</li>
+              <li><strong>Invoice verification:</strong> PO matching, line-item reconciliation, duplicate detection and exception handling</li>
+              <li><strong>Secure processing:</strong> encrypted handling of financial records and access controls</li>
+              <li><strong>Compliance & audit support:</strong> traceable logs and reporting for regulatory reviews</li>
+            </ul>
+            <p className="service-note" style={{ color: "rgba(226,232,240,.85)" }}>
+              Scalable, auditable processes that reduce risk and accelerate finance operations.
+            </p>
+          </article>
         </div>
       </section>
 
