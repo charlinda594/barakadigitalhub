@@ -11,7 +11,7 @@ function Privacy() {
         />
       </Helmet>
       <div style={{ background: "radial-gradient(circle at 12% 12%, rgba(59,130,246,.06), transparent 24%), radial-gradient(circle at 88% 16%, rgba(16,185,129,.05), transparent 20%), linear-gradient(180deg, #020b17 0%, #08142b 42%, #0c1d33 100%)", color: "#e2e8f0", minHeight: "100vh" }}>
-      <section className="section-block contact-hero section-intro" style={{ background: "transparent" }}>
+      <section className="section-block contact-hero section-intro" style={{ color: "#0f172a" }}>
         <div className="text-block">
           <p className="highlight-pill">Compliance & privacy</p>
           <h1 style={{ color: "#0f172a" }}>Privacy and data protection</h1>
@@ -81,7 +81,7 @@ function Privacy() {
         </div>
       </section>
 
-      <section className="section-block accent">
+      <section className="section-block accent" style={{ color: "#0f172a" }}>
         <div className="text-block">
           <h3 className="section-title soft" style={{ color: "#0f172a" }}>Questions?</h3>
           <p className="section-copy" style={{ color: "#475569" }}>

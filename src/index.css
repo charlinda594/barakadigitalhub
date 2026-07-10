@@ -913,6 +913,15 @@ body.impact-page .impact-card h4 {
   line-height: 1.85;
 }
 
+/* Override section-copy color in dark sections */
+.section-block[style*="transparent"] .section-copy {
+  color: rgba(226,232,240,.84) !important;
+}
+
+.section-block[style*="transparent"] h4 {
+  color: #f8fafc !important;
+}
+
 .section-block:not(.impact-hero):not(.about-hero):not(.accent) {
   padding: 56px 32px;
 }
