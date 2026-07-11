@@ -107,6 +107,7 @@ function Privacy() {
     pointer-events: none;
     opacity: 0.72;
     mix-blend-mode: screen;
+    z-index: 0;
   }
 
   .privacy-page .hero::before {
@@ -119,6 +120,7 @@ function Privacy() {
     pointer-events: none;
     opacity: 0.34;
     mix-blend-mode: overlay;
+    z-index: 0;
   }
 
   .privacy-page .eyebrow {
@@ -181,6 +183,8 @@ function Privacy() {
     display: flex;
     gap: 14px;
     flex-wrap: wrap;
+    position: relative;
+    z-index: 2;
   }
 
   body.privacy-page .btn {
@@ -198,6 +202,8 @@ function Privacy() {
     color: #ffffff !important;
     -webkit-text-fill-color: #ffffff !important;
     text-shadow: none !important;
+    position: relative !important;
+    z-index: 3 !important;
   }
 
   body.privacy-page .btn-primary {
@@ -207,6 +213,8 @@ function Privacy() {
     border: none !important;
     box-shadow: 0 18px 42px rgba(15,55,100,0.28) !important;
     cursor: pointer !important;
+    position: relative !important;
+    z-index: 3 !important;
   }
 
   body.privacy-page .btn-primary:hover {
@@ -341,7 +349,8 @@ function Privacy() {
   .privacy-page .metric-card span,
   .privacy-page .policy-note,
   .privacy-page .contact-card p {
-    color: var(--text-mid);
+    color: var(--text-hi) !important;
+    opacity: 1 !important;
   }
 
   .privacy-page .bullet-list {
