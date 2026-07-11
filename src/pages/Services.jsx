@@ -47,7 +47,7 @@ function Services() {
           <article className="service-card accent-cyan" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 28, color: "#e2e8f0", padding: "32px 28px" }}>
             <span className="feature-icon">🤖</span>
             <h3 style={{ color: "#f8fafc" }}>AI Data Services</h3>
-            <p className="service-highlight" style={{ color: "#7dd3fc" }}>Modality-specialized annotation and data operations</p>
+            <p className="service-highlight" style={{ color: "#7dd3fc" }}>Reliable data for training models</p>
             <p style={{ color: "rgba(226,232,240,.85)" }}>
               We deliver high-quality datasets for computer vision, language, and audio applications:
             </p>
@@ -64,7 +64,7 @@ function Services() {
           <article className="service-card accent-purple" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 28, color: "#e2e8f0", padding: "32px 28px" }}>
             <span className="feature-icon">🧠</span>
             <h3 style={{ color: "#f8fafc" }}>Human-in-the-Loop AI</h3>
-            <p className="service-highlight" style={{ color: "#e879f9" }}>RLHF, model evaluation, and content safety workflows</p>
+            <p className="service-highlight" style={{ color: "#e879f9" }}>Safer model review and evaluation</p>
             <p style={{ color: "rgba(226,232,240,.85)" }}>
               We support AI teams with human review and evaluation processes that improve model reliability and trust:
             </p>
@@ -101,7 +101,7 @@ function Services() {
           <article className="service-card accent-sunset" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 28, color: "#e2e8f0", padding: "32px 28px" }}>
             <span className="feature-icon">🏥</span>
             <h3 style={{ color: "#f8fafc" }}>Healthcare &amp; Medical Claims Processing</h3>
-            <p className="service-highlight" style={{ color: "#fb7185" }}>Secure clinical data workflows, claims intake and adjudication</p>
+            <p className="service-highlight" style={{ color: "#fb7185" }}>Faster compliance workflows</p>
             <p style={{ color: "rgba(226,232,240,.85)" }}>
               We provide PHI-aware processing pipelines and expert review for healthcare datasets and claims operations:
             </p>
@@ -119,7 +119,7 @@ function Services() {
           <article className="service-card accent-purple" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 28, color: "#e2e8f0", padding: "32px 28px" }}>
             <span className="feature-icon">🧾</span>
             <h3 style={{ color: "#f8fafc" }}>Finance — KYC &amp; Invoice Verification</h3>
-            <p className="service-highlight" style={{ color: "#e879f9" }}>Identity verification, document validation and invoice reconciliation</p>
+            <p className="service-highlight" style={{ color: "#e879f9" }}>Faster compliance workflows</p>
             <p style={{ color: "rgba(226,232,240,.85)" }}>
               End-to-end financial document workflows for compliance and accuracy in payments and onboarding:
             </p>
@@ -137,7 +137,7 @@ function Services() {
           <article className="service-card accent-purple" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 28, color: "#e2e8f0", padding: "32px 28px" }}>
             <span className="feature-icon">🗂️</span>
             <h3 style={{ color: "#f8fafc" }}>Data Collection &amp; Sourcing</h3>
-            <p className="service-highlight" style={{ color: "#e879f9" }}>Field-first data acquisition, licensing, and consent-aware sourcing</p>
+            <p className="service-highlight" style={{ color: "#e879f9" }}>Better data collection at the right scale</p>
             <p style={{ color: "rgba(226,232,240,.85)" }}>
               We support data acquisition programs that need reliable capture and defensible governance:
             </p>
@@ -157,7 +157,7 @@ function Services() {
           <article className="service-card accent-cyan" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 28, color: "#e2e8f0", padding: "32px 28px" }}>
             <span className="feature-icon">📹</span>
             <h3 style={{ color: "#f8fafc" }}>Live CCTV Monitoring</h3>
-            <p className="service-highlight" style={{ color: "#2dd4bf" }}>Real-time surveillance oversight with rapid escalation and response support</p>
+            <p className="service-highlight" style={{ color: "#2dd4bf" }}>Quicker incident awareness and response</p>
             <p style={{ color: "rgba(226,232,240,.85)" }}>
               Our monitoring workflows support sites, facilities, and high-value assets with disciplined review and reporting:
             </p>
@@ -174,7 +174,7 @@ function Services() {
           <article className="service-card accent-sunset" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 28, color: "#e2e8f0", padding: "32px 28px" }}>
             <span className="feature-icon">📊</span>
             <h3 style={{ color: "#f8fafc" }}>BPO &amp; Back-Office</h3>
-            <p className="service-highlight" style={{ color: "#fbbf24" }}>Reliable operations for enterprise workflows and support</p>
+            <p className="service-highlight" style={{ color: "#fbbf24" }}>More dependable back-office execution</p>
             <p style={{ color: "rgba(226,232,240,.85)" }}>
               We deliver structured execution for research, data entry, support, and virtual assistance:
             </p>
@@ -188,41 +188,31 @@ function Services() {
             </p>
           </article>
 
-          <article className="service-card accent-sunset" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 28, color: "#e2e8f0", padding: "32px 28px" }}>
-            <span className="feature-icon">🏥</span>
-            <h3 style={{ color: "#f8fafc" }}>Healthcare & Medical Claims Processing</h3>
-            <p className="service-highlight" style={{ color: "#fb7185" }}>Secure clinical data workflows, claims intake and adjudication</p>
-            <p style={{ color: "rgba(226,232,240,.85)" }}>
-              We provide PHI-aware processing pipelines and expert review for healthcare datasets and claims operations:
-            </p>
-            <ul className="service-list" style={{ color: "rgba(226,232,240,.85)" }}>
-              <li><strong>Clinical data annotation:</strong> ICD coding, structured extraction, clinical entity tagging</li>
-              <li><strong>Claims intake & adjudication:</strong> validation, eligibility checks, exception routing and resolution</li>
-              <li><strong>PHI-safe handling:</strong> role-based access, encryption, and audit trails for healthcare compliance</li>
-              <li><strong>Regulatory-ready reporting:</strong> secure retention and audit logs for payer and provider requirements</li>
-            </ul>
-            <p className="service-note" style={{ color: "rgba(226,232,240,.85)" }}>
-              Tailored workflows that balance clinical accuracy, security, and operational efficiency.
-            </p>
-          </article>
+        </div>
+      </section>
 
-          <article className="service-card accent-purple" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 28, color: "#e2e8f0", padding: "32px 28px" }}>
-            <span className="feature-icon">🧾</span>
-            <h3 style={{ color: "#f8fafc" }}>Finance — KYC & Invoice Verification</h3>
-            <p className="service-highlight" style={{ color: "#e879f9" }}>Identity verification, document validation and invoice reconciliation</p>
-            <p style={{ color: "rgba(226,232,240,.85)" }}>
-              End-to-end financial document workflows for compliance and accuracy in payments and onboarding:
-            </p>
-            <ul className="service-list" style={{ color: "rgba(226,232,240,.85)" }}>
-              <li><strong>KYC & identity checks:</strong> ID parsing, document verification, PEP and sanctions screening</li>
-              <li><strong>Invoice verification:</strong> PO matching, line-item reconciliation, duplicate detection and exception handling</li>
-              <li><strong>Secure processing:</strong> encrypted handling of financial records and access controls</li>
-              <li><strong>Compliance & audit support:</strong> traceable logs and reporting for regulatory reviews</li>
-            </ul>
-            <p className="service-note" style={{ color: "rgba(226,232,240,.85)" }}>
-              Scalable, auditable processes that reduce risk and accelerate finance operations.
-            </p>
-          </article>
+      <section className="section-block" style={{ background: "transparent" }}>
+        <div className="text-block">
+          <h2 style={{ color: "#f8fafc", marginBottom: 12 }}>Industries we support</h2>
+          <p style={{ color: "rgba(226,232,240,.8)", marginBottom: 24 }}>We tailor delivery for regulated, multilingual, and high-volume environments.</p>
+          <div className="service-grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))" }}>
+            <article className="service-card accent-cyan" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 20, color: "#e2e8f0", padding: "22px 20px" }}>
+              <h3 style={{ color: "#f8fafc", marginBottom: 8 }}>Healthcare</h3>
+              <p style={{ color: "rgba(226,232,240,.85)", margin: 0 }}>Claims intake, clinical data workflows, and compliance-ready operations.</p>
+            </article>
+            <article className="service-card accent-purple" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 20, color: "#e2e8f0", padding: "22px 20px" }}>
+              <h3 style={{ color: "#f8fafc", marginBottom: 8 }}>Finance</h3>
+              <p style={{ color: "rgba(226,232,240,.85)", margin: 0 }}>KYC, invoice verification, and auditable document processing.</p>
+            </article>
+            <article className="service-card accent-sunset" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 20, color: "#e2e8f0", padding: "22px 20px" }}>
+              <h3 style={{ color: "#f8fafc", marginBottom: 8 }}>Media &amp; Content</h3>
+              <p style={{ color: "rgba(226,232,240,.85)", margin: 0 }}>Localization, transcription, and content review for multilingual teams.</p>
+            </article>
+            <article className="service-card accent-cyan" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 20, color: "#e2e8f0", padding: "22px 20px" }}>
+              <h3 style={{ color: "#f8fafc", marginBottom: 8 }}>Public Sector</h3>
+              <p style={{ color: "rgba(226,232,240,.85)", margin: 0 }}>Structured workflows for citizen services, records, and operational support.</p>
+            </article>
+          </div>
         </div>
       </section>
 

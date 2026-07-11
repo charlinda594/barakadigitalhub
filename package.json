@@ -19,6 +19,7 @@
     "vite-plugin-sitemap": "^0.8.2"
   },
   "devDependencies": {
+    "@rolldown/binding-linux-x64-gnu": "^1.1.5",
     "@vitejs/plugin-react": "^6.0.2",
     "vite": "^8.0.14"
   }
