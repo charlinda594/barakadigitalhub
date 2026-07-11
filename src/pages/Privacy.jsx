@@ -141,6 +141,7 @@ function Privacy() {
     line-height: 1.08;
     letter-spacing: -0.5px;
     max-width: 760px;
+    color: var(--text-hi) !important;
   }
 
   .privacy-page .accent {
