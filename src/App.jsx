@@ -439,13 +439,42 @@ const FadeIn = ({ children, delay = 0, className = "" }) => {
 
 const ServicesPage = ({ goBack, navigate, isMobile }) => {
   const services = [
-    { icon: <Globe size={28} />, title: "Computer Vision Annotation", color: "#1d4ed8", accent: "#eff6ff", items: ["Bounding box annotation for object detection", "Semantic & instance segmentation", "Keypoint / pose estimation", "Image classification & tagging", "3D point cloud annotation", "Video object tracking"] },
-    { icon: <Brain size={28} />, title: "NLP & Text Processing", color: "#7c3aed", accent: "#f5f3ff", items: ["Named entity recognition (NER)", "Sentiment & intent labeling", "Text classification & categorization", "Question-answer pair generation", "Dialogue annotation", "Language model evaluation"] },
-    { icon: <Mic size={28} />, title: "Audio & Speech Processing", color: "#0891b2", accent: "#ecfeff", items: ["Verbatim & clean-read transcription", "Speaker diarization & identification", "Audio classification & tagging", "Phonetic & accent annotation", "Keyword spotting", "Quality assurance review"] },
-    { icon: <Cpu size={28} />, title: "LLM Training & RLHF", color: "#059669", accent: "#ecfdf5", items: ["Human preference ranking (RLHF)", "Instruction following evaluation", "Response quality assessment", "Factuality & hallucination review", "Red-teaming & safety evaluation", "Multilingual prompt refinement"] },
-    { icon: <CheckCircle2 size={28} />, title: "Transcription & QA", color: "#dc2626", accent: "#fef2f2", items: ["Medical & legal transcription", "Multi-pass QA review pipelines", "Timestamping & speaker tagging", "Proofreading & copy editing", "Subtitle & caption generation", "Verbatim vs. edited style options"] },
-    { icon: <Headphones size={28} />, title: "BPO & Virtual Assistance", color: "#d97706", accent: "#fffbeb", items: ["Back-office data processing", "Web research & data extraction", "Email & customer support handling", "Lead generation & list building", "CRM data entry & enrichment", "Document review & indexing"] },
-    { icon: <Camera size={28} />, title: "Live CCTV Monitoring", color: "#0f766e", accent: "#ecfeff", items: ["24/7 live video monitoring", "Incident review and alert triage", "Alarm escalation and case logging", "Remote reporting for security teams", "Response coordination and audit support"] },
+    {
+      icon: <Globe size={28} />,
+      title: "AI Data Services",
+      color: "#1d4ed8",
+      accent: "#eff6ff",
+      items: [
+        "Computer Vision Annotation – bounding boxes, segmentation, pose estimation, tracking",
+        "Language AI / NLP – NER, intent labeling, text classification, QA generation, document review",
+        "Audio & Speech Processing – transcription, diarization, audio tagging, captioning, transcription QA",
+        "Localization & Multilingual AI – dubbing, subtitle translation, multilingual dataset annotation, and adaptation review",
+      ],
+    },
+    {
+      icon: <Brain size={28} />,
+      title: "Human-in-the-Loop AI",
+      color: "#7c3aed",
+      accent: "#f5f3ff",
+      items: [
+        "LLM Training & RLHF – preference ranking, instruction evaluation, safety review, prompt refinement",
+        "Model Output Review – accuracy, safety, tone, policy compliance, benchmark dataset creation",
+        "Content Moderation – text, image, and video review, harm classification, policy enforcement",
+      ],
+    },
+    {
+      icon: <Users size={28} />,
+      title: "Data & Operations Services",
+      color: "#0f766e",
+      accent: "#ecfeff",
+      items: [
+        "Data Collection & Sourcing – crowdsourced capture, field campaigns, synthetic data generation, web/public dataset sourcing, licensing & consent management",
+        "Healthcare & Medical Claims Processing – clinical data annotation, claims intake, PHI-safe handling, regulatory-ready reporting",
+        "Finance — KYC & Invoice Verification – identity checks, invoice verification, secure finance processing, compliance support",
+        "Live CCTV Monitoring – 24/7 review, motion alerts, escalation workflows, reporting",
+        "BPO & Back-Office Services – data processing, research support, customer support, CRM operations",
+      ],
+    },
   ];
   useEffect(() => { window.scrollTo(0, 0); }, []);
   return (
