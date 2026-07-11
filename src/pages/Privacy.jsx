@@ -195,11 +195,15 @@ function Privacy() {
     align-items: center !important;
     gap: 10px !important;
     transition: all .22s ease !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    text-shadow: none !important;
   }
 
   body.privacy-page .btn-primary {
     background: linear-gradient(135deg, #0f4fad, #118ab2) !important;
-    color: white !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
     border: none !important;
     box-shadow: 0 18px 42px rgba(15,55,100,0.28) !important;
     cursor: pointer !important;
@@ -207,6 +211,8 @@ function Privacy() {
 
   body.privacy-page .btn-primary:hover {
     transform: translateY(-2px) !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
   }
 
   .privacy-page .hero-metrics {
