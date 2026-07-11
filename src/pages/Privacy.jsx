@@ -337,7 +337,7 @@ function Privacy() {
   .privacy-page .contact-card h2 {
     font-size: 1.05rem;
     font-weight: 700;
-    color: var(--text-hi);
+    color: var(--text-hi) !important;
   }
 
   .privacy-page .card p,
@@ -392,6 +392,7 @@ function Privacy() {
     letter-spacing: -0.5px;
     max-width: 680px;
     margin: 0 auto 18px;
+    color: var(--text-hi) !important;
   }
 
   .privacy-page .contact-card p {
