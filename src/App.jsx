@@ -439,42 +439,14 @@ const FadeIn = ({ children, delay = 0, className = "" }) => {
 
 const ServicesPage = ({ goBack, navigate, isMobile }) => {
   const services = [
-    {
-      icon: <Globe size={28} />,
-      title: "AI Data Services",
-      color: "#1d4ed8",
-      accent: "#eff6ff",
-      items: [
-        "Computer Vision Annotation – bounding boxes, segmentation, pose estimation, tracking",
-        "Language AI / NLP – NER, intent labeling, text classification, QA generation, document review",
-        "Audio & Speech Processing – transcription, diarization, audio tagging, captioning, transcription QA",
-        "Localization & Multilingual AI – dubbing, subtitle translation, multilingual dataset annotation, and adaptation review",
-      ],
-    },
-    {
-      icon: <Brain size={28} />,
-      title: "Human-in-the-Loop AI",
-      color: "#7c3aed",
-      accent: "#f5f3ff",
-      items: [
-        "LLM Training & RLHF – preference ranking, instruction evaluation, safety review, prompt refinement",
-        "Model Output Review – accuracy, safety, tone, policy compliance, benchmark dataset creation",
-        "Content Moderation – text, image, and video review, harm classification, policy enforcement",
-      ],
-    },
-    {
-      icon: <Users size={28} />,
-      title: "Data & Operations Services",
-      color: "#0f766e",
-      accent: "#ecfeff",
-      items: [
-        "Data Collection & Sourcing – crowdsourced capture, field campaigns, synthetic data generation, web/public dataset sourcing, licensing & consent management",
-        "Healthcare & Medical Claims Processing – clinical data annotation, claims intake, PHI-safe handling, regulatory-ready reporting",
-        "Finance — KYC & Invoice Verification – identity checks, invoice verification, secure finance processing, compliance support",
-        "Live CCTV Monitoring – 24/7 review, motion alerts, escalation workflows, reporting",
-        "BPO & Back-Office Services – data processing, research support, customer support, CRM operations",
-      ],
-    },
+    { icon: <Globe size={28} />, title: "AI Data Services", color: "#1d4ed8", accent: "#eff6ff", items: ["Computer Vision Annotation – bounding boxes, segmentation, pose estimation, tracking", "Language AI / NLP – NER, intent labeling, text classification, QA generation, document review", "Audio & Speech Processing – transcription, diarization, audio tagging, captioning, transcription QA"] },
+    { icon: <Brain size={28} />, title: "Human-in-the-Loop AI", color: "#7c3aed", accent: "#f5f3ff", items: ["LLM Training & RLHF – preference ranking, instruction evaluation, safety review, prompt refinement", "Model Output Review – accuracy, safety, tone, policy compliance, benchmark dataset creation", "Content Moderation – text, image, and video review, harm classification, policy enforcement"] },
+    { icon: <Mic size={28} />, title: "Localization & Multilingual AI", color: "#0891b2", accent: "#ecfeff", items: ["Video & audio dubbing – Swahili, Kikuyu, Dholuo, and more", "Subtitle translation & localization – culturally adapted captioning and timing review", "Multilingual dataset annotation & QA – language-aware labeling and reviewer checks", "Cultural & linguistic adaptation review – contextual consistency for market-specific content", "Low-resource language transcription – support for underserved language workflows", "Translation quality benchmarking – evaluation against consistency, tone, and accuracy targets"] },
+    { icon: <Shield size={28} />, title: "Healthcare & Medical Claims Processing", color: "#dc2626", accent: "#fef2f2", items: ["Clinical data annotation – ICD coding, structured extraction, clinical entity tagging", "Claims intake & adjudication – validation, eligibility checks, exception routing and resolution", "PHI-safe handling – role-based access, encryption, and audit trails", "Regulatory-ready reporting – secure retention and audit logs for payer and provider requirements"] },
+    { icon: <TrendingUp size={28} />, title: "Finance — KYC & Invoice Verification", color: "#059669", accent: "#ecfdf5", items: ["KYC & identity checks – ID parsing, document verification, PEP and sanctions screening", "Invoice verification – PO matching, line-item reconciliation, duplicate detection and exception handling", "Secure processing – encrypted handling of financial records and access controls", "Compliance & audit support – traceable logs and reporting for regulatory reviews"] },
+    { icon: <Users size={28} />, title: "Data Collection & Sourcing", color: "#d97706", accent: "#fffbeb", items: ["Crowdsourced image, audio & video capture – scalable collection for model readiness", "Field data collection campaigns – managed outreach and in-country execution", "Synthetic data generation – augmentation for training and robustness testing", "Survey & structured data collection – organized, high-quality data gathering", "Web & public dataset sourcing – collection aligned with project requirements", "Data licensing & consent management – compliance support for lawful data operations"] },
+    { icon: <Camera size={28} />, title: "Live CCTV Monitoring", color: "#0f766e", accent: "#ecfeff", items: ["24/7 live video monitoring", "Incident review and alert triage", "Alarm escalation and case logging", "Remote reporting for security teams", "Response coordination and audit support"] },
+    { icon: <Headphones size={28} />, title: "BPO & Back-Office Services", color: "#d97706", accent: "#fffbeb", items: ["Back-office data processing", "Web research & data extraction", "Email & customer support handling", "Lead generation & list building", "CRM data entry & enrichment", "Document review & indexing"] },
   ];
   useEffect(() => { window.scrollTo(0, 0); }, []);
   return (
