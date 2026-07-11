@@ -1518,7 +1518,7 @@ const BarakaDigitalHub = () => {
               <p style={{ color: "rgba(255,255,255,0.92)", maxWidth: 420, lineHeight: 1.6, marginBottom: 12, fontSize: '0.95rem' }}><strong>Baraka Digital Hub</strong> — Professional AI data and digital operations, delivered with measurable social impact.</p>
               <div style={{ color: 'rgba(255,255,255,0.75)', fontSize: '0.95rem' }}>
                 <div>projects@barakadigitalhub.com</div>
-                <div>+254 793 842 347</div>
+                <div>+254 769 258 118</div>
                 <div>Nairobi, Kenya</div>
               </div>
             </div>
