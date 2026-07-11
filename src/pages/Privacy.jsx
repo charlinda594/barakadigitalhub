@@ -316,17 +316,25 @@ function Privacy() {
     gap: 12px;
   }
 
-  .privacy-page .card h4 {
+  .privacy-page .card h4,
+  .privacy-page .section-title,
+  .privacy-page .metric-card strong,
+  .privacy-page .contact-card h2 {
     font-size: 1.05rem;
     font-weight: 700;
-    color: #f8fbff;
+    color: var(--text-hi);
   }
 
   .privacy-page .card p,
   .privacy-page .card li,
+  .privacy-page .card strong,
   .privacy-page .section-desc,
   .privacy-page .bullet-list li,
-  .privacy-page .policy-note {
+  .privacy-page .bullet-list li strong,
+  .privacy-page .hero-sub,
+  .privacy-page .metric-card span,
+  .privacy-page .policy-note,
+  .privacy-page .contact-card p {
     color: var(--text-mid);
   }
 
@@ -377,7 +385,9 @@ function Privacy() {
     font-size: 15.5px;
   }
 
-  .privacy-page .contact-card a {
+  .privacy-page .contact-card a,
+  .privacy-page .contact-card a:hover,
+  .privacy-page .contact-card a:visited {
     color: var(--cyan);
     text-decoration: none;
   }
