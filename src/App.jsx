@@ -439,15 +439,15 @@ const FadeIn = ({ children, delay = 0, className = "" }) => {
 
 const ServicesPage = ({ goBack, navigate, isMobile }) => {
   const services = [
-    { icon: <Globe size={28} />, title: "AI Data Services", color: "#1d4ed8", accent: "#eff6ff", items: ["Computer vision annotation", "NLP and document labeling", "Speech transcription and QA"] },
-    { icon: <Brain size={28} />, title: "Human-in-the-Loop AI", color: "#7c3aed", accent: "#f5f3ff", items: ["LLM preference tuning and evaluation", "Output review for quality and safety", "Policy-compliant moderation workflows"] },
-    { icon: <Mic size={28} />, title: "Localization & Multilingual AI", color: "#0891b2", accent: "#ecfeff", items: ["Dubbing and subtitle localization", "Multilingual dataset QA", "Low-resource language transcription"] },
-    { icon: <Shield size={28} />, title: "Healthcare & Medical Claims Processing", color: "#dc2626", accent: "#fef2f2", items: ["Clinical coding and extraction", "Claims intake and exception handling", "PHI-safe processing workflows"] },
-    { icon: <TrendingUp size={28} />, title: "Finance — KYC & Invoice Verification", color: "#059669", accent: "#ecfdf5", items: ["KYC and document checks", "Invoice reconciliation", "Secure financial record processing"] },
-    { icon: <CheckCircle2 size={28} />, title: "Document Processing & Records Management", color: "#8b5cf6", accent: "#f5f3ff", items: ["Document intake and indexing", "Records updates and archival support", "High-volume workflow routing"] },
-    { icon: <Camera size={28} />, title: "Live CCTV Monitoring", color: "#0f766e", accent: "#ecfeff", items: ["24/7 surveillance oversight", "Incident triage and escalation", "Security reporting and audit support"] },
-    { icon: <Users size={28} />, title: "Data Collection & Sourcing", color: "#d97706", accent: "#fffbeb", items: ["Field and crowdsourced capture", "Survey and synthetic data collection", "Consent-aware sourcing and licensing"] },
-    { icon: <Headphones size={28} />, title: "BPO & Back-Office Services", color: "#d97706", accent: "#fffbeb", items: ["Data entry and processing", "Web research and document review", "Email support and CRM handling"] },
+    { icon: <Globe size={28} />, title: "AI Data Services", summary: "Annotation, labeling, and speech QA for production AI systems", color: "#1d4ed8", accent: "#eff6ff", items: ["Computer vision annotation", "NLP and document labeling", "Speech transcription and QA"] },
+    { icon: <Brain size={28} />, title: "Human-in-the-Loop AI", summary: "Human review pipelines that improve model quality and trust", color: "#7c3aed", accent: "#f5f3ff", items: ["LLM preference tuning and evaluation", "Output review for quality and safety", "Policy-compliant moderation workflows"] },
+    { icon: <Mic size={28} />, title: "Localization & Multilingual AI", summary: "Language adaptation for global audiences and regional content", color: "#0891b2", accent: "#ecfeff", items: ["Dubbing and subtitle localization", "Multilingual dataset QA", "Low-resource language transcription"] },
+    { icon: <Shield size={28} />, title: "Healthcare & Medical Claims Processing", summary: "Secure clinical workflows for claims, coding, and data handling", color: "#dc2626", accent: "#fef2f2", items: ["Clinical coding and extraction", "Claims intake and exception handling", "PHI-safe processing workflows"] },
+    { icon: <TrendingUp size={28} />, title: "Finance — KYC & Invoice Verification", summary: "Compliant document processing for onboarding and finance ops", color: "#059669", accent: "#ecfdf5", items: ["KYC and document checks", "Invoice reconciliation", "Secure financial record processing"] },
+    { icon: <CheckCircle2 size={28} />, title: "Document Processing & Records Management", summary: "Structured intake, indexing, verification, and archive support", color: "#8b5cf6", accent: "#f5f3ff", items: ["Document intake and indexing", "Records updates and archival support", "High-volume workflow routing"] },
+    { icon: <Camera size={28} />, title: "Live CCTV Monitoring", summary: "Continuous oversight with rapid review, escalation, and reporting", color: "#0f766e", accent: "#ecfeff", items: ["24/7 surveillance oversight", "Incident triage and escalation", "Security reporting and audit support"] },
+    { icon: <Users size={28} />, title: "Data Collection & Sourcing", summary: "Reliable field and digital acquisition for model readiness", color: "#d97706", accent: "#fffbeb", items: ["Field and crowdsourced capture", "Survey and synthetic data collection", "Consent-aware sourcing and licensing"] },
+    { icon: <Headphones size={28} />, title: "BPO & Back-Office Services", summary: "Operational support for data entry, research, and customer handling", color: "#d97706", accent: "#fffbeb", items: ["Data entry and processing", "Web research and document review", "Email support and CRM handling"] },
   ];
   useEffect(() => { window.scrollTo(0, 0); }, []);
   return (
@@ -471,19 +471,23 @@ const ServicesPage = ({ goBack, navigate, isMobile }) => {
             <p style={{ color: "#d4e3ff", fontSize: "1.05rem", maxWidth: 560, margin: "0 auto", lineHeight: 1.75 }}>Every service is backed by dedicated QA trained contractors, structured delivery pipelines, and a trained workforce ready to scale.</p>
           </div>
         </FadeIn>
-        <div style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(auto-fill, minmax(320px, 1fr))", gridAutoRows: "1fr", gap: 20, alignItems: "stretch" }}>
+        <div style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(auto-fill, minmax(300px, 1fr))", gridAutoRows: "1fr", gap: 20, alignItems: "stretch" }}>
           {services.map((s, i) => (
             <FadeIn key={i} delay={i * 0.06}>
-              <div style={{ height: "100%", display: "flex", flexDirection: "column", background: "rgba(6,18,44,0.88)", border: "1px solid rgba(255,255,255,0.08)", borderRadius: 20, overflow: "hidden", boxShadow: "0 24px 60px rgba(0,0,0,0.25)", minHeight: 340 }}>
-                <div style={{ background: s.color === "#0891b2" ? "rgba(2,75,124,0.95)" : s.color === "#059669" ? "rgba(4,88,70,0.95)" : s.color === "#dc2626" ? "rgba(136,19,55,0.95)" : s.color === "#d97706" ? "rgba(111,66,22,0.95)" : "rgba(29,78,216,0.95)", padding: "24px 28px", borderBottom: "1px solid rgba(255,255,255,0.06)", display: "flex", alignItems: "center", gap: 14 }}>
-                  <div style={{ width: 52, height: 52, borderRadius: 14, background: s.color, display: "flex", alignItems: "center", justifyContent: "center", color: "white", flexShrink: 0 }}>{s.icon}</div>
-                  <h2 className="font-display" style={{ fontSize: "1.1rem", fontWeight: 800, color: "#f8fbff", lineHeight: 1.3 }}>{s.title}</h2>
+              <div style={{ height: "100%", display: "flex", flexDirection: "column", background: "linear-gradient(180deg, rgba(6,18,44,0.94), rgba(5,13,29,0.98))", border: "1px solid rgba(148,163,184,0.15)", borderRadius: 22, overflow: "hidden", boxShadow: "0 18px 48px rgba(2,6,23,0.34)", minHeight: 330 }}>
+                <div style={{ background: s.color === "#0891b2" ? "rgba(2,75,124,0.95)" : s.color === "#059669" ? "rgba(4,88,70,0.95)" : s.color === "#dc2626" ? "rgba(136,19,55,0.95)" : s.color === "#d97706" ? "rgba(111,66,22,0.95)" : "rgba(29,78,216,0.95)", padding: "22px 24px", borderBottom: "1px solid rgba(255,255,255,0.06)", display: "flex", alignItems: "center", gap: 14 }}>
+                  <div style={{ width: 50, height: 50, borderRadius: 14, background: s.color, display: "flex", alignItems: "center", justifyContent: "center", color: "white", flexShrink: 0, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.28)" }}>{s.icon}</div>
+                  <div>
+                    <div style={{ fontSize: "0.7rem", fontWeight: 700, color: "rgba(255,255,255,0.74)", letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: 4 }}>Capability</div>
+                    <h2 className="font-display" style={{ fontSize: "1.05rem", fontWeight: 800, color: "#f8fbff", lineHeight: 1.3, margin: 0 }}>{s.title}</h2>
+                  </div>
                 </div>
-                <div style={{ padding: "20px 28px", display: "flex", flexDirection: "column", gap: 12, height: "100%" }}>
+                <div style={{ padding: "18px 24px 22px", display: "flex", flexDirection: "column", gap: 12, height: "100%" }}>
+                  <p style={{ margin: 0, fontSize: "0.8rem", color: "#93c5fd", lineHeight: 1.55, letterSpacing: "0.01em" }}>{s.summary}</p>
                   {s.items.map((item, j) => (
                     <div key={j} style={{ display: "flex", alignItems: "flex-start", gap: 10 }}>
                       <div style={{ width: 6, height: 6, borderRadius: "50%", background: s.color, flexShrink: 0, marginTop: 6 }} />
-                      <span style={{ fontSize: "0.87rem", color: "#cbd5e1", lineHeight: 1.6 }}>{item}</span>
+                      <span style={{ fontSize: "0.86rem", color: "#d8e3f3", lineHeight: 1.55 }}>{item}</span>
                     </div>
                   ))}
                 </div>
