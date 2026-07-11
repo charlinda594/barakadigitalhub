@@ -395,16 +395,17 @@ function Privacy() {
   }
 
   .privacy-page .contact-card p {
-    color: var(--text-mid);
+    color: var(--text-hi) !important;
     max-width: 540px;
     margin: 0 auto 36px;
     font-size: 15.5px;
+    opacity: 1 !important;
   }
 
   .privacy-page .contact-card a,
   .privacy-page .contact-card a:hover,
   .privacy-page .contact-card a:visited {
-    color: var(--cyan);
+    color: var(--cyan) !important;
     text-decoration: none;
   }
 
