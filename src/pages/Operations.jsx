@@ -159,8 +159,8 @@ function Operations() {
             <div className="pillars">
               <div className="pillar">
                 <div className="p-stat">Trained</div>
-                <div className="p-label">Certified workforce</div>
-                <div className="p-title">Certified Workforce</div>
+                <div className="p-label">Certified Trained Associates</div>
+                <div className="p-title">Certified Trained Associates</div>
                 <div className="p-desc">
                   Certified teams work across CV, NLP, audio, transcription, and BPO. Each completes role-specific certification before live project access. Teams scale up or down to match client requirements.
                 </div>
@@ -255,7 +255,7 @@ function Operations() {
             <div className="tb-label">infrastructure → delivery</div>
             <div className="tb-text">These six pillars run through every stage of the delivery process below.</div>
           </div>
-          <div className="tb-right">PM · Team Lead · Certified workforce · Independent QA</div>
+          <div className="tb-right">PM · Team Lead · Certified Trained Associates · Independent QA</div>
         </div>
 
         <div className="sec">

@@ -881,7 +881,7 @@ function About({ navigate }) {
             <span className="hero-badge">Global Delivery</span>
           </div>
           <div className="hero-metrics">
-            <div className="metric-card"><strong>Certified</strong><span>Certified workforce supporting digital operations, QA, and AI data workflows.</span></div>
+            <div className="metric-card"><strong>Certified</strong><span>Certified trained associates supporting digital operations, QA, and AI data workflows.</span></div>
             <div className="metric-card"><strong>4x</strong><span>Faster onboarding through documented SOPs, structured systems, and quality oversight.</span></div>
             <div className="metric-card"><strong>24/7</strong><span>Delivery support designed for global clients that need reliable, consistent execution.</span></div>
           </div>
@@ -937,7 +937,7 @@ function About({ navigate }) {
               <div className="identity-card-grid">
                 <div className="identity-card">
                   <div className="identity-label">Vision</div>
-                  <h3>Lead Africa’s next wave of impact-driven digital workforce services.</h3>
+                  <h3>Lead Africa’s next wave of impact-driven digital services delivered by trained associates.</h3>
                   <p>We connect global businesses with world-class AI data and digital services while creating sustainable employment opportunities for underserved youth.</p>
                 </div>
                 <div className="identity-card">
@@ -948,7 +948,7 @@ function About({ navigate }) {
                 <div className="identity-card">
                   <div className="identity-label">Sustainable Impact Model</div>
                   <h3>Revenue-driven delivery that fuels growth and social value.</h3>
-                  <p>Income from AI data services and digital operations supports business expansion, workforce development, and the long-term mission of Baraka Children’s Home.</p>
+                  <p>Income from AI data services and digital operations supports business expansion, trained associates development, and the long-term mission of Baraka Children’s Home.</p>
                 </div>
                 <div className="identity-card">
                   <div className="identity-label">Youth Employment</div>

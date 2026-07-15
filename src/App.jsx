@@ -10,6 +10,7 @@ import AfricanLanguagesPage from "./pages/AfricanLanguages";
 import BlogsPage from "./pages/Blogs";
 import ImpactRoutePage from "./pages/Impact";
 import OperationsPage from "./pages/Operations";
+import { PHONE_DISPLAY, PHONE_TEL } from "./config/site";
 
 
 const ArrowRight = ({size=16}) => (<svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>);
@@ -396,31 +397,38 @@ const NAV_LOGO = [
 const Counter = ({ target, suffix = "", duration = 2000 }) => {
   const [count, setCount] = useState(0);
   const [ref, inView] = useInView(0.5);
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => { setMounted(true); }, []);
+
   useEffect(() => {
+    if (!mounted) return;
     if (!inView) return;
-    const num = parseFloat(target);
-    const isFloat = target.includes(".");
+    const parsed = parseFloat(String(target).replace(/[+,]/g, "")) || 0;
+    const isFloat = String(target).includes(".");
     const steps = 60;
     let step = 0;
     const timer = setInterval(() => {
       step++;
       const eased = 1 - Math.pow(1 - step / steps, 3);
-      const val = num * eased;
+      const val = parsed * eased;
       setCount(isFloat ? val.toFixed(1) : Math.floor(val));
       if (step >= steps) clearInterval(timer);
-    }, duration / steps);
+    }, Math.max(10, duration / steps));
     return () => clearInterval(timer);
-  }, [inView, target, duration]);
+  }, [inView, target, duration, mounted]);
+
+  // During SSR (or before client hydration) show the intended target string
+  if (!mounted) {
+    return (
+      <span ref={ref} style={{ display: "inline-block", maxWidth: "100%" }}>
+        {target}{suffix}
+      </span>
+    );
+  }
+
   return (
-    <span
-      ref={ref}
-      style={{
-        display: "inline-block",
-        maxWidth: "100%",
-        wordBreak: "break-word",
-        overflowWrap: "break-word",
-      }}
-    >
+    <span ref={ref} style={{ display: "inline-block", maxWidth: "100%" }}>
       {count}{suffix}
     </span>
   );
@@ -437,18 +445,9 @@ const FadeIn = ({ children, delay = 0, className = "" }) => {
   );
 };
 
+import SERVICES from "./data/services";
 const ServicesPage = ({ goBack, navigate, isMobile }) => {
-  const services = [
-    { icon: <Globe size={28} />, title: "AI Data Services", summary: "Annotation, labeling, and speech QA for production AI systems", color: "#1d4ed8", accent: "#eff6ff", items: ["Computer vision annotation", "NLP and document labeling", "Speech transcription and QA"] },
-    { icon: <Brain size={28} />, title: "Human-in-the-Loop AI", summary: "Human review pipelines that improve model quality and trust", color: "#7c3aed", accent: "#f5f3ff", items: ["LLM preference tuning and evaluation", "Output review for quality and safety", "Policy-compliant moderation workflows"] },
-    { icon: <Mic size={28} />, title: "Localization & Multilingual AI", summary: "Language adaptation for global audiences and regional content", color: "#0891b2", accent: "#ecfeff", items: ["Dubbing and subtitle localization", "Multilingual dataset QA", "Low-resource language transcription"] },
-    { icon: <Shield size={28} />, title: "Healthcare & Medical Claims Processing", summary: "Secure clinical workflows for claims, coding, and data handling", color: "#dc2626", accent: "#fef2f2", items: ["Clinical coding and extraction", "Claims intake and exception handling", "PHI-safe processing workflows"] },
-    { icon: <TrendingUp size={28} />, title: "Finance — KYC & Invoice Verification", summary: "Compliant document processing for onboarding and finance ops", color: "#059669", accent: "#ecfdf5", items: ["KYC and document checks", "Invoice reconciliation", "Secure financial record processing"] },
-    { icon: <CheckCircle2 size={28} />, title: "Document Processing & Records Management", summary: "Structured intake, indexing, verification, and archive support", color: "#8b5cf6", accent: "#f5f3ff", items: ["Document intake and indexing", "Records updates and archival support", "High-volume workflow routing"] },
-    { icon: <Camera size={28} />, title: "Live CCTV Monitoring", summary: "Continuous oversight with rapid review, escalation, and reporting", color: "#0f766e", accent: "#ecfeff", items: ["24/7 surveillance oversight", "Incident triage and escalation", "Security reporting and audit support"] },
-    { icon: <Users size={28} />, title: "Data Collection & Sourcing", summary: "Reliable field and digital acquisition for model readiness", color: "#d97706", accent: "#fffbeb", items: ["Field and crowdsourced capture", "Survey and synthetic data collection", "Consent-aware sourcing and licensing"] },
-    { icon: <Headphones size={28} />, title: "BPO & Back-Office Services", summary: "Operational support for data entry, research, and customer handling", color: "#d97706", accent: "#fffbeb", items: ["Data entry and processing", "Web research and document review", "Email support and CRM handling"] },
-  ];
+  const services = SERVICES;
   useEffect(() => { window.scrollTo(0, 0); }, []);
   return (
     <div style={{ minHeight: "100vh", position: "relative", overflow: "hidden", background: "radial-gradient(circle at 14% 12%, rgba(56,189,248,0.22), transparent 24%), radial-gradient(circle at 84% 10%, rgba(16,185,129,0.14), transparent 22%), linear-gradient(180deg, #020617 0%, #07111f 40%, #020a1a 100%)", paddingTop: 48, color: "#f8fbff" }}>
@@ -468,7 +467,7 @@ const ServicesPage = ({ goBack, navigate, isMobile }) => {
               <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "#7dd3fc", letterSpacing: "0.07em", textTransform: "uppercase" }}>Full Service Catalog</span>
             </div>
             <h1 className="font-display" style={{ fontSize: "2.4rem", fontWeight: 800, background: "linear-gradient(135deg,#ffffff 0%, #d6f5ff 45%, #7dd3fc 100%)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", color: "transparent", letterSpacing: "-0.03em", marginBottom: 14 }}>Our AI Services in Detail</h1>
-            <p style={{ color: "#d4e3ff", fontSize: "1.05rem", maxWidth: 560, margin: "0 auto", lineHeight: 1.75 }}>Every service is backed by dedicated QA trained contractors, structured delivery pipelines, and a trained workforce ready to scale.</p>
+            <p style={{ color: "#d4e3ff", fontSize: "1.05rem", maxWidth: 560, margin: "0 auto", lineHeight: 1.75 }}>Every service is backed by dedicated QA trained contractors, structured delivery pipelines, and trained associates ready to scale.</p>
           </div>
         </FadeIn>
         <div style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(auto-fill, minmax(300px, 1fr))", gridAutoRows: "1fr", gap: 20, alignItems: "stretch" }}>
@@ -552,121 +551,7 @@ const CareersPage = ({ goBack, setPage, navigate, isMobile }) => {
 };
 
 
-const ImpactPage = ({ goBack, isMobile }) => {
-  useEffect(() => { window.scrollTo(0, 0); }, []);
-  return (
-    <div style={{ minHeight: "100vh", background: "linear-gradient(160deg,#f8fbff 0%,#eef9ff 50%,#f0fdf4 100%)", paddingTop: 48 }}>
-      <PageHelmet title="Social Impact | Baraka Digital Hub" description="How Baraka Digital Hub creates sustainable employment for Nairobi youth while delivering world-class AI data services." />
-      <div style={{ maxWidth: 980, margin: "0 auto", padding: "48px 24px" }}>
-        <button onClick={goBack} style={{ display: "flex", alignItems: "center", gap: 8, background: "none", border: "none", cursor: "pointer", color: "#1d4ed8", fontWeight: 600, fontSize: "0.9rem", marginBottom: 32, fontFamily: "inherit" }}>
-          <ChevronLeft size={18} /> Back to Home
-        </button>
-
-        <FadeIn>
-          <div style={{ marginBottom: 40, padding: "36px 28px", borderRadius: 24, background: "white", boxShadow: "0 24px 80px rgba(15,23,42,0.08)", border: "1px solid #e2e8f0" }}>
-            <div style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "8px 18px", borderRadius: 100, background: "rgba(29,78,216,0.04)", border: "1px solid rgba(29,78,216,0.08)", marginBottom: 20 }}>
-              <span style={{ fontSize: "0.75rem", fontWeight: 700, color: "#0f9d68", letterSpacing: "0.08em", textTransform: "uppercase", display: "inline-block", transform: "translateY(-3px)", textShadow: "0 8px 24px rgba(15,157,104,0.06)" }}>Social Impact</span>
-            </div>
-            <h1 className="font-display" style={{ fontSize: "2.4rem", fontWeight: 900, color: "#ffffff", letterSpacing: "-0.03em", marginBottom: 18 }}>Baraka Digital Hub</h1>
-            <p style={{ color: "#ffffff", fontSize: "1.08rem", lineHeight: 1.85, maxWidth: 760, marginBottom: 20 }}><strong>From Charity to Dignity. From Dependency to Opportunity.</strong></p>
-            <p style={{ color: "#64748b", fontSize: "0.97rem", lineHeight: 1.85, maxWidth: 760 }}>We convert commercial digital work into a consistent support system for youth and Baraka Children’s Home. Every project is designed to create measurable social impact, reliable revenue, and a pathway to lasting independence.</p>
-          </div>
-        </FadeIn>
-
-        <FadeIn delay={0.05}>
-          <div className="impact-grid" style={{ gap: 18, marginBottom: 40 }}>
-            {[
-              { label: "of youth in informal settlements are unemployed", value: "67%" },
-              { label: "of young people lack formal employment", value: "One in three" },
-              { label: "of Baraka children are pursuing sustainable careers", value: "<5%" },
-            ].map((item, index) => (
-              <div key={index} className="impact-card" style={{ padding: "26px 24px", border: "1px solid #e2e8f0", boxShadow: "0 12px 30px rgba(15,23,42,0.06)" }}>
-                <div style={{ color: "#1d4ed8", fontSize: "2rem", fontWeight: 800, fontFamily: "Syne, 'Inter', sans-serif", marginBottom: 10 }}>{item.value}</div>
-                <p style={{ color: "#ffffff", fontSize: "0.94rem", lineHeight: 1.7 }}>{item.label}</p>
-              </div>
-            ))}
-          </div>
-        </FadeIn>
-
-        <FadeIn delay={0.1}>
-          <div style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "1fr 1fr", gap: 24, marginBottom: 40 }}>
-            <div style={{ background: "white", borderRadius: 24, padding: "32px", border: "1px solid #e2e8f0", boxShadow: "0 18px 48px rgba(15,23,42,0.06)" }}>
-              <h2 className="section-h2" style={{ marginBottom: 18 }}>Our Origin: Why We Exist</h2>
-              <p style={{ color: "#ffffff", fontSize: "1rem", lineHeight: 1.8, marginBottom: 16 }}>Baraka Digital Hub was born out of <strong>Baraka Children’s Home</strong>.</p>
-              <p style={{ color: "#64748b", fontSize: "0.97rem", lineHeight: 1.8, marginBottom: 16 }}>For nearly two decades, the Children’s Home has been a place of refuge, care, and hope for vulnerable children in Kayole, Nairobi. It provided what every child deserves: safety, food, education, and love.</p>
-              <p style={{ color: "#64748b", fontSize: "0.97rem", lineHeight: 1.8 }}>But as those children grew, a difficult reality became clear. Many faced an uncertain transition into adulthood, where access to opportunity, employment, and sustainable livelihoods was limited.</p>
-              <p style={{ color: "#ffffff", fontWeight: 700, lineHeight: 1.8, marginTop: 18 }}><strong>Baraka Digital Hub was created to close that gap. It is the bridge between care and independence.</strong></p>
-            </div>
-            <div style={{ background: "#eff6ff", borderRadius: 24, padding: "32px", border: "1px solid #dbeafe" }}>
-              <h2 className="section-h2" style={{ marginBottom: 18 }}>The Problem We Address</h2>
-              <p style={{ color: "#ffffff", fontSize: "0.97rem", lineHeight: 1.8, marginBottom: 16 }}>Traditional charity systems face structural limits that leave young people without a real pathway to economic independence.</p>
-              <ul style={{ color: "#ffffff", fontSize: "0.97rem", lineHeight: 1.8, paddingLeft: 20, marginBottom: 16 }}>
-                <li>Donations are unpredictable</li>
-                <li>Youth age out of care without market-ready skills</li>
-                <li>There is no clear pathway from protection to employment</li>
-              </ul>
-              <p style={{ color: "#ffffff", fontWeight: 700, lineHeight: 1.8 }}><strong>Baraka Digital Hub exists to change this outcome.</strong></p>
-            </div>
-          </div>
-        </FadeIn>
-
-        <FadeIn delay={0.15}>
-          <div style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "1fr 1fr", gap: 24, marginBottom: 40 }}>
-            <div style={{ background: "white", borderRadius: 24, padding: "32px", border: "1px solid #e2e8f0", boxShadow: "0 18px 48px rgba(15,23,42,0.06)" }}>
-              <h2 className="section-h2" style={{ marginBottom: 18 }}>Our Dual Impact Model</h2>
-              <div style={{ display: "grid", gap: 16 }}>
-                {[{ title: "Impact 1", text: "Youth gain access to real digital work, earning fair income and building professional experience." }, { title: "Impact 2", text: "Baraka Children’s Home receives consistent support for education, food, and care." }].map((item, index) => (
-                  <div key={index} style={{ background: "#f8fafc", borderRadius: 20, padding: "22px", border: "1px solid #e2e8f0" }}>
-                    <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#ffffff", marginBottom: 10 }}>{item.title}</h3>
-                    <p style={{ color: "#ffffff", lineHeight: 1.8 }}>{item.text}</p>
-                  </div>
-                ))}
-              </div>
-              <p style={{ color: "#ffffff", fontWeight: 700, lineHeight: 1.8, marginTop: 20 }}>Your invoice is also a school fees receipt.</p>
-            </div>
-            <div style={{ background: "#f8fafc", borderRadius: 24, padding: "32px", border: "1px solid #e2e8f0" }}>
-              <h2 className="section-h2" style={{ marginBottom: 18 }}>How Every Dollar Is Used</h2>
-              {[
-                { title: "70–80%", text: "Goes to youth earnings so they can build independence and dignity." },
-                { title: "10–15%", text: "Supports operations including internet, training, quality assurance, and infrastructure." },
-                { title: "5–10%", text: "Supports Baraka Children’s Home including school fees, meals, and essential care." },
-              ].map((item, index) => (
-                <div key={index} style={{ background: "white", borderRadius: 20, padding: "20px 22px", border: "1px solid #e2e8f0", marginBottom: index < 2 ? 16 : 0 }}>
-                  <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#ffffff", marginBottom: 10 }}>{item.title}</h3>
-                  <p style={{ color: "#ffffff", lineHeight: 1.8 }}>{item.text}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </FadeIn>
-
-        <FadeIn delay={0.2}>
-          <div style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "1fr 1fr", gap: 24, marginBottom: 40 }}>
-            <div style={{ background: "white", borderRadius: 24, padding: "32px", border: "1px solid #e2e8f0", boxShadow: "0 18px 48px rgba(15,23,42,0.06)" }}>
-              <h2 className="section-h2" style={{ marginBottom: 18 }}>Who We Serve</h2>
-              <p style={{ color: "#ffffff", fontSize: "0.97rem", lineHeight: 1.8, marginBottom: 16 }}>From the Children’s Home: young people who grew up in care and are now transitioning into independence through skills and digital work.</p>
-              <p style={{ color: "#ffffff", fontSize: "0.97rem", lineHeight: 1.8 }}>From the wider community: out-of-school youth, orphans, and young women from marginalized backgrounds.</p>
-              <p style={{ color: "#ffffff", fontWeight: 700, lineHeight: 1.8, marginTop: 18 }}>We do not define people by where they come from. We define them by what they are ready to build.</p>
-            </div>
-            <div style={{ background: "#eff6ff", borderRadius: 24, padding: "32px", border: "1px solid #dbeafe" }}>
-              <h2 className="section-h2" style={{ marginBottom: 18 }}>The Ripple Effect</h2>
-              <ul style={{ color: "#ffffff", fontSize: "0.97rem", lineHeight: 1.8, paddingLeft: 20, marginBottom: 16 }}>
-                <li>Client work generates income for youth.</li>
-                <li>Youth support their families and gain independence.</li>
-                <li>Operations sustain training and quality systems.</li>
-                <li>The Children’s Home receives continuous support for education and care.</li>
-              </ul>
-              <p style={{ color: "#64748b", lineHeight: 1.8, marginBottom: 18 }}>As young people grow, they return as mentors and trainers, strengthening the next generation.</p>
-              <p style={{ color: "#ffffff", fontWeight: 700, lineHeight: 1.8 }}>This is not charity. This is structured economic inclusion.</p>
-            </div>
-          </div>
-        </FadeIn>
-
-        {/* Leadership contact section removed per site update */}
-      </div>
-    </div>
-  );
-};
+/* Removed unused inline ImpactPage to avoid routing duplication with src/pages/Impact.jsx */
 
 
 // Floating start pilot button (visible when not on pilot page)
@@ -1140,7 +1025,7 @@ const BarakaDigitalHub = () => {
               <button type="button" onClick={() => navigate("services")} className="btn-secondary-alt" style={{ padding:"16px 38px", fontSize:"1rem" }}>Explore Services</button>
             </div>
             <div className="hero-metrics" style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(4,minmax(150px,1fr))", gap:24, marginTop:38, justifyItems:"center", width:"100%", maxWidth: 920, marginLeft: isMobile ? 0 : "auto", marginRight: isMobile ? 0 : "auto" }}>
-              {[{v:"Certified", l:"Workforce"},{v:"100%", l:"QA coverage"},{v:"90%+", l:"Accuracy target"},{v:"40–70%", l:"Cost vs US/EU"}].map((s,i)=>(
+              {[{v:"Certified", l:"Trained Associates"},{v:"100%", l:"QA coverage"},{v:"90%+", l:"Accuracy target"},{v:"40–70%", l:"Cost vs US/EU"}].map((s,i)=>(
                 <div key={i} className="metric-card" style={{ background:"rgba(255,255,255,.08)", border:"1px solid rgba(255,255,255,.12)", borderRadius:18, padding:"22px 24px", backdropFilter:"blur(18px)", boxShadow:"0 24px 72px rgba(0,0,0,.14)", display:"flex", flexDirection:"column", justifyContent:"space-between", minHeight: isMobile ? 138 : 150 }}>
                   <div className="metric-value" style={{ fontSize:isMobile?"1.65rem":"1.85rem", fontWeight:900, color:"#eff6ff", lineHeight:1.05 }}>{s.v}</div>
                   <div className="metric-label" style={{ fontSize:isMobile?"0.9rem":"0.95rem", color:"#cbd5e1", marginTop:10, fontWeight:600, lineHeight:1.5 }}>{s.l}</div>
@@ -1334,7 +1219,7 @@ const BarakaDigitalHub = () => {
                   {[
                     { title: "Secure data mesh", detail: "Encrypted ingestion, lineage, and role-based access for every dataset." },
                     { title: "Automated QA gate", detail: "Deterministic checks & observability before every release." },
-                    { title: "Elastic execution", detail: "On-demand compute and workforce orchestration for fluctuating production loads." },
+                    { title: "Elastic execution", detail: "On-demand compute and trained associates orchestration for fluctuating production loads." },
                   ].map((item, idx) => (
                     <div key={idx} style={{ background: "rgba(10, 20, 41, 0.88)", border: "1px solid rgba(96, 165, 250, 0.28)", backdropFilter: "blur(12px)", borderRadius: 22, padding: isMobile ? "22px 18px" : "28px 24px", minHeight: 170, display: "flex", flexDirection: "column", justifyContent: "space-between", boxShadow: "0 24px 64px rgba(10, 20, 41, .18)" }}>
                       <div>
@@ -1384,7 +1269,7 @@ const BarakaDigitalHub = () => {
                           { icon: "▶", label: "Task", value: "Bounding Box Annotation", color: "#06b6d4" },
                           { icon: "▶", label: "Dataset", value: "25,000 Images", color: "#22c55e" },
                           { icon: "▶", label: "SLA", value: "48 Hours*", color: "#22c55e" },
-                          { icon: "▶", label: "Workforce", value: "Certified workforce", color: "#a855f7" },
+                          { icon: "▶", label: "Trained Associates", value: "Certified trained associates", color: "#a855f7" },
                           { icon: "▶", label: "QA Capacity", value: "15 Validators", color: "#a855f7" },
                           { icon: "▶", label: "Throughput", value: "1,920+ GPU Hours", color: "#f59e0b" },
                           { icon: "▶", label: "Assurance", value: "100% Multi-Pass QA", color: "#f59e0b" },
@@ -1416,7 +1301,7 @@ const BarakaDigitalHub = () => {
                         <div style={{ display: isMobile ? "block" : "grid", gridTemplateColumns: isMobile ? undefined : "1fr 1fr", gap: 24 }}>
                           {[
                             { step: "Input", desc: "Requirements Analysis & Data Ingestion", icon: "→" },
-                            { step: "Learn", desc: "Workforce Calibration & Model Training", icon: "→" },
+                            { step: "Learn", desc: "Trained Associates Calibration & Model Training", icon: "→" },
                             { step: "Execute", desc: "Parallel Processing & Intelligent Routing", icon: "→" },
                             { step: "Output", desc: "Quality Validation & Format Delivery", icon: "✓" }
                           ].map((phase, i) => {
@@ -1518,7 +1403,7 @@ const BarakaDigitalHub = () => {
               <p style={{ color: "rgba(255,255,255,0.92)", maxWidth: 420, lineHeight: 1.6, marginBottom: 12, fontSize: '0.95rem' }}><strong>Baraka Digital Hub</strong> — Professional AI data and digital operations, delivered with measurable social impact.</p>
               <div style={{ color: 'rgba(255,255,255,0.75)', fontSize: '0.95rem' }}>
                 <div>projects@barakadigitalhub.com</div>
-                <div>+254 769 258 118</div>
+                <div><a href={`tel:${PHONE_TEL}`} style={{ color: 'rgba(255,255,255,0.85)', textDecoration: 'none' }}>{PHONE_DISPLAY}</a></div>
                 <div>Nairobi, Kenya</div>
               </div>
             </div>

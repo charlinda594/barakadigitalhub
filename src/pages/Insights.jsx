@@ -297,7 +297,7 @@ export default function InsightsPage({ goBack }) {
 
           <h2>Our Specialized AI Services</h2>
 
-          <p>Our workforce does not just label data; we act as an extension of your machine learning engineering team — delivering end-to-end data and model operations across five core areas.</p>
+          <p>Our trained associates do not just label data; we act as an extension of your machine learning engineering team — delivering end-to-end data and model operations across five core areas.</p>
 
           <div className="service-item">
             <div className="service-num">Service 01</div>
@@ -357,11 +357,11 @@ export default function InsightsPage({ goBack }) {
 
           <p>Our delivery center is strategically located in Nairobi, Kenya — a premier global hub for machine learning and digital services. BDH operates as a managed, full-time delivery node staffed by highly skilled data professionals recruited from the top tier of local digital talent, drawing from pre-vetted annotators and certified specialists with years of experience training models for Fortune 50 enterprises and global technology giants.</p>
 
-          <p>This pre-trained, technically fluent workforce allows BDH to skip lengthy ramp-up periods. Whether you need expert SFT, RLHF, or complex multi-agent evaluations, our teams are ready to deliver highly accurate outputs from day one.</p>
+          <p>This pre-trained, technically fluent group of trained associates allows BDH to skip lengthy ramp-up periods. Whether you need expert SFT, RLHF, or complex multi-agent evaluations, our teams are ready to deliver highly accurate outputs from day one.</p>
 
           <h2>Ethical Sourcing: Doing Good is Good for Your Models</h2>
 
-          <p>Grounded in our social mission, we focus on providing dignified, fair-wage digital employment to talented individuals from underserved regional backgrounds. This model has been validated by independent academic research — structured, ethical hiring practices significantly improve socio-economic mobility while delivering superior operational results. By investing in our team's long-term growth, health, and fair compensation, we maintain near-zero workforce turnover, which translates directly into consistency, deep edge-case familiarity, and a team that takes personal ownership of your data's quality.</p>
+          <p>Grounded in our social mission, we focus on providing dignified, fair-wage digital employment to talented individuals from underserved regional backgrounds. This model has been validated by independent academic research — structured, ethical hiring practices significantly improve socio-economic mobility while delivering superior operational results. By investing in our team's long-term growth, health, and fair compensation, we maintain near-zero turnover among trained associates, which translates directly into consistency, deep edge-case familiarity, and a team that takes personal ownership of your data's quality.</p>
 
           <h2>Mitigating Systemic Bias Through Human-in-the-Loop Governance</h2>
 
@@ -384,9 +384,9 @@ export default function InsightsPage({ goBack }) {
 
           <h2>Accelerate Your Time-to-Model</h2>
 
-          <p>By combining high-end platform proficiency with a dedicated, ethically sourced workforce, Baraka Digital Hub helps machine learning teams cut their annotation cycle times in half while achieving up to a 10% improvement in model F₁ precision. Let us handle the operational overhead of managing, scaling, and securing your human-in-the-loop pipelines — so your engineers can return to doing what they do best: innovating.</p>
+          <p>By combining high-end platform proficiency with a dedicated, ethically sourced team of trained associates, Baraka Digital Hub helps machine learning teams cut their annotation cycle times in half while achieving up to a 10% improvement in model F₁ precision. Let us handle the operational overhead of managing, scaling, and securing your human-in-the-loop pipelines — so your engineers can return to doing what they do best: innovating.</p>
 
-          <p>Contact Baraka Digital Hub to schedule a pilot project and discover how our certified Nairobi workforce can elevate your AI development: <strong>projects@barakadigitalhub.com</strong></p>
+          <p>Contact Baraka Digital Hub to schedule a pilot project and discover how our certified Nairobi trained associates can elevate your AI development: <strong>projects@barakadigitalhub.com</strong></p>
         </div>
       </div>
 

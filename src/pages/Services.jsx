@@ -1,5 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { useNavigate } from "react-router-dom";
+import SERVICES from "../data/services";
 
 function Services() {
   const navigate = useNavigate();
@@ -36,47 +37,30 @@ function Services() {
         <div className="text-block">
           <p className="highlight-pill">Our Services</p>
           <h1 style={{ color: "#f8fafc" }}>What we deliver</h1>
-          <p style={{ color: "rgba(226,232,240,.84)" }}>
-            Baraka Digital Hub provides AI data operations, human-in-the-loop AI, and BPO services to clients worldwide. We act as a managed execution layer for AI systems and data-heavy enterprise operations, integrating into client infrastructure with minimal disruption. Every engagement is backed by a certified workforce, independent QA, and structured reporting built for production-grade delivery.
+            <p style={{ color: "rgba(226,232,240,.84)" }}>
+            Baraka Digital Hub provides AI data operations, human-in-the-loop AI, and BPO services to clients worldwide. We act as a managed execution layer for AI systems and data-heavy enterprise operations, integrating into client infrastructure with minimal disruption. Every engagement is backed by a certified team of trained associates, independent QA, and structured reporting built for production-grade delivery.
           </p>
         </div>
       </section>
 
       <section className="section-block section-tech-bg" style={{ background: "transparent" }}>
         <div className="service-grid">
-          <article className="service-card accent-cyan" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 28, color: "#e2e8f0", padding: "32px 28px" }}>
-            <span className="feature-icon">🤖</span>
-            <h3 style={{ color: "#f8fafc" }}>AI Data Services</h3>
-            <p className="service-highlight" style={{ color: "#7dd3fc" }}>Reliable data for training models</p>
-            <p style={{ color: "rgba(226,232,240,.85)" }}>
-              We deliver high-quality datasets for computer vision, language, and audio applications:
-            </p>
-            <ul className="service-list" style={{ color: "rgba(226,232,240,.85)" }}>
-              <li><strong>Computer Vision Annotation:</strong> bounding boxes, segmentation, pose estimation, image classification, 3D point cloud annotation, video tracking</li>
-              <li><strong>Language AI / NLP:</strong> NER, sentiment & intent labeling, text classification, QA generation, dialogue annotation, document review</li>
-              <li><strong>Audio & Speech Processing:</strong> transcription, speaker diarization, audio tagging, phonetic annotation, keyword spotting, captioning, transcription QA</li>
-            </ul>
-            <p className="service-note" style={{ color: "rgba(226,232,240,.85)" }}>
-              Each project is overseen by quality systems and delivered by trained professionals following global standards.
-            </p>
-          </article>
-
-          <article className="service-card accent-purple" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 28, color: "#e2e8f0", padding: "32px 28px" }}>
-            <span className="feature-icon">🧠</span>
-            <h3 style={{ color: "#f8fafc" }}>Human-in-the-Loop AI</h3>
-            <p className="service-highlight" style={{ color: "#e879f9" }}>Safer model review and evaluation</p>
-            <p style={{ color: "rgba(226,232,240,.85)" }}>
-              We support AI teams with human review and evaluation processes that improve model reliability and trust:
-            </p>
-            <ul className="service-list" style={{ color: "rgba(226,232,240,.85)" }}>
-              <li><strong>LLM Training & RLHF:</strong> preference ranking, instruction evaluation, response quality assessment, hallucination review, prompt refinement</li>
-              <li><strong>Model Output Review:</strong> accuracy, safety, tone, policy compliance, benchmark dataset creation, data auditing</li>
-              <li><strong>Content Moderation:</strong> text, image, and video review, harm classification, multi-category policy enforcement</li>
-            </ul>
-            <p className="service-note" style={{ color: "rgba(226,232,240,.85)" }}>
-              Structured QA and documented workflows make outputs consistent, auditable, and safer.
-            </p>
-          </article>
+          {SERVICES.map((s, idx) => (
+            <article key={s.id} className="service-card" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 28, color: "#e2e8f0", padding: "32px 28px" }}>
+              <span className="feature-icon">{s.icon}</span>
+              <h3 style={{ color: "#f8fafc" }}>{s.title}</h3>
+              <p className="service-highlight" style={{ color: "#7dd3fc" }}>{s.highlight}</p>
+              <p style={{ color: "rgba(226,232,240,.85)" }}>{s.desc}</p>
+              <ul className="service-list" style={{ color: "rgba(226,232,240,.85)" }}>
+                {s.items.map((it, i) => (
+                  <li key={i} style={{ marginBottom: 8 }} dangerouslySetInnerHTML={{ __html: it }} />
+                ))}
+              </ul>
+              <p className="service-note" style={{ color: "rgba(226,232,240,.85)" }}>
+                {s.note || ""}
+              </p>
+            </article>
+          ))}
 
           <article className="service-card accent-cyan" style={{ background: "rgba(1,12,32,.72)", border: "1px solid rgba(255,255,255,.08)", borderRadius: 28, color: "#e2e8f0", padding: "32px 28px" }}>
             <span className="feature-icon">🌐</span>

@@ -311,7 +311,7 @@ export default function AfricanLanguagesPage({ goBack }) {
 
           <h2>The Languages We Work In</h2>
 
-          <p>Our workforce spans native and fluent speakers across a wide range of East and Central African languages — including languages that sit at the frontier of AI underrepresentation:</p>
+          <p>Our trained associates span native and fluent speakers across a wide range of East and Central African languages — including languages that sit at the frontier of AI underrepresentation:</p>
 
           <div className="language-cloud">
             <span className="lang-tag navy">Swahili</span>
@@ -410,9 +410,9 @@ export default function AfricanLanguagesPage({ goBack }) {
 
           <h2>Why BDH — Not a General Crowdsourcing Platform</h2>
 
-          <p>General-purpose transcription platforms can handle English. Some handle French or Spanish with reasonable accuracy. But for Sheng, Swahili, Kikuyu, Dholuo, Kalenjin, or Oromo, there is no off-the-shelf solution — because there is no large existing workforce of vetted, quality-checked native speakers available on demand through a global gig platform.</p>
+          <p>General-purpose transcription platforms can handle English. Some handle French or Spanish with reasonable accuracy. But for Sheng, Swahili, Kikuyu, Dholuo, Kalenjin, or Oromo, there is no off-the-shelf solution — because there is no large existing pool of vetted, quality-checked trained associates available on demand through a global gig platform.</p>
 
-          <p>BDH is different by design. Our delivery center in Nairobi gives us direct access to a multilingual workforce that lives inside these language communities. Our annotators are not transcribing a foreign language from a style guide — they are native speakers who understand register, code-switching norms, generational vocabulary shifts, and the acoustic reality of how these languages sound in markets, hospitals, classrooms, and call centers.</p>
+          <p>BDH is different by design. Our delivery center in Nairobi gives us direct access to multilingual trained associates that live inside these language communities. Our annotators are not transcribing a foreign language from a style guide — they are native speakers who understand register, code-switching norms, generational vocabulary shifts, and the acoustic reality of how these languages sound in markets, hospitals, classrooms, and call centers.</p>
 
           <p>Every transcription project at BDH runs through structured quality governance: inter-annotator agreement checks, blind consensus review, and systematic rejection of low-quality source audio before it contaminates your training set. We do not just return text files — we return clean, structured, audit-ready datasets with the metadata your pipeline needs to use them effectively.</p>
 

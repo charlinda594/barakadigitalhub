@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
+import { PHONE_DISPLAY, PHONE_TEL } from "../config/site";
 import { useEffect } from "react";
 
 function Contact() {
@@ -39,7 +40,7 @@ function Contact() {
           </p>
           <address className="section-copy" style={{ marginTop: '1.5rem', color: '#334155', lineHeight: 1.8 }}>
             Email: <a href="mailto:projects@barakadigitalhub.com" style={{ color: '#1d4ed8', textDecoration: 'none' }}>projects@barakadigitalhub.com</a><br />
-            Phone: <a href="tel:+254769258118" style={{ color: '#1d4ed8', textDecoration: 'none' }}>+254 769 258 118</a><br />
+            Phone: <a href={`tel:${PHONE_TEL}`} style={{ color: '#1d4ed8', textDecoration: 'none' }}>{PHONE_DISPLAY}</a><br />
             Location: Nairobi, Kenya
           </address>
         </div>

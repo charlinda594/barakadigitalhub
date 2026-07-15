@@ -407,7 +407,7 @@ export default function BackOfficePage({ goBack }) {
             </div>
             <div className="stat-box">
               <span className="stat-value">~0%</span>
-              <span className="stat-label">Workforce turnover — no retraining cycles</span>
+              <span className="stat-label">Trained Associates turnover — no retraining cycles</span>
             </div>
             <div className="stat-box">
               <span className="stat-value">99%+</span>
@@ -454,7 +454,7 @@ export default function BackOfficePage({ goBack }) {
 
           <p>There is an important distinction between a managed back-office partner and a task marketplace. Platforms that route work to anonymous gig workers can offer low unit costs — but they cannot offer consistency, institutional knowledge, or accountability. When your KYC reviewer changes every week, every document type needs to be relearned. When your invoice processor has no continuity with your ERP setup, errors compound.</p>
 
-          <p>BDH operates as a managed delivery node. Your dedicated team builds deep familiarity with your workflows, your document formats, your exception patterns, and your quality standards over time. Near-zero workforce turnover means the person processing your hundredth invoice understands your business in a way that no anonymous crowdsourced worker ever will.</p>
+          <p>BDH operates as a managed delivery node. Your dedicated team builds deep familiarity with your workflows, your document formats, your exception patterns, and your quality standards over time. Near-zero turnover among trained associates means the person processing your hundredth invoice understands your business in a way that no anonymous crowdsourced worker ever will.</p>
 
           <p>That continuity is not a soft benefit — it is the mechanism through which accuracy improves, throughput increases, and the management burden on your side shrinks to the oversight level it should always have been.</p>
 
