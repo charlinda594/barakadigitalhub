@@ -1,6 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import { useNavigate } from "react-router-dom";
 import SERVICES from "../data/services";
+import { SITE_URL } from "../config/site";
 
 function Services() {
   const navigate = useNavigate();
@@ -14,13 +15,13 @@ function Services() {
         />
         <meta name="keywords" content="AI data annotation, computer vision, NLP, audio transcription, RLHF, CCTV monitoring, healthcare claims processing, medical coding, KYC, invoice verification, BPO" />
         <meta name="robots" content="index,follow" />
-        <link rel="canonical" href="https://barakadigitalhub.vercel.app/services" />
+        <link rel="canonical" href={`${SITE_URL}/services`} />
 
         {/* Open Graph */}
         <meta property="og:type" content="website" />
         <meta property="og:title" content="AI Data Annotation & Training Services | Baraka Digital Hub" />
         <meta property="og:description" content="Expert computer vision annotation, NLP, audio processing, LLM training, healthcare claims processing, KYC and invoice verification services from our Nairobi-based team." />
-        <meta property="og:url" content="https://barakadigitalhub.vercel.app/services" />
+        <meta property="og:url" content={`${SITE_URL}/services`} />
 
         {/* Twitter */}
         <meta name="twitter:card" content="summary" />

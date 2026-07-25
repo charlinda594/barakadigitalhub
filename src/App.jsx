@@ -10,7 +10,7 @@ import AfricanLanguagesPage from "./pages/AfricanLanguages";
 import BlogsPage from "./pages/Blogs";
 import ImpactRoutePage from "./pages/Impact";
 import OperationsPage from "./pages/Operations";
-import { PHONE_DISPLAY, PHONE_TEL } from "./config/site";
+import { PHONE_DISPLAY, PHONE_TEL, SITE_URL } from "./config/site";
 
 
 const ArrowRight = ({size=16}) => (<svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>);
@@ -1003,7 +1003,7 @@ const BarakaDigitalHub = () => {
 
       {page === "home" && (
         <>
-          <PageHelmet title="Enterprise AI Data Operations | Baraka Digital Hub" description="Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with secure workflows, transparent QA, and production-ready model training datasets." canonical="/" />
+          <PageHelmet title="Enterprise AI Data Operations | Baraka Digital Hub" description="Baraka Digital Hub delivers enterprise-ready AI data operations from Nairobi with secure workflows, transparent QA, and production-ready model training datasets." canonical={`${SITE_URL}/`} />
           <section style={{ position:"relative", padding:isMobile ? "110px 20px 78px" : "88px 0 92px", overflow:"hidden", background:"linear-gradient(180deg, #061523 0%, #040d1f 100%)", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
             <div className="hero-tech-overlay" />
             <div className="hero-tech-grid" />

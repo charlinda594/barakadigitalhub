@@ -1,52 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://barakadigitalhub.vercel.app/</loc>
+    <loc>https://www.barakadigitalhub.com/</loc>
     <priority>1.0</priority>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://barakadigitalhub.vercel.app/services</loc>
+    <loc>https://www.barakadigitalhub.com/services</loc>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://barakadigitalhub.vercel.app/pilot</loc>
+    <loc>https://www.barakadigitalhub.com/pilot</loc>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://barakadigitalhub.vercel.app/operations</loc>
+    <loc>https://www.barakadigitalhub.com/operations</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://barakadigitalhub.vercel.app/impact</loc>
+    <loc>https://www.barakadigitalhub.com/impact</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://barakadigitalhub.vercel.app/about</loc>
+    <loc>https://www.barakadigitalhub.com/about</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://barakadigitalhub.vercel.app/contact</loc>
+    <loc>https://www.barakadigitalhub.com/contact</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://barakadigitalhub.vercel.app/careers</loc>
+    <loc>https://www.barakadigitalhub.com/careers</loc>
     <priority>0.6</priority>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://barakadigitalhub.vercel.app/workflow</loc>
+    <loc>https://www.barakadigitalhub.com/workflow</loc>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://barakadigitalhub.vercel.app/privacy</loc>
+    <loc>https://www.barakadigitalhub.com/privacy</loc>
     <priority>0.5</priority>
     <changefreq>yearly</changefreq>
   </url>
